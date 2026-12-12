@@ -1,0 +1,254 @@
+@import "tailwindcss";
+
+/*
+ * 3-Theme Palette inspired by MyColor.space harmonious contrast scales:
+ * 1) default (Twilight Slate — sáng hơn nền cũ, tương đồng xanh lam–vàng mật dịu mắt)
+ * 2) dark    (Minimal Charcoal — tối giản màu sắc, dịu mắt ban đêm)
+ * 3) light   (Minimal Paper — sáng tối giản, sạch sẽ, độ tương phản dễ đọc)
+ */
+:root,
+[data-theme="default"] {
+  --bg-page: #182135;
+  --bg-sidebar: #141c2e;
+  --bg-surface: #202b44;
+  --bg-elevated: #283654;
+  --bg-input: #141c2e;
+  --border-subtle: #334466;
+  --text-primary: #eef2f9;
+  --text-secondary: #c5d1e5;
+  --text-muted: #93a4c3;
+  --accent-primary: #e8b86d;
+  --accent-primary-soft: rgba(232, 184, 109, 0.16);
+  --accent-secondary: #68b8d9;
+  --accent-secondary-soft: rgba(104, 184, 217, 0.16);
+  --btn-primary-bg: #e8b86d;
+  --btn-primary-text: #151c2c;
+}
+
+[data-theme="dark"] {
+  --bg-page: #141519;
+  --bg-sidebar: #111216;
+  --bg-surface: #1b1d23;
+  --bg-elevated: #23262e;
+  --bg-input: #121318;
+  --border-subtle: #2d313b;
+  --text-primary: #e8eaee;
+  --text-secondary: #bcc2ce;
+  --text-muted: #8b92a1;
+  --accent-primary: #d1b585;
+  --accent-primary-soft: rgba(209, 181, 133, 0.14);
+  --accent-secondary: #8fb1cc;
+  --accent-secondary-soft: rgba(143, 177, 204, 0.14);
+  --btn-primary-bg: #d1b585;
+  --btn-primary-text: #141519;
+}
+
+[data-theme="light"] {
+  --bg-page: #f4f6f9;
+  --bg-sidebar: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef2f7;
+  --bg-input: #f8fafc;
+  --border-subtle: #d5dde8;
+  --text-primary: #1b2432;
+  --text-secondary: #3c4a60;
+  --text-muted: #64748b;
+  --accent-primary: #b87a1e;
+  --accent-primary-soft: rgba(184, 122, 30, 0.12);
+  --accent-secondary: #246894;
+  --accent-secondary-soft: rgba(36, 104, 148, 0.12);
+  --btn-primary-bg: #246894;
+  --btn-primary-text: #ffffff;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "Segoe UI", "Trebuchet MS", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.018em;
+  line-height: 1.65;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: 0.02em;
+  font-weight: 700;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  letter-spacing: 0.016em;
+}
+
+/* Friendly extra-rounded controls & surfaces */
+.sxs-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.35rem;
+}
+
+.sxs-surface-soft {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.1rem;
+}
+
+.sxs-input {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  border-radius: 0.95rem;
+}
+
+.sxs-input:focus {
+  border-color: var(--accent-primary);
+  outline: none;
+}
+
+.sxs-btn-primary {
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border-radius: 9999px;
+  font-weight: 700;
+}
+
+/* Automatic readable color adaptation for light theme on existing utility cards */
+[data-theme="light"] .bg-\[\#0b0f19\],
+[data-theme="light"] .bg-\[\#0e1422\],
+[data-theme="light"] .bg-\[\#0f1523\] {
+  background-color: #eef2f7 !important;
+}
+
+[data-theme="light"] .bg-\[\#131a2a\],
+[data-theme="light"] .bg-\[\#192238\],
+[data-theme="light"] .bg-\[\#161f33\],
+[data-theme="light"] .bg-\[\#172035\] {
+  background-color: #ffffff !important;
+}
+
+[data-theme="light"] .bg-gradient-to-br,
+[data-theme="light"] .bg-gradient-to-r {
+  background-image: linear-gradient(135deg, #ffffff 0%, #edf2f8 100%) !important;
+}
+
+[data-theme="light"] .border-\[\#25314d\],
+[data-theme="light"] .border-\[\#2b364d\],
+[data-theme="light"] .divide-\[\#1f2940\] > * + * {
+  border-color: #d5dde8 !important;
+}
+
+[data-theme="light"] .text-slate-50,
+[data-theme="light"] .text-slate-100,
+[data-theme="light"] .text-slate-200 {
+  color: #1b2432 !important;
+}
+
+[data-theme="light"] .text-slate-300 {
+  color: #36455c !important;
+}
+
+[data-theme="light"] .text-slate-400,
+[data-theme="light"] .text-slate-500 {
+  color: #5b6b82 !important;
+}
+
+[data-theme="light"] .text-amber-300,
+[data-theme="light"] .text-amber-400,
+[data-theme="light"] .text-amber-200,
+[data-theme="light"] .text-amber-100 {
+  color: #9c6311 !important;
+}
+
+[data-theme="light"] .text-sky-300,
+[data-theme="light"] .text-sky-400,
+[data-theme="light"] .text-sky-200 {
+  color: #1d5d88 !important;
+}
+
+[data-theme="light"] .text-emerald-300,
+[data-theme="light"] .text-emerald-200 {
+  color: #16794b !important;
+}
+
+[data-theme="light"] .text-red-300,
+[data-theme="light"] .text-red-200 {
+  color: #b4232c !important;
+}
+
+[data-theme="light"] .bg-slate-800 {
+  background-color: #e3e9f2 !important;
+}
+
+/* Default theme: lift old dark hex surfaces to brighter Twilight Slate */
+[data-theme="default"] .bg-\[\#0b0f19\] {
+  background-color: #182135 !important;
+}
+[data-theme="default"] .bg-\[\#0e1422\],
+[data-theme="default"] .bg-\[\#0f1523\] {
+  background-color: #1c273f !important;
+}
+[data-theme="default"] .bg-\[\#131a2a\] {
+  background-color: #222e49 !important;
+}
+[data-theme="default"] .bg-\[\#192238\],
+[data-theme="default"] .bg-\[\#172035\] {
+  background-color: #2a3858 !important;
+}
+[data-theme="default"] .border-\[\#25314d\],
+[data-theme="default"] .border-\[\#2b364d\] {
+  border-color: #36476b !important;
+}
+
+/* Minimal Dark theme: desaturate surfaces into clean charcoal */
+[data-theme="dark"] .bg-\[\#0b0f19\] {
+  background-color: #141519 !important;
+}
+[data-theme="dark"] .bg-\[\#0e1422\],
+[data-theme="dark"] .bg-\[\#0f1523\] {
+  background-color: #17181d !important;
+}
+[data-theme="dark"] .bg-\[\#131a2a\] {
+  background-color: #1d1f26 !important;
+}
+[data-theme="dark"] .bg-\[\#192238\],
+[data-theme="dark"] .bg-\[\#172035\] {
+  background-color: #242730 !important;
+}
+[data-theme="dark"] .border-\[\#25314d\],
+[data-theme="dark"] .border-\[\#2b364d\] {
+  border-color: #2e323d !important;
+}
+
+/* Global friendlier roundness */
+button,
+input,
+select,
+textarea {
+  border-radius: 0.9rem;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: "Cascadia Code", Consolas, ui-monospace, SFMono-Regular, monospace;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 9999px;
+}
