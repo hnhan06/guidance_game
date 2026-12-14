@@ -55,20 +55,29 @@ describe("Backend Layer — Bilingual Search & AI Advisor", () => {
     expect(netFailRes.ruleReport.inventoryVerdicts.length).toBeGreaterThan(0);
   });
 
-  it("returns Gemini AI advice and reports ephemeral imagesProcessed count", async () => {
-    const okFetch = (async () => ({
-      ok: true,
-      status: 200,
-      json: async () => ({
-        candidates: [
-          {
-            content: {
-              parts: [{ text: "1. Chẩn đoán: Đã chạm 48/16, khóa Stellatie ngay!" }],
+  it("returns Gemini AI advice with maxOutputTokens 4096, thinkingBudget 0, and reports ephemeral imagesProcessed count", async () => {
+    let capturedUrl = "";
+    let capturedHeaders: Record<string, string> = {};
+    let capturedBody: Record<string, unknown> = {};
+
+    const okFetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+      capturedUrl = String(input);
+      capturedHeaders = (init?.headers ?? {}) as Record<string, string>;
+      capturedBody = JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>;
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          candidates: [
+            {
+              content: {
+                parts: [{ text: "1. Chẩn đoán: Đã chạm 48/16, khóa Stellatie ngay!" }],
+              },
             },
-          },
-        ],
-      }),
-    })) as unknown as typeof fetch;
+          ],
+        }),
+      };
+    }) as unknown as typeof fetch;
 
     const okRes = await runPowerAuditWithAI(sampleInput, {
       apiKey: "test-key",
@@ -78,5 +87,10 @@ describe("Backend Layer — Bilingual Search & AI Advisor", () => {
     expect(okRes.aiMode).toBe("gemini");
     expect(okRes.imagesProcessed).toBe(1);
     expect(okRes.aiAdvice).toContain("48/16");
+    expect(capturedUrl).not.toContain("key=");
+    expect(capturedHeaders["x-goog-api-key"]).toBe("test-key");
+    const genCfg = capturedBody.generationConfig as Record<string, unknown>;
+    expect(genCfg.maxOutputTokens).toBe(4096);
+    expect(genCfg.thinkingConfig).toEqual({ thinkingBudget: 0 });
   });
 });

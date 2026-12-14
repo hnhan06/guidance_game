@@ -1,4 +1,18 @@
-import type { PowerAuditInput, PowerAuditReport } from "@/database/types";
+import type {
+  ChatRequestPayload,
+  ChatSourceType,
+  PowerAuditInput,
+  PowerAuditReport,
+} from "@/database/types";
+import { analyzeCurrentPower } from "@/extensions/power-audit";
+import {
+  findDirectKnowledgeMatch,
+  getServerCachedAnswer,
+  isCacheableGeneralQuestion,
+  retrieveKnowledge,
+  setServerCachedAnswer,
+  type RetrievedKnowledge,
+} from "./knowledge-rag";
 
 export interface EphemeralImageInput {
   base64: string;
@@ -11,6 +25,55 @@ export interface GeminiAdviceResult {
   aiAdvice: string;
   imagesProcessed: number;
   fallbackReason?: string;
+}
+
+export type ChatStreamEvent =
+  | {
+      type: "meta";
+      source: ChatSourceType;
+      modelUsed?: string;
+      sourceCitations: string[];
+    }
+  | { type: "delta"; text: string }
+  | {
+      type: "done";
+      fullText: string;
+      source: ChatSourceType;
+      cacheable: boolean;
+      modelUsed?: string;
+      fallbackReason?: string;
+    };
+
+const DEFAULT_CANDIDATE_MODELS = [
+  "gemini-flash-latest",
+  "gemini-3-flash-preview",
+  "gemini-3.1-flash-lite",
+] as const;
+
+function getCandidateModels(): string[] {
+  const envModel = process.env.GEMINI_MODEL?.trim();
+  if (!envModel) return [...DEFAULT_CANDIDATE_MODELS];
+  return [
+    envModel,
+    ...DEFAULT_CANDIDATE_MODELS.filter((m) => m !== envModel),
+  ];
+}
+
+function buildGenerationConfig(
+  includeThinkingConfig: boolean,
+  temperature = 0.35
+): Record<string, unknown> {
+  if (includeThinkingConfig) {
+    return {
+      temperature,
+      maxOutputTokens: 4096,
+      thinkingConfig: { thinkingBudget: 0 },
+    };
+  }
+  return {
+    temperature,
+    maxOutputTokens: 4096,
+  };
 }
 
 function buildGroundedPrompt(
@@ -147,11 +210,7 @@ export async function generateGeminiAdvice(
     };
   }
 
-  const CANDIDATE_MODELS = [
-    "gemini-flash-latest",
-    "gemini-3-flash-preview",
-    "gemini-3.1-flash-lite",
-  ];
+  const candidateModels = getCandidateModels();
 
   const parts: Array<
     { text: string } | { inline_data: { mime_type: string; data: string } }
@@ -167,57 +226,69 @@ export async function generateGeminiAdvice(
   }
 
   let lastStatus = 0;
+  let authFailed = false;
   const deadline = Date.now() + 24000; // Shared 24s budget across candidate models
 
-  for (const model of CANDIDATE_MODELS) {
-    const remainingMs = deadline - Date.now();
-    if (remainingMs <= 1500) break;
+  for (const model of candidateModels) {
+    if (authFailed) break;
 
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), Math.min(15000, remainingMs));
+    for (const includeThinking of [true, false]) {
+      const remainingMs = deadline - Date.now();
+      if (remainingMs <= 1500) break;
 
-    try {
-      const response = await fetchFn(url, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "x-goog-api-key": apiKey,
-        },
-        body: JSON.stringify({
-          contents: [{ parts }],
-          generationConfig: {
-            temperature: 0.35,
-            maxOutputTokens: 1200,
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), Math.min(15000, remainingMs));
+
+      try {
+        const response = await fetchFn(url, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-goog-api-key": apiKey,
           },
-        }),
-        signal: controller.signal,
-      });
+          body: JSON.stringify({
+            contents: [{ parts }],
+            generationConfig: buildGenerationConfig(includeThinking, 0.35),
+          }),
+          signal: controller.signal,
+        });
 
-      if (!response.ok) {
-        lastStatus = response.status;
-        // Short-circuit on invalid/unauthorized key instead of retrying all models
-        if (response.status === 401 || response.status === 403) break;
-        continue;
-      }
+        if (!response.ok) {
+          lastStatus = response.status;
+          if (response.status === 401 || response.status === 403) {
+            authFailed = true;
+            break;
+          }
+          // Retry same model once without thinkingConfig on HTTP 400
+          if (response.status === 400 && includeThinking) {
+            continue;
+          }
+          break;
+        }
 
-      const data = (await response.json()) as {
-        candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
-      };
-      const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("").trim();
-
-      if (text) {
-        return {
-          aiMode: "gemini",
-          modelUsed: model,
-          aiAdvice: text,
-          imagesProcessed: safeImages.length,
+        const data = (await response.json()) as {
+          candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
         };
+        const text = data.candidates?.[0]?.content?.parts
+          ?.map((p) => p.text ?? "")
+          .join("")
+          .trim();
+
+        if (text) {
+          return {
+            aiMode: "gemini",
+            modelUsed: model,
+            aiAdvice: text,
+            imagesProcessed: safeImages.length,
+          };
+        }
+        break;
+      } catch {
+        break;
+      } finally {
+        clearTimeout(timer);
       }
-    } catch {
-      // Try next candidate model within shared budget
-    } finally {
-      clearTimeout(timer);
     }
   }
 
@@ -229,5 +300,403 @@ export async function generateGeminiAdvice(
       lastStatus > 0
         ? `Gemini API trả về mã ${lastStatus} trên các model hỗ trợ — đã tự động chuyển sang Rule Engine nội bộ.`
         : "Không thể kết nối Gemini API (mất mạng hoặc quá thời gian) — đã dùng Rule Engine nội bộ.",
+  };
+}
+
+function buildProfileSummary(profile?: Partial<PowerAuditInput>): string | null {
+  if (!profile || Object.keys(profile).length === 0) return null;
+
+  const merged: PowerAuditInput = {
+    level: profile.level ?? 1,
+    combatPower: profile.combatPower ?? 0,
+    serverDay: profile.serverDay ?? 1,
+    classBranch: profile.classBranch ?? "sorcerer",
+    budget: profile.budget ?? "f2p",
+    currentMap: profile.currentMap ?? "",
+    totalClassLevel: profile.totalClassLevel ?? 0,
+    t2ClassLevel: profile.t2ClassLevel ?? 0,
+    playerSpd: profile.playerSpd ?? 0,
+    bossSpd: profile.bossSpd ?? 0,
+    critRatePct: profile.critRatePct ?? 0,
+    blockRatePct: profile.blockRatePct ?? 0,
+    accuracyPct: profile.accuracyPct ?? 0,
+    elementalMasteryPct: profile.elementalMasteryPct ?? 0,
+    stellatie: profile.stellatie ?? 0,
+    skillTickets: profile.skillTickets ?? 0,
+    dawnium: profile.dawnium ?? 0,
+    fateFruits: profile.fateFruits ?? 0,
+    petCrystals: profile.petCrystals ?? 0,
+    aurodrasilEnergy: profile.aurodrasilEnergy ?? 0,
+    spareGearShards: profile.spareGearShards ?? 0,
+    relicRollPct: profile.relicRollPct ?? 0,
+    ...profile,
+  };
+
+  const report = analyzeCurrentPower(merged);
+  const topWarning = report.warnings[0] ? `Cảnh báo: ${report.warnings[0]}` : null;
+  const topAction = report.realPowerActions[0]
+    ? `Ưu tiên Real DPS: ${report.realPowerActions[0]}`
+    : null;
+
+  return [
+    `Hồ sơ nhân vật đang gắn: Cấp ${merged.level} (${report.detectedTier}), Lực Chiến ${merged.combatPower.toLocaleString("vi-VN")} (${report.lcRatioPct}% mốc chuẩn), Nhánh ${merged.classBranch}, Ngân sách ${merged.budget}, Ngày SV ${merged.serverDay}, Map: ${merged.currentMap || "Chưa ghi"}.`,
+    `Chỉ số chính: Crit ${merged.critRatePct}%, Chính Xác ${merged.accuracyPct}%, Chặn ${merged.blockRatePct}%, SPD ${merged.playerSpd} (Boss ${merged.bossSpd}).`,
+    `Đánh giá Rule Engine: ${report.lcVerdictSummary}`,
+    topWarning,
+    topAction,
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+function buildChatUserPrompt(
+  question: string,
+  chunks: RetrievedKnowledge[],
+  profileSummary: string | null,
+  imageCount: number
+): string {
+  const ragBlock =
+    chunks.length > 0
+      ? chunks
+          .map(
+            (c, i) =>
+              `[${i + 1}] ${c.title} (Nguồn: ${c.source})\n${c.content}`
+          )
+          .join("\n\n")
+      : "Không tìm thấy đoạn kiến thức khớp trực tiếp trong Wiki nội bộ.";
+
+  return [
+    "Bạn là Trợ lý AI chuyên sâu về game Sword x Staff (bản Việt Nam Funtap).",
+    "Quy tắc trả lời:",
+    "- Trả lời đầy đủ, rõ ràng, thực chiến bằng tiếng Việt, ưu tiên bám sát dữ liệu đối chiếu bên dưới và tuyệt đối không bịa số liệu.",
+    "- Giải thích ngắn gọn nhưng trọn vẹn (không bỏ lửng câu), có thể dùng gạch đầu dòng và nêu rõ hành động ưu tiên.",
+    imageCount > 0
+      ? `- Người chơi đã đính kèm ${imageCount} ảnh chụp màn hình. Hãy đọc kỹ toàn bộ chỉ số, dòng thuộc tính, trang bị/kỹ năng trong ảnh và đưa ra kết luận cụ thể.`
+      : "",
+    "",
+    "=== KIẾN THỨC ĐỐI CHIẾU TỪ WIKI & CƠ CHẾ GAME (RAG) ===",
+    ragBlock,
+    profileSummary ? `\n=== HỒ SƠ NHÂN VẬT NGƯỜI CHƠI ===\n${profileSummary}` : "",
+    "",
+    "=== CÂU HỎI HIỆN TẠI ===",
+    question || "Hãy đọc và phân tích chi tiết các ảnh chụp màn hình đính kèm cho tài khoản Sword x Staff của mình.",
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+function buildLocalRagFallback(
+  question: string,
+  chunks: RetrievedKnowledge[],
+  profileSummary: string | null
+): string {
+  const lines: string[] = [
+    `**Trả lời từ Kho Kiến Thức Nội Bộ (Local RAG)**`,
+  ];
+
+  if (chunks.length > 0) {
+    lines.push(
+      `Dưới đây là thông tin đối chiếu sát nhất cho câu hỏi "${question || "phân tích tài khoản"}":`,
+      ""
+    );
+    for (const chunk of chunks.slice(0, 3)) {
+      lines.push(`**• ${chunk.title}** _(${chunk.source})_`);
+      lines.push(chunk.content);
+      lines.push("");
+    }
+  } else {
+    lines.push(
+      "Chưa tìm thấy mục kiến thức trùng khớp trực tiếp trong Wiki nội bộ. Bạn có thể hỏi cụ thể hơn về nghề (Thuật Sĩ, Hiền Giả, Đấu Sĩ, Kỵ Sĩ), Ảo Thú (Nyxarchon, Pandarial), Cổ Vật, SPD hoặc cơ chế sát thương.",
+      ""
+    );
+  }
+
+  if (profileSummary) {
+    lines.push("**Tóm tắt Rule Engine từ hồ sơ của bạn:**", profileSummary);
+  }
+
+  return lines.join("\n").trim();
+}
+
+function extractSseLineText(rawLine: string): string | null {
+  const line = rawLine.trim();
+  if (!line.startsWith("data:")) return null;
+  const jsonStr = line.slice(5).trim();
+  if (!jsonStr || jsonStr === "[DONE]") return null;
+
+  try {
+    const parsed = JSON.parse(jsonStr) as {
+      candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+    };
+    const text =
+      parsed.candidates?.[0]?.content?.parts
+        ?.map((p) => p.text ?? "")
+        .join("") ?? "";
+    return text.length > 0 ? text : null;
+  } catch {
+    // Safely ignore malformed JSON lines in SSE stream
+    return null;
+  }
+}
+
+export async function* streamGameChat(
+  payload: ChatRequestPayload,
+  options?: { apiKey?: string; fetchFn?: typeof fetch }
+): AsyncGenerator<ChatStreamEvent> {
+  const question = payload.question.trim();
+  const safeImages = (payload.images ?? []).slice(0, 3);
+  const hasImages = safeImages.length > 0;
+  const cacheable = isCacheableGeneralQuestion(question, hasImages);
+
+  // 1. Server cache & direct static knowledge match (0 fetch calls)
+  if (!payload.forceRefresh && !hasImages) {
+    const cached = getServerCachedAnswer(question);
+    if (cached) {
+      yield { type: "meta", source: "cache", sourceCitations: [] };
+      yield { type: "delta", text: cached.answer };
+      yield {
+        type: "done",
+        fullText: cached.answer,
+        source: "cache",
+        cacheable: false,
+      };
+      return;
+    }
+
+    const direct = findDirectKnowledgeMatch(question);
+    if (direct) {
+      const formatted = `${direct.answer}\n\n_Nguồn đối chiếu: ${direct.source}_`;
+      yield {
+        type: "meta",
+        source: "knowledge_base",
+        sourceCitations: [direct.source],
+      };
+      yield { type: "delta", text: formatted };
+      yield {
+        type: "done",
+        fullText: formatted,
+        source: "knowledge_base",
+        cacheable: false,
+      };
+      return;
+    }
+  }
+
+  // 2. Retrieve top-6 RAG chunks + optional profile summary + recent history
+  const ragQuery = question || "trang bị chỉ số lực chiến sword x staff";
+  const chunks = retrieveKnowledge(ragQuery, 6);
+  const sourceCitations = Array.from(new Set(chunks.map((c) => c.source)));
+  const profileSummary = buildProfileSummary(payload.profile);
+
+  const apiKey = (options?.apiKey ?? process.env.GEMINI_API_KEY ?? "").trim();
+  const fetchFn = options?.fetchFn ?? fetch;
+
+  if (!apiKey) {
+    const fallbackText = buildLocalRagFallback(question, chunks, profileSummary);
+    yield { type: "meta", source: "fallback", sourceCitations };
+    yield { type: "delta", text: fallbackText };
+    yield {
+      type: "done",
+      fullText: fallbackText,
+      source: "fallback",
+      cacheable: false,
+      fallbackReason: hasImages
+        ? "Chưa cấu hình GEMINI_API_KEY nên chưa đọc được ảnh — đang dùng Kho Kiến Thức Nội Bộ (Local RAG)."
+        : "Chưa cấu hình GEMINI_API_KEY — đang dùng Kho Kiến Thức Nội Bộ (Local RAG).",
+    };
+    return;
+  }
+
+  const recentHistory = (payload.history ?? []).slice(-6);
+  const contents: Array<{
+    role: "user" | "model";
+    parts: Array<
+      { text: string } | { inline_data: { mime_type: string; data: string } }
+    >;
+  }> = recentHistory.map((turn) => ({
+    role: turn.role === "assistant" ? "model" : "user",
+    parts: [{ text: turn.content }],
+  }));
+
+  const userParts: Array<
+    { text: string } | { inline_data: { mime_type: string; data: string } }
+  > = [
+    {
+      text: buildChatUserPrompt(
+        question,
+        chunks,
+        profileSummary,
+        safeImages.length
+      ),
+    },
+  ];
+
+  for (const img of safeImages) {
+    userParts.push({
+      inline_data: {
+        mime_type: img.mimeType,
+        data: img.base64,
+      },
+    });
+  }
+
+  contents.push({ role: "user", parts: userParts });
+
+  const candidateModels = getCandidateModels();
+  const deadline = Date.now() + 35000;
+  let lastStatus = 0;
+  let authFailed = false;
+
+  for (const model of candidateModels) {
+    if (authFailed) break;
+
+    for (const includeThinking of [true, false]) {
+      const remainingMs = deadline - Date.now();
+      if (remainingMs <= 1500) break;
+
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:streamGenerateContent?alt=sse`;
+      const controller = new AbortController();
+      const timer = setTimeout(
+        () => controller.abort(),
+        Math.min(25000, remainingMs)
+      );
+
+      let metaEmitted = false;
+      let fullText = "";
+
+      try {
+        const response = await fetchFn(url, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-goog-api-key": apiKey,
+          },
+          body: JSON.stringify({
+            contents,
+            generationConfig: buildGenerationConfig(includeThinking, 0.35),
+          }),
+          signal: controller.signal,
+        });
+
+        if (!response.ok) {
+          lastStatus = response.status;
+          if (response.status === 401 || response.status === 403) {
+            authFailed = true;
+            break;
+          }
+          // Retry same model once without thinkingConfig on HTTP 400
+          if (response.status === 400 && includeThinking) {
+            continue;
+          }
+          break;
+        }
+
+        if (!response.body) {
+          break;
+        }
+
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+
+        try {
+          while (true) {
+            const { value, done } = await reader.read();
+            if (done) break;
+            if (value) {
+              buffer += decoder.decode(value, { stream: true });
+              const lines = buffer.split("\n");
+              buffer = lines.pop() ?? "";
+
+              for (const line of lines) {
+                const deltaText = extractSseLineText(line);
+                if (deltaText) {
+                  if (!metaEmitted) {
+                    metaEmitted = true;
+                    yield {
+                      type: "meta",
+                      source: "gemini",
+                      modelUsed: model,
+                      sourceCitations,
+                    };
+                  }
+                  fullText += deltaText;
+                  yield { type: "delta", text: deltaText };
+                }
+              }
+            }
+          }
+
+          // Flush any remaining buffered bytes/line after EOF
+          buffer += decoder.decode();
+          if (buffer.trim()) {
+            for (const line of buffer.split("\n")) {
+              const deltaText = extractSseLineText(line);
+              if (deltaText) {
+                if (!metaEmitted) {
+                  metaEmitted = true;
+                  yield {
+                    type: "meta",
+                    source: "gemini",
+                    modelUsed: model,
+                    sourceCitations,
+                  };
+                }
+                fullText += deltaText;
+                yield { type: "delta", text: deltaText };
+              }
+            }
+          }
+        } finally {
+          reader.releaseLock();
+        }
+
+        if (fullText.trim().length > 0) {
+          if (cacheable) {
+            setServerCachedAnswer(question, fullText);
+          }
+          yield {
+            type: "done",
+            fullText,
+            source: "gemini",
+            cacheable,
+            modelUsed: model,
+          };
+          return;
+        }
+
+        break;
+      } catch {
+        // If we already streamed partial content to the client, finish cleanly rather than mixing models
+        if (metaEmitted && fullText.trim().length > 0) {
+          yield {
+            type: "done",
+            fullText,
+            source: "gemini",
+            cacheable: false,
+            modelUsed: model,
+          };
+          return;
+        }
+        break;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+  }
+
+  // All candidates failed -> Local RAG fallback
+  const fallbackText = buildLocalRagFallback(question, chunks, profileSummary);
+  yield { type: "meta", source: "fallback", sourceCitations };
+  yield { type: "delta", text: fallbackText };
+  yield {
+    type: "done",
+    fullText: fallbackText,
+    source: "fallback",
+    cacheable: false,
+    fallbackReason:
+      lastStatus > 0
+        ? `Gemini API trả về mã ${lastStatus} trên các model hỗ trợ — đã chuyển sang Kho Kiến Thức Nội Bộ (Local RAG).`
+        : "Không thể kết nối Gemini API (mất mạng hoặc quá thời gian) — đã chuyển sang Kho Kiến Thức Nội Bộ (Local RAG).",
   };
 }
