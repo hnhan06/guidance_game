@@ -1,0 +1,191 @@
+import { describe, it, expect, beforeEach } from "vitest";
+import {
+  normalizeQuestionKey,
+  retrieveKnowledge,
+  findDirectKnowledgeMatch,
+  isCacheableGeneralQuestion,
+  getServerCachedAnswer,
+  setServerCachedAnswer,
+  clearServerCache,
+} from "@/backend/knowledge-rag";
+
+describe("knowledge-rag", () => {
+  beforeEach(() => {
+    clearServerCache();
+  });
+
+  describe("normalizeQuestionKey", () => {
+    it("strips Vietnamese diacritics, đ/Đ, punctuation, and collapses spaces", () => {
+      expect(normalizeQuestionKey("  Nên đổi Nyxarchon hay Pandarial?!  ")).toBe(
+        "nen doi nyxarchon hay pandarial"
+      );
+      expect(normalizeQuestionKey("Đá Ước Nguyện — T3 Lv.82?")).toBe(
+        "da uoc nguyen t3 lv 82"
+      );
+    });
+  });
+
+  describe("retrieveKnowledge", () => {
+    it("returns attack resolution chunk as rank #1 for Vietnamese accent-insensitive query", () => {
+      const results = retrieveKnowledge("chinh xac chong boss chan the nao", 5);
+      expect(results.length).toBeGreaterThan(0);
+      expect(results[0].id).toBe("kb-attack-resolution-order");
+      expect(results[0].content).toContain("Né");
+      expect(results[0].content).toContain("Chặn");
+      expect(results[0].content).toContain("Chí Mạng");
+    });
+
+    it("returns attack resolution chunk as rank #1 for bilingual English query", () => {
+      const results = retrieveKnowledge("accuracy vs block crit", 5);
+      expect(results.length).toBeGreaterThan(0);
+      expect(results[0].id).toBe("kb-attack-resolution-order");
+      expect(results[0].title).toContain("Né → Chặn → Chí Mạng");
+      expect(results[0].content).toContain("Né (Dodge) → Chặn (Block) → Chí Mạng (Crit)");
+    });
+
+    it("expands bilingual synonyms for fantomon/pet and relic/co vat", () => {
+      const petResults = retrieveKnowledge("pet mythic nyxarchon", 5);
+      expect(petResults.length).toBeGreaterThan(0);
+      expect(
+        petResults.some(
+          (r) =>
+            r.id === "kb-fantomon-passive-mythic" ||
+            r.id.includes("nyxarchon")
+        )
+      ).toBe(true);
+
+      const relicResults = retrieveKnowledge("relic resonance 1 nguyen to", 5);
+      expect(relicResults.length).toBeGreaterThan(0);
+      expect(relicResults[0].id).toBe("kb-relic-single-element");
+    });
+
+    it("returns empty array for blank query", () => {
+      expect(retrieveKnowledge("   ")).toEqual([]);
+    });
+  });
+
+  describe("findDirectKnowledgeMatch", () => {
+    it("matches fantomon slot passive ratio question with Prydwen source", () => {
+      const match = findDirectKnowledgeMatch(
+        "ảo thú nên xếp ô chính phụ thế nào"
+      );
+      expect(match).not.toBeNull();
+      expect(match!.answer).toContain("100%");
+      expect(match!.answer).toContain("50%");
+      expect(match!.answer).toContain("20%");
+      expect(match!.source.toLowerCase()).toContain("prydwen");
+    });
+
+    it("matches attack resolution order question directly", () => {
+      const match = findDirectKnowledgeMatch(
+        "thứ tự tính sát thương né chặn chí mạng"
+      );
+      expect(match).not.toBeNull();
+      expect(match!.title).toContain("Né → Chặn → Chí Mạng");
+      expect(match!.answer).toContain("Né (Dodge) → Chặn (Block) → Chí Mạng (Crit)");
+    });
+
+    it("returns null for personal account stat questions", () => {
+      const match = findDirectKnowledgeMatch(
+        "mình cấp 55 lực chiến 195k nên làm gì"
+      );
+      expect(match).toBeNull();
+    });
+
+    it("returns null for unrelated or unknown questions", () => {
+      expect(
+        findDirectKnowledgeMatch("thời tiết hôm nay ở Hà Nội thế nào")
+      ).toBeNull();
+    });
+  });
+
+  describe("isCacheableGeneralQuestion", () => {
+    it("rejects requests with images", () => {
+      expect(
+        isCacheableGeneralQuestion(
+          "Nên đổi Nyxarchon hay Pandarial trước?",
+          true
+        )
+      ).toBe(false);
+    });
+
+    it("rejects too short or too long questions", () => {
+      expect(isCacheableGeneralQuestion("ngắn?", false)).toBe(false);
+      expect(isCacheableGeneralQuestion("a".repeat(261), false)).toBe(false);
+    });
+
+    it("rejects personal stats and account-specific cues", () => {
+      expect(isCacheableGeneralQuestion("mình cấp 55 195k", false)).toBe(false);
+      expect(isCacheableGeneralQuestion("so sánh 2 món này", false)).toBe(
+        false
+      );
+      expect(
+        isCacheableGeneralQuestion("acc của tôi lực chiến 1.2m nên build gì", false)
+      ).toBe(false);
+      expect(
+        isCacheableGeneralQuestion("hình này chỉ số có ổn không", false)
+      ).toBe(false);
+      expect(
+        isCacheableGeneralQuestion("nhân vật lv 60 15000 cong có yếu không", false)
+      ).toBe(false);
+    });
+
+    it("accepts clean general game questions", () => {
+      expect(
+        isCacheableGeneralQuestion(
+          "Nên đổi Nyxarchon hay Pandarial trước?",
+          false
+        )
+      ).toBe(true);
+      expect(
+        isCacheableGeneralQuestion(
+          "Chính xác chống Boss chặn đòn thế nào?",
+          false
+        )
+      ).toBe(true);
+    });
+  });
+
+  describe("server RAM cache", () => {
+    it("normalizes accents, case, and punctuation for cache hits", () => {
+      setServerCachedAnswer(
+        "Nên đổi Nyxarchon hay Pandarial?",
+        "Ưu tiên Nyxarchon trước cho DPS."
+      );
+
+      const hit = getServerCachedAnswer("nen doi nyxarchon hay pandarial");
+      expect(hit).not.toBeNull();
+      expect(hit!.answer).toBe("Ưu tiên Nyxarchon trước cho DPS.");
+      expect(typeof hit!.createdAt).toBe("number");
+    });
+
+    it("ignores empty key or empty answer", () => {
+      setServerCachedAnswer("   ", "valid answer");
+      setServerCachedAnswer("valid question here", "   ");
+      expect(getServerCachedAnswer("   ")).toBeNull();
+      expect(getServerCachedAnswer("valid question here")).toBeNull();
+    });
+
+    it("enforces 100-entry LRU cap and evicts least-recently-used entries", () => {
+      for (let i = 1; i <= 100; i++) {
+        setServerCachedAnswer(`cau hoi chung thu ${i}`, `tra loi ${i}`);
+      }
+
+      // Touch entry #1 so entry #2 becomes the least-recently-used entry
+      expect(getServerCachedAnswer("cau hoi chung thu 1")?.answer).toBe(
+        "tra loi 1"
+      );
+
+      // Adding entry #101 should evict entry #2, keeping entry #1 and #101
+      setServerCachedAnswer("cau hoi chung thu 101", "tra loi 101");
+
+      expect(getServerCachedAnswer("cau hoi chung thu 2")).toBeNull();
+      expect(getServerCachedAnswer("cau hoi chung thu 1")?.answer).toBe(
+        "tra loi 1"
+      );
+      expect(getServerCachedAnswer("cau hoi chung thu 101")?.answer).toBe(
+        "tra loi 101"
+      );
+    });
+  });
+});
