@@ -147,6 +147,9 @@ const PERSONAL_CUES: readonly string[] = [
   "hinh nay",
   "anh nay",
   "bo do nay",
+  "cap nay",
+  "hien tai",
+  "ho so",
 ];
 
 const PERSONAL_STAT_PATTERNS: readonly RegExp[] = [

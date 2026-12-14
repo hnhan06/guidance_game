@@ -390,16 +390,54 @@ function buildProfileSummary(profile?: Partial<PowerAuditInput>): string | null 
   };
 
   const report = analyzeCurrentPower(merged);
-  const topWarning = report.warnings[0] ? `Cảnh báo: ${report.warnings[0]}` : null;
+
+  const masteryAndResParts = [
+    `TT Nguyên Tố ${merged.elementalMasteryFlat ?? 0}`,
+    `TT Vật Lý ${merged.physicalMasteryFlat ?? 0}`,
+    `Kháng NT ${merged.elementalResFlat ?? 0}`,
+    `Kháng VL ${merged.physicalResFlat ?? 0}`,
+    `BUFF ST ${merged.buffDmgPct ?? 0}%`,
+    `BUFF Trị Liệu ${merged.healBuffPct ?? 0}%`,
+    `ST Quái ${merged.monsterDmgPct ?? 0}%`,
+  ];
+
+  const harmonyParts = [
+    merged.harmonyWind ? `Gió ${merged.harmonyWind}` : null,
+    merged.harmonyWater ? `Nước ${merged.harmonyWater}` : null,
+    merged.harmonyFire ? `Lửa ${merged.harmonyFire}` : null,
+    merged.harmonyLight ? `Sáng ${merged.harmonyLight}` : null,
+    merged.harmonyDark ? `Tối ${merged.harmonyDark}` : null,
+  ].filter(Boolean);
+
+  const benchmarkLines = report.statBenchmarks.map(
+    (b) => `- ${b.label}: ${b.currentDisplay} vs ${b.targetDisplay} [${b.statusLabel}]`
+  );
+
+  const warningLines = report.warnings.map((w) => `- ${w}`);
+
+  const gachaInventoryLine = `Túi Gacha: Tinh Lệ ${merged.stellatie.toLocaleString("vi-VN")}, Vé Kỹ Năng ${merged.skillTickets.toLocaleString("vi-VN")}, Thần Tinh ${merged.dawnium.toLocaleString("vi-VN")}, Tinh Thể Ảo Thú ${merged.petCrystals.toLocaleString("vi-VN")}, Năng Lượng Thần Thụ ${merged.aurodrasilEnergy.toLocaleString("vi-VN")}.`;
+
+  const buildNoteLines = [
+    merged.equipmentNote ? `- Trang bị: ${merged.equipmentNote}` : null,
+    merged.relicNote ? `- Cổ Vật: ${merged.relicNote}` : null,
+    merged.equippedSkillsNote ? `- Bộ Skill: ${merged.equippedSkillsNote}` : null,
+    merged.fantomonTeamNote ? `- Đội hình Ảo Thú: ${merged.fantomonTeamNote}` : null,
+  ].filter(Boolean);
+
   const topAction = report.realPowerActions[0]
     ? `Ưu tiên Real DPS: ${report.realPowerActions[0]}`
     : null;
 
   return [
-    `Hồ sơ nhân vật đang gắn: Cấp ${merged.level} (${report.detectedTier}), Lực Chiến ${merged.combatPower.toLocaleString("vi-VN")} (${report.lcRatioPct}% mốc chuẩn), Nhánh ${merged.classBranch}, Ngân sách ${merged.budget}, Ngày SV ${merged.serverDay}, Map: ${merged.currentMap || "Chưa ghi"}.`,
+    `Hồ sơ nhân vật đang gắn: Cấp ${merged.level} (${report.detectedTier}), Lực Chiến ${merged.combatPower.toLocaleString("vi-VN")} (${report.lcRatioPct}% mốc chuẩn), Nhánh ${merged.classBranch}, Ngân sách ${merged.budget}, Ngày SV ${merged.serverDay}, Map: ${merged.currentMap || "Chưa ghi"}, Tổng cấp nghề ${merged.totalClassLevel}/48 (T2 ${merged.t2ClassLevel}/16).`,
     `Chỉ số chính: Crit ${merged.critRatePct}%, Chính Xác ${merged.accuracyPct}%, Chặn ${merged.blockRatePct}%, SPD ${merged.playerSpd} (Boss ${merged.bossSpd}).`,
+    `Chỉ số nâng cao: ${masteryAndResParts.join(", ")}.`,
+    harmonyParts.length > 0 ? `Hòa Hợp Cổ Vật: ${harmonyParts.join(", ")}.` : null,
     `Đánh giá Rule Engine: ${report.lcVerdictSummary}`,
-    topWarning,
+    benchmarkLines.length > 0 ? `Đối chiếu Mốc Chỉ Số:\n${benchmarkLines.join("\n")}` : null,
+    warningLines.length > 0 ? `Cảnh báo Rule Engine:\n${warningLines.join("\n")}` : null,
+    gachaInventoryLine,
+    buildNoteLines.length > 0 ? `Ghi chú Build:\n${buildNoteLines.join("\n")}` : null,
     topAction,
   ]
     .filter(Boolean)
@@ -506,7 +544,7 @@ export async function* streamGameChat(
   const cacheable = isCacheableGeneralQuestion(question, hasImages);
 
   // 1. Server cache & direct static knowledge match (0 fetch calls)
-  if (!payload.forceRefresh && !hasImages) {
+  if (!payload.forceRefresh && cacheable) {
     const cached = getServerCachedAnswer(question);
     if (cached) {
       yield { type: "meta", source: "cache", sourceCitations: [] };
@@ -543,7 +581,8 @@ export async function* streamGameChat(
   const ragQuery = question || "trang bị chỉ số lực chiến sword x staff";
   const chunks = retrieveKnowledge(ragQuery, 6);
   const sourceCitations = Array.from(new Set(chunks.map((c) => c.source)));
-  const profileSummary = buildProfileSummary(payload.profile);
+  // Keep cacheable general answers 100% generic so personal stats/history never leak across users
+  const profileSummary = cacheable ? null : buildProfileSummary(payload.profile);
 
   const apiKey = (options?.apiKey ?? process.env.GEMINI_API_KEY ?? "").trim();
   const fetchFn = options?.fetchFn ?? fetch;
@@ -564,7 +603,7 @@ export async function* streamGameChat(
     return;
   }
 
-  const recentHistory = (payload.history ?? []).slice(-6);
+  const recentHistory = cacheable ? [] : (payload.history ?? []).slice(-6);
   const contents: Array<{
     role: "user" | "model";
     parts: Array<

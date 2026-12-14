@@ -369,6 +369,7 @@ export function FloatingGameChat() {
   const stopStreaming = useCallback(() => {
     abortRef.current?.abort();
     abortRef.current = null;
+    isStreamingRef.current = false;
     setIsStreaming(false);
   }, []);
 
@@ -385,6 +386,7 @@ export function FloatingGameChat() {
 
       if (!trimmedQuestion && imagesToSend.length === 0) return;
 
+      isStreamingRef.current = true;
       setChatError(null);
       setImageError(null);
 
@@ -415,6 +417,7 @@ export function FloatingGameChat() {
           };
           setMessages((prev) => [...prev, userMsg, cachedMsg]);
           setInputValue("");
+          isStreamingRef.current = false;
           return;
         }
       }
@@ -601,8 +604,9 @@ export function FloatingGameChat() {
       } finally {
         if (abortRef.current === controller) {
           abortRef.current = null;
+          isStreamingRef.current = false;
+          setIsStreaming(false);
         }
-        setIsStreaming(false);
       }
     },
     [refreshProfile, saveLearnedEntry]
@@ -988,6 +992,7 @@ export function FloatingGameChat() {
                 <textarea
                   ref={textareaRef}
                   rows={1}
+                  maxLength={1500}
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
                   onKeyDown={handleComposerKeyDown}

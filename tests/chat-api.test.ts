@@ -315,4 +315,158 @@ describe("API Route /api/chat & Non-Truncating Gemini SSE Streaming", () => {
     expect(done?.type === "done" && done.source).toBe("fallback");
     expect(done?.type === "done" && done.fullText).toContain("Cấp 55");
   });
+
+  it("keeps cacheable general question prompts generic without leaking attached profile or history", async () => {
+    const capturedBodies: Array<Record<string, unknown>> = [];
+    const mockFetch = (async (_input: RequestInfo | URL, init?: RequestInit) => {
+      capturedBodies.push(
+        JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>
+      );
+      return makeChunkedSseResponse([
+        `data: ${JSON.stringify({
+          candidates: [
+            {
+              content: {
+                parts: [
+                  {
+                    text: "Câu trả lời chung cho mọi người chơi về lộ trình Hiền Triết.",
+                  },
+                ],
+              },
+            },
+          ],
+        })}\n\n`,
+      ]);
+    }) as unknown as typeof fetch;
+
+    const events: ChatStreamEvent[] = [];
+    for await (const evt of streamGameChat(
+      {
+        question: "Lộ trình build đồ và kỹ năng cho Hiền Triết đi leo tháp Mùa 2 thế nào?",
+        history: [
+          { role: "user", content: "Lịch sử riêng tư của User A: acc 987654 LC" },
+          { role: "assistant", content: "Phản hồi riêng cho User A" },
+        ],
+        profile: {
+          level: 77,
+          combatPower: 987654,
+          classBranch: "sage",
+          healBuffPct: 42,
+          elementalMasteryFlat: 1350,
+          equipmentNote: "Gậy riêng User A",
+        },
+      },
+      { apiKey: "secret-test-key", fetchFn: mockFetch }
+    )) {
+      events.push(evt);
+    }
+
+    expect(capturedBodies).toHaveLength(1);
+    const contents = capturedBodies[0].contents as Array<{
+      role: string;
+      parts: Array<{ text?: string }>;
+    }>;
+    // Only the single generic user turn should be sent (no history turns)
+    expect(contents).toHaveLength(1);
+    const promptText = contents[0].parts[0].text ?? "";
+    expect(promptText).not.toContain("Cấp 77");
+    expect(promptText).not.toContain("987.654");
+    expect(promptText).not.toContain("987654");
+    expect(promptText).not.toContain("Gậy riêng User A");
+    expect(promptText).not.toContain("HỒ SƠ NHÂN VẬT NGƯỜI CHƠI");
+
+    const done = events.find((e) => e.type === "done");
+    expect(done?.type === "done" && done.cacheable).toBe(true);
+  });
+
+  it("injects rich profile summary with statBenchmarks, healBuffPct, and elementalMasteryFlat for personal questions", async () => {
+    const capturedBodies: Array<Record<string, unknown>> = [];
+    const mockFetch = (async (_input: RequestInfo | URL, init?: RequestInit) => {
+      capturedBodies.push(
+        JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>
+      );
+      return makeChunkedSseResponse([
+        `data: ${JSON.stringify({
+          candidates: [
+            {
+              content: {
+                parts: [{ text: "Phân tích chi tiết cho hồ sơ cấp 65 của bạn." }],
+              },
+            },
+          ],
+        })}\n\n`,
+      ]);
+    }) as unknown as typeof fetch;
+
+    const events: ChatStreamEvent[] = [];
+    for await (const evt of streamGameChat(
+      {
+        question: "Phân tích hồ sơ hiện tại của tôi và cách kéo lực chiến ở cấp này?",
+        history: [{ role: "user", content: "Trước đó tôi đã hỏi về map 65" }],
+        profile: {
+          level: 65,
+          combatPower: 420000,
+          serverDay: 18,
+          classBranch: "sage",
+          budget: "light",
+          currentMap: "Rừng Sương Mù",
+          totalClassLevel: 32,
+          t2ClassLevel: 12,
+          critRatePct: 28,
+          accuracyPct: 18,
+          blockRatePct: 15,
+          playerSpd: 620,
+          bossSpd: 650,
+          elementalMasteryFlat: 1480,
+          physicalMasteryFlat: 210,
+          elementalResFlat: 540,
+          physicalResFlat: 390,
+          buffDmgPct: 24,
+          healBuffPct: 37,
+          monsterDmgPct: 19,
+          harmonyWind: 120,
+          harmonyWater: 0,
+          harmonyFire: 85,
+          harmonyLight: 0,
+          harmonyDark: 240,
+          stellatie: 1200,
+          skillTickets: 45,
+          dawnium: 8500,
+          petCrystals: 30,
+          aurodrasilEnergy: 150,
+          equipmentNote: "Vũ khí Cam +15, Mũ Kháng NT",
+          relicNote: "Cổ vật Lôi 3 sao",
+          equippedSkillsNote: "Combo Độc + Triệu Hồi",
+          fantomonTeamNote: "Nyxarchon chính, Pandarial phụ",
+        },
+      },
+      { apiKey: "secret-test-key", fetchFn: mockFetch }
+    )) {
+      events.push(evt);
+    }
+
+    expect(capturedBodies).toHaveLength(1);
+    const contents = capturedBodies[0].contents as Array<{
+      role: string;
+      parts: Array<{ text?: string }>;
+    }>;
+    // Recent history + current user turn
+    expect(contents).toHaveLength(2);
+    const promptText = contents[1].parts[0].text ?? "";
+    expect(promptText).toContain("HỒ SƠ NHÂN VẬT NGƯỜI CHƠI");
+    expect(promptText).toContain("32/48");
+    expect(promptText).toContain("12/16");
+    expect(promptText).toContain("1480");
+    expect(promptText).toContain("37%");
+    expect(promptText).toContain("vs");
+    expect(promptText).toContain("[");
+    expect(promptText).toContain("Gió 120");
+    expect(promptText).toContain("Tối 240");
+    expect(promptText).not.toContain("Nước 0");
+    expect(promptText).toContain("Vũ khí Cam +15");
+    expect(promptText).toContain("Nyxarchon chính");
+
+    const done = events.find((e) => e.type === "done");
+    expect(done?.type === "done" && done.cacheable).toBe(false);
+  });
 });

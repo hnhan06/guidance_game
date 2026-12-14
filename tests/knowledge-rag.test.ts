@@ -128,6 +128,18 @@ describe("knowledge-rag", () => {
       expect(
         isCacheableGeneralQuestion("nhân vật lv 60 15000 cong có yếu không", false)
       ).toBe(false);
+      expect(
+        isCacheableGeneralQuestion(
+          "Cách kéo lực chiến nhanh nhất ở cấp này?",
+          false
+        )
+      ).toBe(false);
+      expect(
+        isCacheableGeneralQuestion(
+          "Phân tích hồ sơ hiện tại và gợi ý tăng sát thương",
+          false
+        )
+      ).toBe(false);
     });
 
     it("accepts clean general game questions", () => {
