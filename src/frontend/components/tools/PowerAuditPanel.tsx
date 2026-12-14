@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { analyzeCurrentPower, parseGameNumber } from "@/extensions/power-audit";
 import type {
   BudgetTier,
@@ -106,7 +106,7 @@ const BENCHMARK_STATUS_STYLES: Record<
     border: "border-sky-500/30",
   },
   wasted: {
-    pill: "border-fuchsia-500/40 bg-fuchsia-500/15 text-fuchsia-400",
+    pill: "border-fuchsia-500/40 bg-fuchsia-500/15 text-fuchsia-400 [[data-theme='light']_&]:text-fuchsia-700",
     bar: "bg-fuchsia-500",
     border: "border-fuchsia-500/35",
   },
@@ -141,6 +141,7 @@ function GameNumberField({
   accent?: "boss" | "def";
   step?: number;
 }) {
+  const inputId = useId();
   const [text, setText] = useState(String(value));
   const [focused, setFocused] = useState(false);
 
@@ -153,11 +154,14 @@ function GameNumberField({
   };
 
   return (
-    <label className="space-y-1 text-xs">
-      <span className="flex items-center justify-between gap-1 text-slate-300">
+    <div className="space-y-1 text-xs">
+      <label
+        htmlFor={inputId}
+        className="flex items-center justify-between gap-1 text-slate-300"
+      >
         <span className="truncate font-semibold">{label}</span>
         {suffix && <span className="shrink-0 font-mono text-[10px] text-slate-400">{suffix}</span>}
-      </span>
+      </label>
       <div
         className={`flex items-center overflow-hidden rounded-xl border bg-[#0b0f19] ${
           accent === "boss"
@@ -174,6 +178,7 @@ function GameNumberField({
           −
         </button>
         <input
+          id={inputId}
           type="text"
           inputMode="decimal"
           value={displayValue}
@@ -199,7 +204,7 @@ function GameNumberField({
         </button>
       </div>
       {hint && <span className="block text-[10px] leading-snug text-slate-400">{hint}</span>}
-    </label>
+    </div>
   );
 }
 
@@ -749,7 +754,7 @@ export function PowerAuditPanel() {
             <span className="rounded-full border border-sky-500/40 bg-sky-500/15 px-2 py-0.5 text-sky-300">
               Vượt nhịp
             </span>
-            <span className="rounded-full border border-fuchsia-500/40 bg-fuchsia-500/15 px-2 py-0.5 text-fuchsia-400">
+            <span className="rounded-full border border-fuchsia-500/40 bg-fuchsia-500/15 px-2 py-0.5 text-fuchsia-400 [[data-theme='light']_&]:text-fuchsia-700">
               LC Ảo / Dư
             </span>
           </div>
