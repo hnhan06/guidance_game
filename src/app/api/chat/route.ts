@@ -1,13 +1,124 @@
 import { streamGameChat } from "@/backend/gemini-advisor";
-import type { ChatRequestPayload, PowerAuditInput } from "@/database/types";
+import type {
+  BudgetTier,
+  ChatRequestPayload,
+  ClassBranchSlug,
+  PowerAuditInput,
+} from "@/database/types";
 
 const ALLOWED_MIME = new Set(["image/png", "image/jpeg", "image/webp"]);
+const VALID_CLASSES = new Set<ClassBranchSlug>([
+  "sorcerer",
+  "sage",
+  "duelist",
+  "knight",
+]);
+const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid"]);
 const BASE64_REGEX = /^[A-Za-z0-9+/=\r\n]+$/;
 const MAX_QUESTION_LEN = 1500;
 const MAX_HISTORY_ITEMS = 12;
 const MAX_HISTORY_CONTENT_LEN = 2000;
 const MAX_IMAGES = 3;
 const MAX_TOTAL_IMAGE_BASE64_LEN = 3_500_000;
+const MAX_PROFILE_NOTE_LEN = 300;
+
+function finiteNonNeg(val: unknown): number | undefined {
+  return typeof val === "number" && Number.isFinite(val)
+    ? Math.max(0, val)
+    : undefined;
+}
+
+function safeNote(val: unknown): string | undefined {
+  return typeof val === "string"
+    ? val.trim().slice(0, MAX_PROFILE_NOTE_LEN)
+    : undefined;
+}
+
+const PROFILE_NUMERIC_KEYS = [
+  "level",
+  "combatPower",
+  "serverDay",
+  "totalClassLevel",
+  "t2ClassLevel",
+  "atkFlat",
+  "defFlat",
+  "hpFlat",
+  "playerSpd",
+  "bossSpd",
+  "critRatePct",
+  "critDmgPct",
+  "critResPct",
+  "blockRatePct",
+  "blockDmgResPct",
+  "accuracyPct",
+  "buffDmgPct",
+  "dmgResPct",
+  "healBuffPct",
+  "monsterDmgPct",
+  "monsterDmgResPct",
+  "effectHitFlat",
+  "effectResFlat",
+  "elementalMasteryFlat",
+  "elementalMasteryPct",
+  "elementalResFlat",
+  "physicalMasteryFlat",
+  "physicalResFlat",
+  "harmonyWind",
+  "harmonyWater",
+  "harmonyFire",
+  "harmonyLight",
+  "harmonyDark",
+  "stellatie",
+  "skillTickets",
+  "dawnium",
+  "fateFruits",
+  "petCrystals",
+  "aurodrasilEnergy",
+  "spareGearShards",
+  "relicRollPct",
+] as const;
+
+const PROFILE_STRING_KEYS = [
+  "currentMap",
+  "equipmentNote",
+  "relicNote",
+  "equippedSkillsNote",
+  "fantomonTeamNote",
+  "userQuestion",
+] as const;
+
+function sanitizeProfile(raw: Record<string, unknown>): Partial<PowerAuditInput> {
+  const clean: Partial<PowerAuditInput> = {};
+
+  if (
+    typeof raw.classBranch === "string" &&
+    VALID_CLASSES.has(raw.classBranch as ClassBranchSlug)
+  ) {
+    clean.classBranch = raw.classBranch as ClassBranchSlug;
+  }
+  if (
+    typeof raw.budget === "string" &&
+    VALID_BUDGETS.has(raw.budget as BudgetTier)
+  ) {
+    clean.budget = raw.budget as BudgetTier;
+  }
+
+  for (const key of PROFILE_NUMERIC_KEYS) {
+    const num = finiteNonNeg(raw[key]);
+    if (num !== undefined) {
+      clean[key] = key === "relicRollPct" ? Math.min(100, num) : num;
+    }
+  }
+
+  for (const key of PROFILE_STRING_KEYS) {
+    const str = safeNote(raw[key]);
+    if (str !== undefined) {
+      clean[key] = str;
+    }
+  }
+
+  return clean;
+}
 
 function jsonError(message: string, status = 400): Response {
   return new Response(JSON.stringify({ error: message }), {
@@ -138,13 +249,13 @@ function validateChatPayload(
     forceRefresh = b.forceRefresh;
   }
 
-  // Validate profile (optional plain object)
+  // Validate & sanitize profile (optional plain object)
   let profile: Partial<PowerAuditInput> | undefined;
   if (b.profile !== undefined) {
     if (!b.profile || typeof b.profile !== "object" || Array.isArray(b.profile)) {
       return { ok: false, error: "Trường profile phải là một object." };
     }
-    profile = b.profile as Partial<PowerAuditInput>;
+    profile = sanitizeProfile(b.profile as Record<string, unknown>);
   }
 
   return {
@@ -176,27 +287,45 @@ export async function POST(req: Request): Promise<Response> {
   const apiKey = headerKey || process.env.GEMINI_API_KEY;
   const encoder = new TextEncoder();
 
+  let cancelled = false;
+
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       try {
         for await (const evt of streamGameChat(validated.data, { apiKey })) {
+          if (cancelled) break;
           controller.enqueue(encoder.encode(`data: ${JSON.stringify(evt)}\n\n`));
         }
       } catch {
-        const errEvt = {
-          type: "done",
-          fullText:
-            "Đã xảy ra lỗi ngoài ý muốn trong quá trình tạo câu trả lời. Vui lòng thử lại.",
-          source: "fallback",
-          cacheable: false,
-          fallbackReason: "Lỗi luồng SSE nội bộ.",
-        };
-        controller.enqueue(
-          encoder.encode(`data: ${JSON.stringify(errEvt)}\n\n`)
-        );
+        if (!cancelled) {
+          const errEvt = {
+            type: "done",
+            fullText:
+              "Đã xảy ra lỗi ngoài ý muốn trong quá trình tạo câu trả lời. Vui lòng thử lại.",
+            source: "fallback",
+            cacheable: false,
+            fallbackReason: "Lỗi luồng SSE nội bộ.",
+          };
+          try {
+            controller.enqueue(
+              encoder.encode(`data: ${JSON.stringify(errEvt)}\n\n`)
+            );
+          } catch {
+            // Stream already closed by client disconnect
+          }
+        }
       } finally {
-        controller.close();
+        if (!cancelled) {
+          try {
+            controller.close();
+          } catch {
+            // Stream already closed
+          }
+        }
       }
+    },
+    cancel() {
+      cancelled = true;
     },
   });
 

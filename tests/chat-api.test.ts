@@ -273,4 +273,46 @@ describe("API Route /api/chat & Non-Truncating Gemini SSE Streaming", () => {
     expect(done?.type === "done" && done.fallbackReason).toBeTruthy();
     expect(done?.type === "done" && done.fullText.length).toBeGreaterThan(40);
   });
+
+  it("sanitizes malformed profile fields (null/undefined numbers) without throwing TypeError", async () => {
+    process.env.GEMINI_API_KEY = "";
+
+    // 1. Direct streamGameChat call with null combatPower
+    const directEvents: ChatStreamEvent[] = [];
+    for await (const evt of streamGameChat(
+      {
+        question: "Mình cấp 55 nên tăng gì?",
+        profile: {
+          level: 55,
+          combatPower: null as unknown as number,
+          playerSpd: undefined,
+        },
+      },
+      { apiKey: "" }
+    )) {
+      directEvents.push(evt);
+    }
+    const directDone = directEvents.find((e) => e.type === "done");
+    expect(directDone?.type === "done" && directDone.source).toBe("fallback");
+    expect(directDone?.type === "done" && directDone.fullText).toContain("Cấp 55");
+
+    // 2. HTTP /api/chat route call with null combatPower & invalid enum values
+    const res = await POST(
+      makeChatReq({
+        question: "Mình cấp 55 nên tăng gì?",
+        profile: {
+          level: 55,
+          combatPower: null,
+          classBranch: "invalid_branch",
+          budget: "whale_999",
+          currentMap: "X".repeat(500),
+        },
+      })
+    );
+    expect(res.status).toBe(200);
+    const events = await readSseEvents(res);
+    const done = events.find((e) => e.type === "done");
+    expect(done?.type === "done" && done.source).toBe("fallback");
+    expect(done?.type === "done" && done.fullText).toContain("Cấp 55");
+  });
 });

@@ -1,6 +1,8 @@
 import type {
+  BudgetTier,
   ChatRequestPayload,
   ChatSourceType,
+  ClassBranchSlug,
   PowerAuditInput,
   PowerAuditReport,
 } from "@/database/types";
@@ -303,33 +305,88 @@ export async function generateGeminiAdvice(
   };
 }
 
+const VALID_CLASSES = new Set<ClassBranchSlug>([
+  "sorcerer",
+  "sage",
+  "duelist",
+  "knight",
+]);
+const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid"]);
+
+function finiteNonNeg(val: unknown, fallback = 0): number {
+  return typeof val === "number" && Number.isFinite(val)
+    ? Math.max(0, val)
+    : fallback;
+}
+
+function safeNote(val: unknown, maxLen = 300): string {
+  return typeof val === "string" ? val.trim().slice(0, maxLen) : "";
+}
+
 function buildProfileSummary(profile?: Partial<PowerAuditInput>): string | null {
   if (!profile || Object.keys(profile).length === 0) return null;
 
+  const p = profile as Record<string, unknown>;
+  const classBranch: ClassBranchSlug =
+    typeof p.classBranch === "string" &&
+    VALID_CLASSES.has(p.classBranch as ClassBranchSlug)
+      ? (p.classBranch as ClassBranchSlug)
+      : "sorcerer";
+  const budget: BudgetTier =
+    typeof p.budget === "string" && VALID_BUDGETS.has(p.budget as BudgetTier)
+      ? (p.budget as BudgetTier)
+      : "f2p";
+
   const merged: PowerAuditInput = {
-    level: profile.level ?? 1,
-    combatPower: profile.combatPower ?? 0,
-    serverDay: profile.serverDay ?? 1,
-    classBranch: profile.classBranch ?? "sorcerer",
-    budget: profile.budget ?? "f2p",
-    currentMap: profile.currentMap ?? "",
-    totalClassLevel: profile.totalClassLevel ?? 0,
-    t2ClassLevel: profile.t2ClassLevel ?? 0,
-    playerSpd: profile.playerSpd ?? 0,
-    bossSpd: profile.bossSpd ?? 0,
-    critRatePct: profile.critRatePct ?? 0,
-    blockRatePct: profile.blockRatePct ?? 0,
-    accuracyPct: profile.accuracyPct ?? 0,
-    elementalMasteryPct: profile.elementalMasteryPct ?? 0,
-    stellatie: profile.stellatie ?? 0,
-    skillTickets: profile.skillTickets ?? 0,
-    dawnium: profile.dawnium ?? 0,
-    fateFruits: profile.fateFruits ?? 0,
-    petCrystals: profile.petCrystals ?? 0,
-    aurodrasilEnergy: profile.aurodrasilEnergy ?? 0,
-    spareGearShards: profile.spareGearShards ?? 0,
-    relicRollPct: profile.relicRollPct ?? 0,
-    ...profile,
+    level: Math.max(1, finiteNonNeg(p.level, 1)),
+    combatPower: finiteNonNeg(p.combatPower, 0),
+    serverDay: Math.max(1, finiteNonNeg(p.serverDay, 1)),
+    classBranch,
+    budget,
+    currentMap: safeNote(p.currentMap, 120),
+    totalClassLevel: finiteNonNeg(p.totalClassLevel, 0),
+    t2ClassLevel: finiteNonNeg(p.t2ClassLevel, 0),
+    atkFlat: finiteNonNeg(p.atkFlat, 0),
+    defFlat: finiteNonNeg(p.defFlat, 0),
+    hpFlat: finiteNonNeg(p.hpFlat, 0),
+    playerSpd: finiteNonNeg(p.playerSpd, 0),
+    bossSpd: finiteNonNeg(p.bossSpd, 0),
+    critRatePct: finiteNonNeg(p.critRatePct, 0),
+    critDmgPct: finiteNonNeg(p.critDmgPct, 50),
+    critResPct: finiteNonNeg(p.critResPct, 0),
+    blockRatePct: finiteNonNeg(p.blockRatePct, 0),
+    blockDmgResPct: finiteNonNeg(p.blockDmgResPct, 100),
+    accuracyPct: finiteNonNeg(p.accuracyPct, 0),
+    buffDmgPct: finiteNonNeg(p.buffDmgPct, 0),
+    dmgResPct: finiteNonNeg(p.dmgResPct, 0),
+    healBuffPct: finiteNonNeg(p.healBuffPct, 0),
+    monsterDmgPct: finiteNonNeg(p.monsterDmgPct, 0),
+    monsterDmgResPct: finiteNonNeg(p.monsterDmgResPct, 0),
+    effectHitFlat: finiteNonNeg(p.effectHitFlat, 0),
+    effectResFlat: finiteNonNeg(p.effectResFlat, 0),
+    elementalMasteryFlat: finiteNonNeg(p.elementalMasteryFlat, 0),
+    elementalMasteryPct: finiteNonNeg(p.elementalMasteryPct, 0),
+    elementalResFlat: finiteNonNeg(p.elementalResFlat, 0),
+    physicalMasteryFlat: finiteNonNeg(p.physicalMasteryFlat, 0),
+    physicalResFlat: finiteNonNeg(p.physicalResFlat, 0),
+    harmonyWind: finiteNonNeg(p.harmonyWind, 0),
+    harmonyWater: finiteNonNeg(p.harmonyWater, 0),
+    harmonyFire: finiteNonNeg(p.harmonyFire, 0),
+    harmonyLight: finiteNonNeg(p.harmonyLight, 0),
+    harmonyDark: finiteNonNeg(p.harmonyDark, 0),
+    equipmentNote: safeNote(p.equipmentNote, 300),
+    relicNote: safeNote(p.relicNote, 300),
+    equippedSkillsNote: safeNote(p.equippedSkillsNote, 300),
+    fantomonTeamNote: safeNote(p.fantomonTeamNote, 300),
+    stellatie: finiteNonNeg(p.stellatie, 0),
+    skillTickets: finiteNonNeg(p.skillTickets, 0),
+    dawnium: finiteNonNeg(p.dawnium, 0),
+    fateFruits: finiteNonNeg(p.fateFruits, 0),
+    petCrystals: finiteNonNeg(p.petCrystals, 0),
+    aurodrasilEnergy: finiteNonNeg(p.aurodrasilEnergy, 0),
+    spareGearShards: finiteNonNeg(p.spareGearShards, 0),
+    relicRollPct: Math.min(100, finiteNonNeg(p.relicRollPct, 0)),
+    userQuestion: safeNote(p.userQuestion, 300),
   };
 
   const report = analyzeCurrentPower(merged);
