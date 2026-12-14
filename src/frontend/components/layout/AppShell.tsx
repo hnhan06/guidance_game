@@ -26,6 +26,10 @@ const GlobalSearchModal = dynamic(
   { ssr: false }
 );
 
+const FloatingGameChat = dynamic(() => import("../chat/FloatingGameChat"), {
+  ssr: false,
+});
+
 const THEME_OPTIONS: Array<{ key: AppTheme; label: string; icon: typeof Sun }> = [
   { key: "default", label: "Mặc định", icon: Palette },
   { key: "dark", label: "Tối", icon: Moon },
@@ -205,6 +209,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </nav>
 
       {searchOpen && <GlobalSearchModal open={searchOpen} onClose={closeSearch} />}
+      <FloatingGameChat />
     </div>
   );
 }
