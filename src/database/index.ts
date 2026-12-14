@@ -5,3 +5,4 @@ export * from "./fantomons";
 export * from "./relics";
 export * from "./mechanics";
 export * from "./faq";
+export * from "./knowledge-base";

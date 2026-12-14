@@ -304,6 +304,70 @@ export interface InventoryVerdict {
   advice: string;
 }
 
+export type StatBenchmarkStatus =
+  | "critical_low"
+  | "low"
+  | "optimal"
+  | "excess"
+  | "wasted";
+
+export interface StatBenchmarkItem {
+  id: string;
+  label: string;
+  currentDisplay: string;
+  targetDisplay: string;
+  status: StatBenchmarkStatus;
+  statusLabel: string;
+  fillPct: number; // 0-100 finite integer
+  sourceNote: string;
+  actionTip: string;
+}
+
+export interface CpRecoveryStage {
+  stage: 1 | 2 | 3;
+  title: string;
+  badge: string;
+  actions: string[];
+}
+
+export interface VerifiedKnowledgeChunk {
+  id: string;
+  topic: string;
+  title: string;
+  source: string;
+  keywords: string[];
+  directAnswer: string;
+  details: string;
+}
+
+export type ChatSourceType = "knowledge_base" | "cache" | "gemini" | "fallback";
+
+export interface ChatMessage {
+  id: string;
+  role: "user" | "assistant";
+  content: string;
+  source?: ChatSourceType;
+  modelUsed?: string;
+  sourceCitations?: string[];
+  questionForRefresh?: string;
+  createdAt: number;
+}
+
+export interface LearnedQaEntry {
+  key: string;
+  question: string;
+  answer: string;
+  createdAt: number;
+}
+
+export interface ChatRequestPayload {
+  question: string;
+  history?: Array<{ role: "user" | "assistant"; content: string }>;
+  profile?: Partial<PowerAuditInput>;
+  images?: Array<{ base64: string; mimeType: string }>;
+  forceRefresh?: boolean;
+}
+
 export interface PowerAuditReport {
   detectedTier: TierId;
   expectedLcForLevel: number;
@@ -316,4 +380,6 @@ export interface PowerAuditReport {
   gachaDecisions: GachaDecision[];
   inventoryVerdicts: InventoryVerdict[];
   warnings: string[];
+  statBenchmarks: StatBenchmarkItem[];
+  cpRecoveryPlan: CpRecoveryStage[];
 }

@@ -2,10 +2,13 @@ import { CLASS_BRANCHES } from "@/database/classes";
 import { LC_BENCHMARKS } from "@/database/roadmap";
 import type {
   AuditSeverity,
+  CpRecoveryStage,
   GachaDecision,
   InventoryVerdict,
   PowerAuditInput,
   PowerAuditReport,
+  StatBenchmarkItem,
+  StatBenchmarkStatus,
   TierId,
 } from "@/database/types";
 import { calculateSpdAnalysis } from "./spd-calculator";
@@ -59,6 +62,384 @@ function interpolateExpectedLc(level: number): number {
     }
   }
   return first.targetLc;
+}
+
+function clampFillPct(value: number): number {
+  if (!Number.isFinite(value)) return 0;
+  return Math.max(0, Math.min(100, Math.round(value)));
+}
+
+function safeNonNeg(value: number | undefined): number {
+  return typeof value === "number" && Number.isFinite(value) ? Math.max(0, value) : 0;
+}
+
+const CRIT_TIER_BANDS: Record<TierId, [number, number]> = {
+  T1: [10, 20],
+  T2: [18, 30],
+  T3: [30, 50],
+  T4: [45, 65],
+};
+
+const ACCURACY_TIER_BANDS: Record<TierId, [number, number]> = {
+  T1: [15, 25],
+  T2: [15, 25],
+  T3: [25, 40],
+  T4: [25, 40],
+};
+
+const MASTERY_TIER_FLOORS: Record<TierId, number> = {
+  T1: 300,
+  T2: 700,
+  T3: 1500,
+  T4: 2800,
+};
+
+export function buildStatBenchmarks(
+  rawInput: PowerAuditInput,
+  detectedTier: TierId,
+  combatPower: number,
+  expectedLcForLevel: number,
+  lcRatioPct: number,
+  branchNameVi: string,
+  elementVi: string
+): StatBenchmarkItem[] {
+  const items: StatBenchmarkItem[] = [];
+
+  // 1. Combat Power (LC)
+  let lcStatus: StatBenchmarkStatus = "optimal";
+  let lcStatusLabel = "Chuẩn nhịp";
+  if (lcRatioPct < 80) {
+    lcStatus = "critical_low";
+    lcStatusLabel = "Hụt mạnh";
+  } else if (lcRatioPct < 95) {
+    lcStatus = "low";
+    lcStatusLabel = "Hơi thấp";
+  } else if (lcRatioPct > 125) {
+    lcStatus = "excess";
+    lcStatusLabel = "Vượt nhịp";
+  }
+  items.push({
+    id: "lc",
+    label: `Lực Chiến (${detectedTier})`,
+    currentDisplay: `${combatPower.toLocaleString("vi-VN")} LC (${lcRatioPct}%)`,
+    targetDisplay: `~${expectedLcForLevel.toLocaleString("vi-VN")} LC (95–125%)`,
+    status: lcStatus,
+    statusLabel: lcStatusLabel,
+    fillPct: clampFillPct(lcRatioPct),
+    sourceNote: "Mốc tiến độ Cẩm nang VN & TapTap theo cấp độ nhân vật.",
+    actionTip:
+      lcRatioPct < 95
+        ? "Kéo nhanh bằng 4 ô Cổ Vật 1 nguyên tố, Ngọc bậc cao (1,5x) và bố cục Ảo Thú 100/50/20."
+        : "Đã đạt/vượt mốc LC chuẩn — ưu tiên chuyển hóa sang Sát Thương Thực thay vì nuôi LC ảo.",
+  });
+
+  // 2. Speed (SPD)
+  const playerSpd = safeNonNeg(rawInput.playerSpd);
+  const bossSpd = safeNonNeg(rawInput.bossSpd);
+  if (bossSpd > 0) {
+    const ratio = playerSpd / bossSpd;
+    const ratioRounded = Math.round(ratio * 100) / 100;
+    let spdStatus: StatBenchmarkStatus = "optimal";
+    let spdStatusLabel = "Tối ưu";
+    let spdTip = "Giữ SPD trong vùng 1.0x–1.99x so với Boss để đánh trước mà không lãng phí dòng phụ.";
+    if (ratio < 1.0) {
+      spdStatus = "low";
+      spdStatusLabel = "Chậm hơn Boss";
+      spdTip = "Bổ sung SPD từ Giày/Ngọc/Ảo Thú để vượt ngưỡng ≥ 1.0x SPD của Boss.";
+    } else if (ratio >= 2.0) {
+      spdStatus = "excess";
+      spdStatusLabel = "Dư SPD (LC ảo)";
+      spdTip =
+        "Cảnh báo LC ảo: chỉ 8 SPD ≈ 25 LC nhưng không tăng sát thương mỗi đòn. Chuyển bớt dòng SPD dư tại Micaela sang Chí Mạng / Tinh Thông.";
+    }
+    items.push({
+      id: "spd",
+      label: "Tốc Độ (SPD vs Boss)",
+      currentDisplay: `${playerSpd.toLocaleString("vi-VN")} (${ratioRounded}x Boss)`,
+      targetDisplay: "1.0x – 1.99x SPD Boss",
+      status: spdStatus,
+      statusLabel: spdStatusLabel,
+      fillPct: clampFillPct((ratio / 2) * 100),
+      sourceNote: "TapTap & Bahamut: 8 SPD ≈ 25 LC — vượt 2.0x dễ tạo LC ảo.",
+      actionTip: spdTip,
+    });
+  } else {
+    items.push({
+      id: "spd",
+      label: "Tốc Độ (SPD vs Boss)",
+      currentDisplay: `${playerSpd.toLocaleString("vi-VN")} SPD`,
+      targetDisplay: "Nhập SPD Boss để đo tỷ lệ",
+      status: "optimal",
+      statusLabel: "Chưa nhập SPD Boss",
+      fillPct: 50,
+      sourceNote: "TapTap & Bahamut: 8 SPD ≈ 25 LC — giữ tỷ lệ 1.0x–1.99x so với Boss.",
+      actionTip: "Nhập SPD của Boss ải hiện tại để kiểm tra ngưỡng ra chiêu và tránh dư LC ảo.",
+    });
+  }
+
+  // 3. Class-specific core combat stats
+  if (rawInput.classBranch !== "knight") {
+    // 3a. Crit Rate
+    const [critMin, critMax] = CRIT_TIER_BANDS[detectedTier];
+    const critVal = safeNonNeg(rawInput.critRatePct);
+    let critStatus: StatBenchmarkStatus = "optimal";
+    let critStatusLabel = "Đạt chuẩn";
+    if (critVal < critMin * 0.5) {
+      critStatus = "critical_low";
+      critStatusLabel = "Cực thấp";
+    } else if (critVal < critMin) {
+      critStatus = "low";
+      critStatusLabel = "Thiếu";
+    }
+    items.push({
+      id: "crit",
+      label: `Tỷ Lệ Chí Mạng (${detectedTier})`,
+      currentDisplay: `${critVal}%`,
+      targetDisplay: `${critMin}–${critMax}%`,
+      status: critStatus,
+      statusLabel: critStatusLabel,
+      fillPct: clampFillPct((critVal / critMax) * 100),
+      sourceNote: "Prydwen & Cẩm nang VN: Mốc Chí Mạng DPS theo bậc T1–T4.",
+      actionTip:
+        critStatus === "optimal"
+          ? "Chí Mạng đạt mốc bậc hiện tại — đảm bảo đi kèm Chính Xác đủ cao để không bị Boss Chặn mất Bạo Kích."
+          : "Kéo gấp từ Rương Cổ Vật Mythic (chọn Tỷ Lệ Chí Mạng), Đồng Hành Lv 50 và chuyển dòng phụ trang bị.",
+    });
+
+    // 3b. Accuracy
+    const [accMin, accMax] = ACCURACY_TIER_BANDS[detectedTier];
+    const accVal = safeNonNeg(rawInput.accuracyPct);
+    let accStatus: StatBenchmarkStatus = "optimal";
+    let accStatusLabel = "Đạt chuẩn";
+    if (accVal < 8) {
+      accStatus = "critical_low";
+      accStatusLabel = "Cực thấp";
+    } else if (accVal <= 10 || accVal < accMin) {
+      accStatus = "low";
+      accStatusLabel = "Thiếu";
+    }
+    items.push({
+      id: "accuracy",
+      label: `Chính Xác (${detectedTier})`,
+      currentDisplay: `${accVal}%`,
+      targetDisplay: `${accMin}–${accMax}%`,
+      status: accStatus,
+      statusLabel: accStatusLabel,
+      fillPct: clampFillPct((accVal / accMax) * 100),
+      sourceNote: "Prydwen: Thứ tự xét đòn Né → Chặn → Chí Mạng; Chính Xác chống Boss Chặn.",
+      actionTip:
+        accStatus === "optimal"
+          ? "Chính Xác ổn định — giúp đòn đánh xuyên Chặn và mở khóa toàn bộ sát thương Chí Mạng."
+          : "Bổ sung Chính Xác % từ Đồng Hành Lv 50 & dòng phụ trang bị (đừng nhầm với Trúng Hiệu Quả).",
+    });
+
+    // 3c. Mastery
+    const masteryFloor = MASTERY_TIER_FLOORS[detectedTier];
+    const isDuelist = rawInput.classBranch === "duelist";
+    const masteryVal = isDuelist
+      ? safeNonNeg(rawInput.physicalMasteryFlat)
+      : safeNonNeg(rawInput.elementalMasteryFlat);
+    let masteryStatus: StatBenchmarkStatus = "optimal";
+    let masteryStatusLabel = "Đạt chuẩn";
+    if (masteryVal < masteryFloor * 0.5) {
+      masteryStatus = "critical_low";
+      masteryStatusLabel = "Cực thấp";
+    } else if (masteryVal < masteryFloor) {
+      masteryStatus = "low";
+      masteryStatusLabel = "Thiếu";
+    }
+    items.push({
+      id: "mastery",
+      label: isDuelist ? `Tinh Thông Vật Lý (${detectedTier})` : `Tinh Thông Nguyên Tố (${detectedTier})`,
+      currentDisplay: `${masteryVal.toLocaleString("vi-VN")} điểm`,
+      targetDisplay: `≥ ${masteryFloor.toLocaleString("vi-VN")} điểm`,
+      status: masteryStatus,
+      statusLabel: masteryStatusLabel,
+      fillPct: clampFillPct((masteryVal / masteryFloor) * 100),
+      sourceNote: "Cẩm nang VN: Dòng nền Vũ Khí, Vũ Khí Phụ & Giày ưu tiên Tinh Thông.",
+      actionTip:
+        masteryStatus === "optimal"
+          ? "Tinh Thông đạt sàn bậc hiện tại — tiếp tục giữ dòng nền chuẩn khi đổi đồ mới."
+          : "Ưu tiên dòng nền Tinh Thông trên Vũ Khí, Vũ Khí Phụ & Giày (Chuyển Dòng miễn phí tại Micaela).",
+    });
+  } else {
+    // Knight: Block Rate
+    const blockVal = safeNonNeg(rawInput.blockRatePct);
+    const blockOk = blockVal > 100;
+    items.push({
+      id: "block",
+      label: "Tỷ Lệ Chặn (Kỵ Sĩ)",
+      currentDisplay: `${blockVal}%`,
+      targetDisplay: "> 100%",
+      status: blockOk ? "optimal" : "critical_low",
+      statusLabel: blockOk ? "Đạt chuẩn" : "Chưa vượt 100%",
+      fillPct: clampFillPct((blockVal / 110) * 100),
+      sourceNote: "Prydwen & TapTap: Chặn > 100% vô hiệu hóa Chí Mạng Boss và giảm 50% ST nhận.",
+      actionTip: blockOk
+        ? "Đã vượt ngưỡng 100% Chặn — tiếp tục củng cố Thủ, Kháng ST % và 2 bộ kháng."
+        : "Bắt buộc đẩy Tỷ Lệ Chặn vượt 100% ngay để chặn đòn và hủy Chí Mạng Boss.",
+    });
+  }
+
+  // 4. Boss Multiplier (BUFF ST + Monster DMG)
+  const buffDmg = safeNonNeg(rawInput.buffDmgPct);
+  const monsterDmg = safeNonNeg(rawInput.monsterDmgPct);
+  const bossMultLow = buffDmg < 6 || monsterDmg < 4;
+  items.push({
+    id: "boss_mult",
+    label: "Hệ số Boss (BUFF ST / ST Quái)",
+    currentDisplay: `BUFF ${buffDmg}% • Quái ${monsterDmg}%`,
+    targetDisplay: "BUFF ≥ 6% • Quái ≥ 4%",
+    status: bossMultLow ? "low" : "optimal",
+    statusLabel: bossMultLow ? "Cần bổ sung" : "Tốt",
+    fillPct: clampFillPct(((Math.min(buffDmg, 6) / 6 + Math.min(monsterDmg, 4) / 4) / 2) * 100),
+    sourceNote: "Nhân thẳng sát thương lên Boss (Đồng Hành Lv 20, Khám Phá 100%, Guild).",
+    actionTip: bossMultLow
+      ? "Nâng toàn bộ Đồng Hành lên Lv 20, hoàn thành 100% Khám Phá Bản Đồ và nâng BUFF Guild."
+      : "Hệ số nhân Boss đạt mức tốt — tiếp tục duy trì khi mở bản đồ mới.",
+  });
+
+  // 5. Elemental & Physical Resistance (T2+)
+  if (detectedTier !== "T1") {
+    const elemRes = safeNonNeg(rawInput.elementalResFlat);
+    const physRes = safeNonNeg(rawInput.physicalResFlat);
+    const noRes = elemRes === 0 && physRes === 0;
+    items.push({
+      id: "resistance",
+      label: `Kháng Nguyên Tố / Vật Lý (${detectedTier})`,
+      currentDisplay: `NT ${elemRes.toLocaleString("vi-VN")} • VL ${physRes.toLocaleString("vi-VN")}`,
+      targetDisplay: "Có đủ 2 dòng kháng (Mũ NT / Áo VL)",
+      status: noRes ? "critical_low" : "optimal",
+      statusLabel: noRes ? "Trống 0 kháng" : "Đã có kháng",
+      fillPct: noRes ? 0 : clampFillPct((elemRes > 0 ? 50 : 0) + (physRes > 0 ? 50 : 0)),
+      sourceNote: "Cẩm nang VN: Mũ lấy Kháng Nguyên Tố, Áo Giáp lấy Kháng Vật Lý.",
+      actionTip: noRes
+        ? "Chuẩn bị ngay Mũ Kháng Nguyên Tố & Áo Giáp Kháng Vật Lý (2 bộ kháng) để không bị Boss sốc chết ở tầng cao."
+        : "Đã có nền kháng — giữ sẵn 2 bộ kháng linh hoạt khi đẩy ải chênh 20–25% LC.",
+    });
+  }
+
+  // 6. Wasted Heal Buff (non-Sage with healBuffPct >= 5)
+  const healBuff = safeNonNeg(rawInput.healBuffPct);
+  if (rawInput.classBranch !== "sage" && healBuff >= 5) {
+    items.push({
+      id: "heal_wasted",
+      label: "BUFF Trị Liệu (Dòng lệch nghề)",
+      currentDisplay: `+${healBuff}%`,
+      targetDisplay: "0% (không dùng cho " + branchNameVi + ")",
+      status: "wasted",
+      statusLabel: "LC Ảo / Dư",
+      fillPct: 100,
+      sourceNote: "Cẩm nang VN: Chuyển Dòng cùng mùa tại thợ rèn Micaela miễn phí.",
+      actionTip: `Trang bị đang dính +${healBuff}% BUFF Trị Liệu trên ${branchNameVi}. Vào Micaela chuyển dòng miễn phí sang Tinh Thông / Chí Mạng / Chính Xác!`,
+    });
+  }
+
+  // 7. Wasted Harmony Spread (>= 3 non-zero harmonies and max / total < 0.35)
+  const harmonyValues = [
+    safeNonNeg(rawInput.harmonyWind),
+    safeNonNeg(rawInput.harmonyWater),
+    safeNonNeg(rawInput.harmonyFire),
+    safeNonNeg(rawInput.harmonyLight),
+    safeNonNeg(rawInput.harmonyDark),
+  ];
+  const nonZeroHarmonies = harmonyValues.filter((v) => v > 0);
+  if (nonZeroHarmonies.length >= 3) {
+    const maxH = Math.max(...nonZeroHarmonies);
+    const totalH = nonZeroHarmonies.reduce((acc, v) => acc + v, 0);
+    if (totalH > 0 && maxH / totalH < 0.35) {
+      const sharePct = Math.round((maxH / totalH) * 100);
+      items.push({
+        id: "harmony_spread",
+        label: "Hòa Hợp Cổ Vật (Dàn trải 5 hệ)",
+        currentDisplay: `Hệ cao nhất chỉ chiếm ${sharePct}%`,
+        targetDisplay: "Dồn 1 nguyên tố chính (" + elementVi + ")",
+        status: "wasted",
+        statusLabel: "LC Ảo / Dư",
+        fillPct: 100,
+        sourceNote: "TapTap & Reddit: Quy tắc Cổ Vật 1 nguyên tố & 4 ô Cộng Hưởng.",
+        actionTip: `Dồn nâng tối đa 4 ô Cộng Hưởng của 1 nguyên tố chính (${elementVi}) thay vì nâng dàn trải 5 hệ.`,
+      });
+    }
+  }
+
+  return items;
+}
+
+export function buildCpRecoveryPlan(
+  lcRatioPct: number,
+  detectedTier: TierId,
+  branchNameVi: string,
+  elementVi: string
+): CpRecoveryStage[] {
+  if (lcRatioPct < 95) {
+    return [
+      {
+        stage: 1,
+        title: "Kéo ngay hôm nay (0 tốn Dawnium)",
+        badge: "Giai đoạn 1 • Tức thì",
+        actions: [
+          `Vào thợ rèn Micaela Chuyển Dòng miễn phí các món cùng mùa về đúng dòng nền ${branchNameVi} (loại bỏ dòng LC ảo như BUFF Trị Liệu / SPD dư).`,
+          "Sắp lại đội hình Ảo Thú theo chuẩn 100% Main / 50% Sub ×3 / 20% Collection — dồn cấp đều cho Top 4 con đang xuất trận.",
+          `Khóa cứng 4 ô Cộng Hưởng Cổ Vật vào đúng 1 nguyên tố chính (${elementVi}) thay vì chia lẻ 5 hệ.`,
+          "Gắn kín Ngọc bậc cao nhất theo quy luật hệ số 1,5x mỗi bậc (1 Hồng Ngọc bậc cao luôn vượt trội Đá Hắc Diện thấp bậc).",
+        ],
+      },
+      {
+        stage: 2,
+        title: "Kéo mạnh trong tuần",
+        badge: "Giai đoạn 2 • 3–7 ngày",
+        actions: [
+          "Đẩy Xe Đẩy (Cart): giữ Gỗ & Đá luôn cao hơn Cát Thời Gian, Quặng Thô & Rolla từ 10–15 cấp (~20–30%).",
+          "Bán sớm mảnh trang bị trung gian dư lên Nhà Đấu Giá kiếm Dawnium quay Cổ Vật (tránh để mở hầm ngục mới bị khóa giao dịch).",
+          "Tích đủ 6 lượt Phó Bản (mua 2 lượt/ngày, nhịn 1 ngày trước khi mở ải mới) và đi cùng người thật/bang hội thay vì bot.",
+        ],
+      },
+      {
+        stage: 3,
+        title: "Mẹo vượt tường ải chênh 20–25% LC",
+        badge: "Giai đoạn 3 • Đẩy ải",
+        actions: [
+          "Áp dụng combo Tượng tăng sức mạnh + Thức Ăn công/thủ + thử lại 4–5 lần lấy nhịp RNG đẹp để vượt tường ải chênh 20–25% LC.",
+          "Chuẩn bị 2 bộ trang bị kháng: Mũ Kháng Nguyên Tố và Áo Giáp Kháng Vật Lý để thay linh hoạt theo loại sát thương của Boss.",
+          "Thu hoạch EXP Giường đúng 1 lần ngay trước giờ reset ngày (sau khi đã đẩy tầng ải cao nhất, trước trần 36 giờ).",
+        ],
+      },
+    ];
+  }
+
+  return [
+    {
+      stage: 1,
+      title: "Chuyển hóa LC sang Sát Thương Thực",
+      badge: "Giai đoạn 1 • Tối ưu chỉ số",
+      actions: [
+        `Rà soát bảng thuộc tính ${branchNameVi}: lọc bỏ dòng LC ảo (SPD ≥ 2.0x Boss, dòng lệch nghề) bằng Chuyển Dòng miễn phí tại Micaela.`,
+        "Đảm bảo bộ 3 chỉ số Boss DPS (Chí Mạng, Chính Xác, Tinh Thông) hoặc Chặn > 100% (Kỵ Sĩ) đạt chuẩn bậc " + detectedTier + ".",
+        "Nâng toàn bộ Đồng Hành lên Lv 20 và hoàn thành 100% Khám Phá Bản Đồ để tối đa hóa BUFF ST % & ST Quái %.",
+      ],
+    },
+    {
+      stage: 2,
+      title: "Tối ưu Cổ Vật, Ngọc & Ảo Thú",
+      badge: "Giai đoạn 2 • Tích lũy lõi",
+      actions: [
+        `Duy trì 4 ô Cộng Hưởng Cổ Vật 1 nguyên tố (${elementVi}) và chuyển vùng quay khi đạt 50–70% tiến độ vương quốc hiện tại.`,
+        "Nâng Ngọc theo luật 1,5x mỗi bậc (áp dụng Tích Bảo Hiểm / Pity Building ở giai đoạn T3–T4).",
+        "Gom 60 + 60 Tinh Thể cho Ảo Thú Thần Thoại chủ lực (Nyxarchon / Pandarial / Aegiswing) vượt mốc cấp 108.",
+      ],
+    },
+    {
+      stage: 3,
+      title: "Giữ kỷ luật tài nguyên & chuẩn bị chuyển bậc",
+      badge: "Giai đoạn 3 • Dài hạn",
+      actions: [
+        "Tuân thủ mốc dừng 48 / 16 cho Stellatie & khóa Vé Mảnh Kỹ Năng chờ T3 Lv 82; giữ sàn 3.000 Dawnium săn Kèo Molly giảm 40–50%.",
+        "Tích 200–300 Trái Định Mệnh cho Lucky Bingo và đủ 3.240 Năng Lượng Bí Bảo mới xả trọn 5 tầng.",
+        "Luôn giữ sẵn 2 bộ kháng (Mũ Kháng Nguyên Tố / Áo Kháng Vật Lý) + combo Tượng & Thức Ăn để vượt sớm các ải mới mở.",
+      ],
+    },
+  ];
 }
 
 export function analyzeCurrentPower(rawInput: PowerAuditInput): PowerAuditReport {
@@ -323,6 +704,22 @@ export function analyzeCurrentPower(rawInput: PowerAuditInput): PowerAuditReport
     warnings.push("Kỵ Sĩ có Tỷ Lệ Chặn ≤ 100% sẽ bị Boss đánh Chí Mạng — ưu tiên đẩy Chặn vượt 100% ngay.");
   }
 
+  const statBenchmarks = buildStatBenchmarks(
+    rawInput,
+    detectedTier,
+    combatPower,
+    expectedLcForLevel,
+    lcRatioPct,
+    branch.nameVi,
+    branch.elementVi
+  );
+  const cpRecoveryPlan = buildCpRecoveryPlan(
+    lcRatioPct,
+    detectedTier,
+    branch.nameVi,
+    branch.elementVi
+  );
+
   return {
     detectedTier,
     expectedLcForLevel,
@@ -335,5 +732,7 @@ export function analyzeCurrentPower(rawInput: PowerAuditInput): PowerAuditReport
     gachaDecisions,
     inventoryVerdicts,
     warnings,
+    statBenchmarks,
+    cpRecoveryPlan,
   };
 }
