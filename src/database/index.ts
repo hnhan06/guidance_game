@@ -6,3 +6,5 @@ export * from "./relics";
 export * from "./mechanics";
 export * from "./faq";
 export * from "./knowledge-base";
+export * from "./codes";
+export * from "./equipment";

@@ -8,6 +8,11 @@ import {
   setServerCachedAnswer,
   clearServerCache,
 } from "@/backend/knowledge-rag";
+import {
+  GIFT_CODES,
+  CODE_REDEEM_STEPS,
+  EQUIPMENT_SLOTS,
+} from "@/database";
 
 describe("knowledge-rag", () => {
   beforeEach(() => {
@@ -198,6 +203,51 @@ describe("knowledge-rag", () => {
       expect(getServerCachedAnswer("cau hoi chung thu 101")?.answer).toBe(
         "tra loi 101"
       );
+    });
+  });
+
+  describe("database codes & equipment guides", () => {
+    it("exports GIFT_CODES with >= 3 valid gift code entries", () => {
+      expect(GIFT_CODES.length).toBeGreaterThanOrEqual(3);
+      for (const item of GIFT_CODES) {
+        expect(item.id.trim().length).toBeGreaterThan(0);
+        expect(item.code.trim().length).toBeGreaterThan(0);
+        expect(item.rewards.trim().length).toBeGreaterThan(0);
+        expect(["active", "expired"]).toContain(item.status);
+        expect(item.updatedAt.trim().length).toBeGreaterThan(0);
+      }
+    });
+
+    it("exports CODE_REDEEM_STEPS with >= 3 non-empty steps", () => {
+      expect(CODE_REDEEM_STEPS.length).toBeGreaterThanOrEqual(3);
+      for (const step of CODE_REDEEM_STEPS) {
+        expect(step.trim().length).toBeGreaterThan(0);
+      }
+    });
+
+    it("exports 5 EQUIPMENT_SLOTS covering Vũ khí, Vũ khí phụ, Giày, Mũ, Áo with expected core stats", () => {
+      expect(EQUIPMENT_SLOTS).toHaveLength(5);
+
+      const slotsByVi = EQUIPMENT_SLOTS.map((s) => s.slotVi.toLowerCase());
+      expect(slotsByVi.some((s) => s.includes("vũ khí") && !s.includes("phụ"))).toBe(true);
+      expect(slotsByVi.some((s) => s.includes("vũ khí phụ"))).toBe(true);
+      expect(slotsByVi.some((s) => s.includes("giày"))).toBe(true);
+      expect(slotsByVi.some((s) => s.includes("mũ"))).toBe(true);
+      expect(slotsByVi.some((s) => s.includes("áo"))).toBe(true);
+
+      const offensiveSlots = EQUIPMENT_SLOTS.filter((s) => s.role === "offensive");
+      expect(offensiveSlots).toHaveLength(3);
+      for (const slot of offensiveSlots) {
+        expect(slot.coreStat.toLowerCase()).toContain("tinh thông");
+      }
+
+      const helm = EQUIPMENT_SLOTS.find((s) => s.slotVi.toLowerCase().includes("mũ"));
+      expect(helm?.role).toBe("defensive");
+      expect(helm?.coreStat.toLowerCase()).toContain("kháng nguyên tố");
+
+      const armor = EQUIPMENT_SLOTS.find((s) => s.slotVi.toLowerCase().includes("áo"));
+      expect(armor?.role).toBe("defensive");
+      expect(armor?.coreStat.toLowerCase()).toContain("kháng vật lý");
     });
   });
 });

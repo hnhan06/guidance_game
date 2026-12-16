@@ -383,3 +383,79 @@ export interface PowerAuditReport {
   statBenchmarks: StatBenchmarkItem[];
   cpRecoveryPlan: CpRecoveryStage[];
 }
+
+export interface GiftCodeItem {
+  id: string;
+  code: string;
+  rewards: string;
+  status: "active" | "expired";
+  updatedAt: string;
+  note?: string;
+}
+
+export interface EquipmentSlotGuide {
+  id: string;
+  slotVi: string;
+  slotEn: string;
+  role: "offensive" | "defensive";
+  coreStat: string;
+  substatPriority: string[];
+  resonanceTip: string;
+  fakeCpTrap: string;
+}
+
+export type QaIntent =
+  | "build_combo"
+  | "tier_list"
+  | "codes"
+  | "equipment_stats"
+  | "gacha_resource"
+  | "profile_advice"
+  | "general";
+
+export type MlQaMode = "onnx_hybrid" | "bm25_instant";
+
+export interface MlQaCitation {
+  title: string;
+  source: string;
+  href: string;
+}
+
+export interface MlQaResponse {
+  answerMarkdown: string;
+  intent: QaIntent;
+  mode: MlQaMode;
+  citations: MlQaCitation[];
+  relatedQuestions: string[];
+  matchedDocIds: string[];
+  latencyMs: number;
+}
+
+export interface AgentSnapshot {
+  id: string;
+  createdAt: number;
+  label: string;
+  input: PowerAuditInput;
+  detectedTier: TierId;
+  lcRatioPct: number;
+  warningsCount: number;
+}
+
+export interface SnapshotDelta {
+  levelDelta: number;
+  combatPowerDelta: number;
+  critRateDelta: number;
+  accuracyDelta: number;
+  spdDelta: number;
+  warningsDelta: number;
+  elapsedHours: number;
+}
+
+export interface NextBestAction {
+  id: string;
+  title: string;
+  category: "gear" | "stats" | "gacha" | "progression" | "map";
+  impactScore: number;
+  reason: string;
+  concreteStep: string;
+}
