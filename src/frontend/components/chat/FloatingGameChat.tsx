@@ -32,8 +32,24 @@ import type {
   LearnedQaEntry,
   PowerAuditInput,
 } from "@/database/types";
-import type { ChatStreamEvent } from "@/backend/gemini-advisor";
 import { useLocalStorage } from "@/frontend/hooks/useLocalStorage";
+
+type ChatStreamEvent =
+  | {
+      type: "meta";
+      source: ChatSourceType;
+      modelUsed?: string;
+      sourceCitations: string[];
+    }
+  | { type: "delta"; text: string }
+  | {
+      type: "done";
+      fullText: string;
+      source: ChatSourceType;
+      cacheable: boolean;
+      modelUsed?: string;
+      fallbackReason?: string;
+    };
 
 const POWER_AUDIT_STORAGE_KEY = "sxs_power_audit_v3";
 const LEARNED_QA_STORAGE_KEY = "sxs_learned_qa_v1";

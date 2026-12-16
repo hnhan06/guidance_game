@@ -1,6 +1,9 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { normalizeText, searchAll, searchWiki } from "@/backend/search-engine";
-import { runPowerAuditWithAI } from "@/backend/audit-service";
+import {
+  runLocalPowerAudit,
+  runPowerAuditWithAI,
+} from "@/backend/audit-service";
 import type { PowerAuditInput } from "@/database/types";
 
 const sampleInput: PowerAuditInput = {
@@ -28,7 +31,11 @@ const sampleInput: PowerAuditInput = {
   relicRollPct: 55,
 };
 
-describe("Backend Layer — Bilingual Search & AI Advisor", () => {
+describe("Backend Layer — Bilingual Search & Local ML Audit Service", () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
   it("normalizes Vietnamese diacritics & đ/Đ and matches bilingual queries (Review Focus #2)", () => {
     expect(normalizeText("Đá Ước Nguyện (Stellatie)")).toBe("da uoc nguyen stellatie");
     expect(searchAll("thuat si")[0]?.id).toContain("sorcerer");
@@ -47,60 +54,26 @@ describe("Backend Layer — Bilingual Search & AI Advisor", () => {
     expect(equipResults[0]?.href).toBe("/database?tab=equipment");
   });
 
-  it("falls back safely when GEMINI_API_KEY is missing or fetch fails (Review Focus #3)", async () => {
-    const noKeyRes = await runPowerAuditWithAI(sampleInput, { apiKey: "" });
-    expect(noKeyRes.aiMode).toBe("fallback");
-    expect(noKeyRes.ruleReport.detectedTier).toBe("T2");
-    expect(noKeyRes.aiAdvice.length).toBeGreaterThan(20);
+  it("runs local power audit synchronously with zero external fetch calls and returns ranked nextBestActions", () => {
+    const fetchSpy = vi.spyOn(globalThis, "fetch");
 
-    const failFetch = (async () => {
-      throw new Error("Network down");
-    }) as unknown as typeof fetch;
-
-    const netFailRes = await runPowerAuditWithAI(sampleInput, {
-      apiKey: "fake-key",
-      fetchFn: failFetch,
-    });
-    expect(netFailRes.aiMode).toBe("fallback");
-    expect(netFailRes.ruleReport.inventoryVerdicts.length).toBeGreaterThan(0);
+    const res = runLocalPowerAudit(sampleInput);
+    expect(fetchSpy).not.toHaveBeenCalled();
+    expect(res.aiMode).toBe("local_ml");
+    expect(res.ruleReport.detectedTier).toBe("T2");
+    expect(res.ruleReport.inventoryVerdicts.length).toBeGreaterThan(0);
+    expect(res.nextBestActions.length).toBeGreaterThanOrEqual(3);
+    expect(res.nextBestActions.length).toBeLessThanOrEqual(5);
+    expect(res.summaryAdvice).toContain("48/16");
   });
 
-  it("returns Gemini AI advice with maxOutputTokens 4096, thinkingBudget 0, and reports ephemeral imagesProcessed count", async () => {
-    let capturedUrl = "";
-    let capturedHeaders: Record<string, string> = {};
-    let capturedBody: Record<string, unknown> = {};
+  it("keeps runPowerAuditWithAI as a zero-network local alias", async () => {
+    const fetchSpy = vi.spyOn(globalThis, "fetch");
 
-    const okFetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
-      capturedUrl = String(input);
-      capturedHeaders = (init?.headers ?? {}) as Record<string, string>;
-      capturedBody = JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>;
-      return {
-        ok: true,
-        status: 200,
-        json: async () => ({
-          candidates: [
-            {
-              content: {
-                parts: [{ text: "1. Chẩn đoán: Đã chạm 48/16, khóa Stellatie ngay!" }],
-              },
-            },
-          ],
-        }),
-      };
-    }) as unknown as typeof fetch;
-
-    const okRes = await runPowerAuditWithAI(sampleInput, {
-      apiKey: "test-key",
-      fetchFn: okFetch,
-      images: [{ base64: "AAAA", mimeType: "image/png" }],
-    });
-    expect(okRes.aiMode).toBe("gemini");
-    expect(okRes.imagesProcessed).toBe(1);
-    expect(okRes.aiAdvice).toContain("48/16");
-    expect(capturedUrl).not.toContain("key=");
-    expect(capturedHeaders["x-goog-api-key"]).toBe("test-key");
-    const genCfg = capturedBody.generationConfig as Record<string, unknown>;
-    expect(genCfg.maxOutputTokens).toBe(4096);
-    expect(genCfg.thinkingConfig).toEqual({ thinkingBudget: 0 });
+    const res = await runPowerAuditWithAI(sampleInput);
+    expect(fetchSpy).not.toHaveBeenCalled();
+    expect(res.aiMode).toBe("local_ml");
+    expect(res.ruleReport.detectedTier).toBe("T2");
+    expect(res.nextBestActions.length).toBeGreaterThanOrEqual(3);
   });
 });

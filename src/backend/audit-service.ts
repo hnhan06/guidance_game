@@ -1,28 +1,66 @@
-import type { PowerAuditInput, PowerAuditReport } from "@/database/types";
+import type {
+  NextBestAction,
+  PowerAuditInput,
+  PowerAuditReport,
+} from "@/database/types";
 import { analyzeCurrentPower } from "@/extensions/power-audit";
-import {
-  generateGeminiAdvice,
-  type EphemeralImageInput,
-  type GeminiAdviceResult,
-} from "./gemini-advisor";
+import { rankNextBestActions } from "@/extensions/agent-tracker";
 
-export interface AiAuditResponse extends GeminiAdviceResult {
+export interface LocalAuditResponse {
+  aiMode: "local_ml";
   ruleReport: PowerAuditReport;
+  nextBestActions: NextBestAction[];
+  summaryAdvice: string;
+}
+
+export type AiAuditResponse = LocalAuditResponse;
+
+function buildLocalSummaryAdvice(
+  input: PowerAuditInput,
+  ruleReport: PowerAuditReport,
+  nextBestActions: NextBestAction[]
+): string {
+  const topWarning = ruleReport.warnings[0]
+    ? `Lưu ý khẩn: ${ruleReport.warnings[0]}`
+    : "Chưa phát hiện cảnh báo tài nguyên nghiêm trọng.";
+
+  const gachaLines = ruleReport.gachaDecisions
+    .map((g) => `• ${g.title}: **${g.actionLabel}**`)
+    .join("\n");
+
+  const actionLines = nextBestActions
+    .slice(0, 3)
+    .map((a, idx) => `${idx + 1}. **${a.title}** (Điểm tác động ${a.impactScore}/100): ${a.concreteStep}`)
+    .join("\n");
+
+  return [
+    `**Chẩn đoán Agent Nội Bộ (Local ML • Cấp ${input.level} • ${input.combatPower.toLocaleString("vi-VN")} LC):**`,
+    ruleReport.lcVerdictSummary,
+    topWarning,
+    "",
+    "**Top việc ưu tiên làm ngay:**",
+    actionLines,
+    "",
+    "**Lịch Gacha khuyến nghị:**",
+    gachaLines,
+  ].join("\n");
+}
+
+export function runLocalPowerAudit(input: PowerAuditInput): LocalAuditResponse {
+  const ruleReport = analyzeCurrentPower(input);
+  const nextBestActions = rankNextBestActions(input, ruleReport);
+  const summaryAdvice = buildLocalSummaryAdvice(input, ruleReport, nextBestActions);
+
+  return {
+    aiMode: "local_ml",
+    ruleReport,
+    nextBestActions,
+    summaryAdvice,
+  };
 }
 
 export async function runPowerAuditWithAI(
-  input: PowerAuditInput,
-  options?: {
-    apiKey?: string;
-    fetchFn?: typeof fetch;
-    images?: EphemeralImageInput[];
-  }
-): Promise<AiAuditResponse> {
-  const ruleReport = analyzeCurrentPower(input);
-  // Images are processed purely in RAM and discarded right after the request finishes.
-  const aiResult = await generateGeminiAdvice(input, ruleReport, options);
-  return {
-    ...aiResult,
-    ruleReport,
-  };
+  input: PowerAuditInput
+): Promise<LocalAuditResponse> {
+  return runLocalPowerAudit(input);
 }

@@ -1,13 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import { runPowerAuditWithAI } from "@/backend/audit-service";
-import type { EphemeralImageInput } from "@/backend/gemini-advisor";
+import { runLocalPowerAudit } from "@/backend/audit-service";
 import type { BudgetTier, ClassBranchSlug, PowerAuditInput } from "@/database/types";
 
 const VALID_CLASSES = new Set<ClassBranchSlug>(["sorcerer", "sage", "duelist", "knight"]);
 const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid"]);
-const ALLOWED_MIME = new Set(["image/png", "image/jpeg", "image/webp"]);
-const MAX_TOTAL_IMAGE_BASE64_LEN = 3_500_000; // Stay safely under 4.5MB serverless payload limit
-const BASE64_REGEX = /^[A-Za-z0-9+/=]+$/;
 
 function finiteNum(val: unknown, fallback = 0): number {
   return typeof val === "number" && Number.isFinite(val) ? Math.max(0, val) : fallback;
@@ -17,8 +13,8 @@ function safeStr(val: unknown, maxLen = 400): string {
   return typeof val === "string" ? val.trim().slice(0, maxLen) : "";
 }
 
-function parseAuditPayload(body: unknown): { input: PowerAuditInput; images: EphemeralImageInput[] } | null {
-  if (!body || typeof body !== "object") return null;
+function parseAuditPayload(body: unknown): PowerAuditInput | null {
+  if (!body || typeof body !== "object" || Array.isArray(body)) return null;
   const b = body as Record<string, unknown>;
 
   if (
@@ -34,7 +30,7 @@ function parseAuditPayload(body: unknown): { input: PowerAuditInput; images: Eph
     return null;
   }
 
-  const input: PowerAuditInput = {
+  return {
     level: finiteNum(b.level, 1),
     combatPower: finiteNum(b.combatPower, 0),
     serverDay: finiteNum(b.serverDay, 1),
@@ -85,28 +81,6 @@ function parseAuditPayload(body: unknown): { input: PowerAuditInput; images: Eph
     relicRollPct: Math.min(100, finiteNum(b.relicRollPct, 0)),
     userQuestion: safeStr(b.userQuestion, 500),
   };
-
-  const images: EphemeralImageInput[] = [];
-  let totalImageLen = 0;
-  if (Array.isArray(b.ephemeralImages)) {
-    for (const raw of b.ephemeralImages.slice(0, 3)) {
-      if (!raw || typeof raw !== "object") continue;
-      const img = raw as Record<string, unknown>;
-      if (
-        typeof img.base64 === "string" &&
-        typeof img.mimeType === "string" &&
-        ALLOWED_MIME.has(img.mimeType) &&
-        img.base64.length > 0 &&
-        totalImageLen + img.base64.length <= MAX_TOTAL_IMAGE_BASE64_LEN &&
-        BASE64_REGEX.test(img.base64)
-      ) {
-        images.push({ base64: img.base64, mimeType: img.mimeType });
-        totalImageLen += img.base64.length;
-      }
-    }
-  }
-
-  return { input, images };
 }
 
 export async function POST(req: NextRequest) {
@@ -120,20 +94,17 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  const parsed = parseAuditPayload(rawBody);
-  if (!parsed) {
+  const parsedInput = parseAuditPayload(rawBody);
+  if (!parsedInput) {
     return NextResponse.json(
-      { error: "Dữ liệu đầu vào không hợp lệ (thiếu hoặc sai kiểu level, combatPower, classBranch, budget)." },
+      {
+        error:
+          "Dữ liệu đầu vào không hợp lệ (thiếu hoặc sai kiểu level, combatPower, classBranch, budget).",
+      },
       { status: 400 }
     );
   }
 
-  const headerKey = req.headers.get("x-gemini-api-key")?.trim();
-  const result = await runPowerAuditWithAI(parsed.input, {
-    apiKey: headerKey || process.env.GEMINI_API_KEY,
-    images: parsed.images,
-  });
-
-  // Zero disk persistence: images live only in this request scope and are GC'd immediately.
+  const result = runLocalPowerAudit(parsedInput);
   return NextResponse.json(result, { status: 200 });
 }
