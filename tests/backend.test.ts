@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { normalizeText, searchAll } from "@/backend/search-engine";
+import { normalizeText, searchAll, searchWiki } from "@/backend/search-engine";
 import { runPowerAuditWithAI } from "@/backend/audit-service";
 import type { PowerAuditInput } from "@/database/types";
 
@@ -35,6 +35,16 @@ describe("Backend Layer — Bilingual Search & AI Advisor", () => {
     expect(searchAll("Nyxarchon")[0]?.id).toContain("nyxarchon");
     expect(searchAll("stellatie").some((d) => d.id.includes("stellatie"))).toBe(true);
     expect(searchAll("bi bao").length).toBeGreaterThan(0);
+  });
+
+  it("indexes giftcodes and equipment slots linking to 4-hub routes", () => {
+    const codeResults = searchWiki("giftcode");
+    expect(codeResults.length).toBeGreaterThan(0);
+    expect(codeResults.some((d) => d.href === "/database?tab=codes")).toBe(true);
+
+    const equipResults = searchWiki("vu khi tinh thong");
+    expect(equipResults.length).toBeGreaterThan(0);
+    expect(equipResults[0]?.href).toBe("/database?tab=equipment");
   });
 
   it("falls back safely when GEMINI_API_KEY is missing or fetch fails (Review Focus #3)", async () => {

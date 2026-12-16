@@ -7,6 +7,8 @@ import {
   getServerCachedAnswer,
   setServerCachedAnswer,
   clearServerCache,
+  getKnowledgeCorpus,
+  KB_VERSION,
 } from "@/backend/knowledge-rag";
 import {
   GIFT_CODES,
@@ -65,7 +67,39 @@ describe("knowledge-rag", () => {
     });
 
     it("returns empty array for blank query", () => {
+      expect(retrieveKnowledge("")).toEqual([]);
       expect(retrieveKnowledge("   ")).toEqual([]);
+    });
+
+    it("ranks giftcode doc in top 2 for giftcode query", () => {
+      const results = retrieveKnowledge("code moi nhat nhap o dau", 5);
+      expect(results.length).toBeGreaterThan(0);
+      expect(results.slice(0, 2).some((r) => r.id.startsWith("code-"))).toBe(true);
+    });
+
+    it("ranks helmet equipment doc in top 2 for helmet elemental vs physical res query", () => {
+      const results = retrieveKnowledge("mu nen chon khang nguyen to hay vat ly", 5);
+      expect(results.length).toBeGreaterThan(0);
+      expect(results.slice(0, 2).some((r) => r.id === "equip-helmet")).toBe(true);
+    });
+  });
+
+  describe("getKnowledgeCorpus and KB_VERSION", () => {
+    it("includes code- and equip- docs with non-empty passageText and href, and deterministic KB_VERSION", () => {
+      const corpus = getKnowledgeCorpus();
+      expect(corpus.length).toBeGreaterThan(0);
+      expect(typeof KB_VERSION).toBe("string");
+      expect(KB_VERSION.trim().length).toBeGreaterThan(0);
+
+      const codeDocs = corpus.filter((d) => d.id.startsWith("code-"));
+      const equipDocs = corpus.filter((d) => d.id.startsWith("equip-"));
+      expect(codeDocs.length).toBeGreaterThan(0);
+      expect(equipDocs.length).toBe(5);
+
+      for (const doc of [...codeDocs, ...equipDocs]) {
+        expect(doc.passageText.trim().length).toBeGreaterThan(0);
+        expect(doc.href.trim().length).toBeGreaterThan(0);
+      }
     });
   });
 
