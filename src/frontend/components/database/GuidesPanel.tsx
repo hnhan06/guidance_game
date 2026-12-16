@@ -231,9 +231,9 @@ export function GuidesPanel() {
         </div>
       </section>
 
-      {/* SECTION B: MECHANICS & ROI (#mechanics) */}
+      {/* SECTION B: MECHANICS & ROI (#mechanics / #damage-pipeline) */}
       <section id="mechanics" className="scroll-mt-24 space-y-6">
-        <div className="flex items-center gap-2 text-[var(--text-primary)]">
+        <div id="damage-pipeline" className="flex scroll-mt-24 items-center gap-2 text-[var(--text-primary)]">
           <BarChart3 className="h-5 w-5 text-[var(--accent-primary)]" />
           <h3 className="text-lg font-bold">
             2. Bốn Tầng Sát Thương (Damage Pipeline), SPD &amp; ROI Gói Nạp

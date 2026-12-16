@@ -165,6 +165,21 @@ textarea {
   color: #b91c1c !important;
 }
 
+[data-theme="light"] .text-purple-300,
+[data-theme="light"] .text-purple-200 {
+  color: #7e22ce !important;
+}
+
+[data-theme="light"] .text-orange-300,
+[data-theme="light"] .text-orange-200 {
+  color: #c2410c !important;
+}
+
+[data-theme="light"] .text-cyan-300,
+[data-theme="light"] .text-cyan-200 {
+  color: #0e7490 !important;
+}
+
 [data-theme="light"] .bg-slate-800 {
   background-color: #e2e8f0 !important;
 }

@@ -60,7 +60,7 @@ export function buildSearchIndex(): SearchDocument[] {
       subtitle: "SPD vs Boss • Aurodrasil Energy",
       summary:
         "Tính tỷ lệ SPD so với Boss, ước tính lượt CT/50 hiệp và tiến độ gom 3.240 Năng Lượng Bí Bảo Đại Tác Chiến.",
-      href: "/agent?tab=spd",
+      href: "/agent?tab=calculators",
       keywords: ["spd", "toc do", "ct", "3240", "bi bao", "aurodrasil"],
     }
   );

@@ -9,7 +9,7 @@ export const EXTENSION_REGISTRY: ExtensionMeta[] = [
   {
     id: "power-audit",
     nameVi: "Kiểm Tra Sức Mạnh & Cố Vấn AI",
-    description: "Phân tích LC thực vs LC ảo, lộ trình đi map/cày đồ, lịch Gacha & phán quyết đồ thừa (Dùng hay Để dành) có tích hợp Gemini AI.",
+    description: "Phân tích LC thực vs LC ảo, lộ trình đi map/cày đồ, lịch Gacha & phán quyết đồ thừa (Dùng hay Để dành) bằng Rule Engine & ML nội bộ.",
     tabKey: "power-audit",
   },
   {

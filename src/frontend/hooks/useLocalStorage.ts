@@ -19,9 +19,15 @@ export function useLocalStorage<T>(
       const raw = window.localStorage.getItem(key);
       if (raw !== null) {
         const parsed: unknown = JSON.parse(raw);
-        if (isPlainObject(initialRef.current) && isPlainObject(parsed)) {
-          // Shallow-merge defaults so schema evolution never leaves undefined fields
-          setStoredValue({ ...initialRef.current, ...parsed } as T);
+        if (isPlainObject(initialRef.current)) {
+          if (isPlainObject(parsed)) {
+            // Shallow-merge defaults so schema evolution never leaves undefined fields
+            setStoredValue({ ...initialRef.current, ...parsed } as T);
+          } else {
+            setStoredValue(initialRef.current);
+          }
+        } else if (Array.isArray(initialRef.current)) {
+          setStoredValue(Array.isArray(parsed) ? (parsed as T) : initialRef.current);
         } else {
           setStoredValue(parsed as T);
         }

@@ -103,7 +103,7 @@ export function GlobalSearchModal({ open, onClose }: GlobalSearchModalProps) {
                     className={`flex w-full items-start justify-between gap-3 rounded-xl px-3.5 py-2.5 text-left transition ${
                       idx === activeIndex
                         ? "bg-amber-500/15 ring-1 ring-amber-400/40"
-                        : "hover:bg-[#1a2338]"
+                        : "hover:bg-[var(--bg-elevated)]"
                     }`}
                   >
                     <div className="min-w-0 flex-1">
