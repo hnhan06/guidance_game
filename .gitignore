@@ -46,6 +46,10 @@ _agents/
 .idea/
 .worktrees/
 .superpowers/
+.cache/
+.huggingface/
+supabase/.temp/
+supabase/.branches/
 *.local
 
 # Logs & Debug Files
