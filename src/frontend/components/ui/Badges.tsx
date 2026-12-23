@@ -12,7 +12,9 @@ const ELEMENT_STYLES: Record<ElementType, { label: string; className: string }> 
   dark: { label: "Bóng Tối", className: "bg-purple-500/15 text-purple-200 border-purple-400/30" },
   fire: { label: "Lửa / Vật Lý", className: "bg-orange-500/15 text-orange-200 border-orange-400/30" },
   water: { label: "Nước / Hỗ Trợ", className: "bg-cyan-500/15 text-cyan-200 border-cyan-400/30" },
+  wind: { label: "Gió", className: "bg-emerald-500/15 text-emerald-200 border-emerald-400/30" },
   physical: { label: "Vật Lý / Chặn", className: "bg-slate-500/20 text-slate-200 border-slate-400/30" },
+  true: { label: "ST Chuẩn", className: "bg-rose-500/15 text-rose-200 border-rose-400/30" },
 };
 
 const SEVERITY_STYLES: Record<AuditSeverity, string> = {

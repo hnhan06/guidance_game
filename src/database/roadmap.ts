@@ -4,7 +4,72 @@ import type {
   RoadmapPhase,
   SecretRealmLadder,
   T2T3Stage,
+  VnServerMilestone,
+  VnServerStatus,
 } from "./types";
+
+export const VN_SEASON2_ANCHOR_ISO = "2026-12-20T06:00:00+07:00";
+export const VN_SEASON2_ANCHOR_SERVER_DAY = 47;
+
+export const S2_DRAGON_REALM_MILESTONES: VnServerMilestone[] = [
+  {
+    level: 106,
+    titleVi: "Cấp 106 — Mở Xứ Rồng & Chuyển Chức Bậc 4 (T4)",
+    detailVi:
+      "Thăng tiến lên Vệ Binh, Kẻ Chinh Phục, Kẻ Hủy Diệt, Kẻ Thống Trị; mở phó bản trang bị đầu Mùa 2 và tỷ giá Khế Ước Tinh Không giảm từ 100 xuống 27 điểm/sao.",
+  },
+  {
+    level: 108,
+    titleVi: "Cấp 108 — Mở Thực Thể Hóa Fantomon",
+    detailVi:
+      "Fantomon ra trận giáng lâm trực tiếp xuống chiến trường với kỹ năng Thực Thể Hóa (Nyxarchon -30% DEF diện rộng, Pandarial giảm 1 lượt hồi Kỹ Thuật).",
+  },
+  {
+    level: 116,
+    titleVi: "Cấp 116 — Mở Thánh Thú Siêu Phàm & Tầng Giữa Xứ Rồng",
+    detailVi:
+      "Thánh Thú Siêu Phàm đạt BaseMastery 110.000: bắt buộc hoàn thiện chuyển dịch từ Tinh Thông thuần sang Tấn Công %, Chí Mạng và Hòa Hợp khắc hệ.",
+  },
+  {
+    level: 130,
+    titleVi: "Cấp 130 — Đỉnh Mùa 2 & Chuỗi Ô Ngọc Cường Hóa +130/+160/+190",
+    detailVi:
+      "Tập trung đẩy cường hóa trang bị qua các mốc +130, +160, +190 để mở toàn bộ 4 ổ khảm Ngọc R12–R15 trên từng món.",
+  },
+];
+
+export const S2_ECONOMY_RULES = [
+  "Dự trữ tối thiểu 4.000–4.500 Sao Mai (Dawnium) trước các đợt Thương Nhân lưu động và đấu giá mảnh bộ cuối Mùa 2.",
+  "Sự kiện Vé Cào May Mắn: tích trọn mốc 400 dụng cụ đào mỏ trước khi xả để ăn chắc tầng thưởng tối đa.",
+  "5 phó bản trang bị Xứ Rồng mở cuốn chiếu theo cấp: chỉ dùng đá kế thừa Mila (300/1.200/3.200/8.000) lên đúng 2–3 phôi Đỏ dòng nền chuẩn nhất.",
+  "Khế Ước Tinh Không: Mùa 1 tốn 100 điểm/sao nhưng Mùa 2 chỉ tốn 27 điểm/sao — luôn dừng tròn ở các mốc 88 / 104 / 128 / 176 / 200 trước khi sang mùa.",
+];
+
+export function getVnServerStatus(now: Date = new Date()): VnServerStatus {
+  const anchorMs = Date.parse(VN_SEASON2_ANCHOR_ISO);
+  const nowMs = Number.isFinite(now.getTime()) ? now.getTime() : anchorMs;
+  const elapsedDays = Math.floor((nowMs - anchorMs) / 86_400_000);
+  const serverDay = Math.max(1, VN_SEASON2_ANCHOR_SERVER_DAY + elapsedDays);
+  const isSeason2 = serverDay >= VN_SEASON2_ANCHOR_SERVER_DAY;
+  const season = isSeason2 ? "S2" : "S1";
+  const seasonDay = isSeason2
+    ? serverDay - VN_SEASON2_ANCHOR_SERVER_DAY + 1
+    : serverDay;
+
+  const currentPhaseSummaryVi = isSeason2
+    ? `Server gốc Funtap VN đang ở Ngày ${serverDay} (Ngày ${seasonDay} Mùa 2 — Xứ Rồng): mở Chuyển Chức T4 (Lv 106), Thực Thể Hóa Fantomon (Lv 108) và tỷ giá Sao Nguyên Thủy 27 điểm/sao.`
+    : `Server đang ở Ngày ${serverDay} (Mùa 1): hoàn tất bộ 2 Đỏ Đền Nguyên Thủy + 3 Vàng Gác Hoàng Tuyền và chốt tròn mốc Sao Nguyên Thủy (88/104/128) trước Ngày 47.`;
+
+  return {
+    anchorIso: VN_SEASON2_ANCHOR_ISO,
+    serverDay,
+    season,
+    seasonLabelVi: isSeason2 ? "Mùa 2 • Xứ Rồng (Loong Haven)" : "Mùa 1 • Khởi Nguyên & Aqualis",
+    seasonDay,
+    currentPhaseSummaryVi,
+    milestones: S2_DRAGON_REALM_MILESTONES,
+  };
+}
 
 export const ROADMAP_PHASES: RoadmapPhase[] = [
   {
@@ -22,9 +87,9 @@ export const ROADMAP_PHASES: RoadmapPhase[] = [
       "Đạt Cấp 44 tại khu vực Làng Guimu để mở Chuyển Chức Bậc 2 (T2).",
     ],
     topPriorities: [
-      "Chỉ tập trung nâng 4 kỹ năng chủ động + 4 kỹ năng bị động phối hợp ăn ý với nhau thay vì nâng đều mọi chiêu.",
+      "Chỉ tập trung nâng 4 Kỹ Thuật + 4 Bí Thuật phối hợp ăn ý với nhau thay vì nâng đều mọi chiêu.",
       "Chọn trang bị có Dòng Nền (dòng ngay dưới chỉ số chính) chuẩn hệ nghề thay vì chạy theo phẩm màu cao lệch dòng.",
-      "Nâng cấp Xe Đẩy (Cart) đều đặn và nhặt sạch nguyên liệu 0 Thể Lực đem bán Nhà Đấu Giá kiếm Dawnium.",
+      "Nâng cấp Xe Đẩy (Cart) đều đặn và nhặt sạch nguyên liệu 0 Thể Lực đem bán Nhà Đấu Giá kiếm Sao Mai (Dawnium).",
       "Gia nhập Bang Hội sớm để nhận tài nguyên chung và săn Kèo Molly nhà bạn bè.",
     ],
     criticalMistakes: [
@@ -44,17 +109,17 @@ export const ROADMAP_PHASES: RoadmapPhase[] = [
     regionVi: "Rặng Núi Tro Tàn",
     regionEn: "Cinder Ridge",
     summary:
-      "Giai đoạn quyết định xem bạn có bứt tốc lên T3 mượt mà hay kẹt tài nguyên. Mở hệ thống Ảo Thú ở Cấp 50, Bí Bảo Đại Tác Chiến từ Ngày 8, và phải chốt cứng Tổng cấp nghề 48 + Cấp nghề T2 đạt 16.",
+      "Giai đoạn quyết định xem bạn có bứt tốc lên T3 mượt mà hay kẹt tài nguyên. Mở hệ thống Fantomon ở Cấp 50, Bí Bảo Đại Tác Chiến từ Ngày 8, và phải chốt cứng Tổng cấp nghề 48 + Cấp nghề T2 đạt 16.",
     unlockConditions: [
       "Đạt Cấp 44 để chọn 1 trong 4 nghề T2 (Thuật Sĩ, Hiền Triết, Đấu Sĩ, Kỵ Sĩ).",
-      "Đạt Cấp 50 mở khóa hệ thống Ảo Thú (Fantomon) tại cây đại thụ trang viên.",
+      "Đạt Cấp 50 mở khóa hệ thống 18 Fantomon (Ảo Thú) tại cây đại thụ trang viên.",
     ],
     topPriorities: [
       "Khám phá 100% bản đồ & mở toàn bộ Tượng Nữ Thần tăng EXP vĩnh viễn.",
       "Giữ Gỗ & Đá Xe Đẩy luôn cao hơn các hạng mục khác 10–15 cấp (~20–30%).",
       "Chạm đúng Tổng cấp nghề 48 & Cấp nghề T2 đạt 16 là DỪNG XẢ Đá Ước Nguyện (Stellatie) ngay.",
       "Tích trữ Năng Lượng Bí Bảo Đại Tác Chiến hướng tới mốc ~3.240 (không xả lẻ) để săn Tượng Thần May Mắn.",
-      "Giữ sẵn quỹ ≥ 3.000 Dawnium săn Kèo Molly giảm 40–50% và tích 200–300 Trái Định Mệnh cho Lucky Bingo.",
+      "Giữ sẵn quỹ ≥ 3.000–4.500 Sao Mai (Dawnium) săn Kèo Molly giảm 40–50% và tích 200–300 Trái Định Mệnh cho Lucky Bingo.",
     ],
     criticalMistakes: [
       "Cố đúc đủ bộ 5 món trang bị trung gian (khi mở hầm ngục mới mảnh cũ bị khóa giao dịch).",
@@ -62,7 +127,7 @@ export const ROADMAP_PHASES: RoadmapPhase[] = [
       "Đổi Vé Mảnh Kỹ Năng lấy chiêu T1/T2 thay vì giữ cho chiêu T3.",
     ],
     tips: [
-      "Khi kẹt tường lực chiến (ví dụ Cinder Ridge 5), kết hợp Tượng tăng sức mạnh + Thức ăn + thử lại 4–5 lần để vượt ải chênh lệch 20–25% LC.",
+      "Khi kẹt tường lực chiến (ví dụ Cinder Ridge 5), kết hợp Tượng tăng sức mạnh + Món ăn + thử lại 4–5 lần để vượt ải chênh lệch 20–25% LC.",
     ],
   },
   {
@@ -74,52 +139,53 @@ export const ROADMAP_PHASES: RoadmapPhase[] = [
     regionVi: "Aqualis IX",
     regionEn: "Aqualis",
     summary:
-      "Cột mốc bùng nổ sức mạnh: chuyển chức T3 (Đại Pháp Sư, Bí Thuật Sư, Cuồng Chiến, Thánh Kỵ Sĩ), xả toàn bộ kho Stellatie/Covenite/Vé Kỹ Năng đã tích và bắt đầu đúc bộ cuối mùa (3 Vàng + 2 Đỏ).",
+      "Cột mốc bùng nổ sức mạnh: chuyển chức T3 (Đại Pháp Sư, Bí Thuật Sư, Cuồng Chiến, Thánh Kỵ Sĩ), xả kho Stellatie/Vé Kỹ Năng đã tích và đúc bộ cuối Mùa 1 (2 Đỏ Đền Nguyên Thủy + 3 Vàng Gác Hoàng Tuyền).",
     unlockConditions: [
       "Cấp độ nhân vật đạt 82 (mở server từ Ngày 12; F2P/nạp nhẹ thực tế đạt vào Ngày 14–17).",
       "Tổng cấp nghề đạt 48.",
       "Cấp nghề T2 đạt 16.",
     ],
     topPriorities: [
-      "Xả toàn bộ Stellatie, Covenite & Vé Mảnh Kỹ Năng để lấy bộ chiêu T3 (như Divine Wrath cho Đại Pháp Sư — giữ meta ~300 ngày).",
-      "Xả ngay 6 lượt Phó Bản Aqualis mới đã tích từ ngày hôm trước; rã sạch mảnh cũ bị khóa giao dịch.",
-      "Áp dụng mẹo Tích Bảo Hiểm (Pity Building) khi nâng Ngọc Aqualis: đập ngọc rẻ cùng bậc lên sát 100% bảo hiểm rồi mới đập ngọc đắt.",
-      "Săn Bảo Vật Đá Nguyên Thủy (Primal Gem — Phase 4 Aqualis) để tăng 10–60% lượng Ngọc miễn phí.",
+      "Xả toàn bộ Stellatie & Vé Mảnh Kỹ Năng lấy bộ chiêu T3 (Sấm Sét Thần / Divine Wrath, Bóng Tối Kết Thúc, Lưỡi Đao Phán Quyết, Phản Xạ Vector).",
+      "Hướng tới bộ cuối Mùa 1 chuẩn Top Server: 2 Đỏ Đền Nguyên Thủy + 3 Vàng Gác Hoàng Tuyền.",
+      "Áp dụng mẹo Tích Bảo Hiểm (Pity Building) tại Lò Cao khi nâng 8 loại Ngọc: đập Ngọc Lam/Thạch Anh Vàng (17,5%) lên sát 100% bảo hiểm rồi mới đập Đá Hắc Diệu/Hồng Ngọc.",
+      "Chốt tròn mốc Sao Nguyên Thủy (88 / 104 / 128) trước Ngày 47 — không nâng sao lẻ ở tỷ giá 100 điểm/sao cuối Mùa 1.",
     ],
     criticalMistakes: [
-      "Đi Phó Bản Aqualis với bot thay vì người chơi thật/bang hội.",
+      "Đi Phó Bản Aqualis / Gác Hoàng Tuyền với bot thay vì người chơi thật/bang hội.",
       "Hiền Triết mang kỹ năng triệu hồi khi gặp Boss tầng S Aqualis có cơ chế hút máu diện rộng.",
-      "Nâng dàn trải Cổ Vật 2 nguyên tố hoặc ưu tiên Đá Hắc Diện thấp bậc hơn Hồng Ngọc cao bậc.",
+      "Ưu tiên Đá Hắc Diệu thấp bậc hơn Hồng Ngọc cao hơn 1 bậc, hoặc dồn Tinh Thông mù quáng khi đánh Orochi Anh Hùng III (BaseMastery 51.000).",
     ],
     tips: [
-      "Từ Cấp 100 bạn có thể sử dụng tính năng chuyển đổi nghề linh hoạt nếu muốn đổi sang nhánh khác chuẩn bị cho Mùa 2.",
+      "Từ Cấp 100 bạn có thể sử dụng tính năng chuyển đổi nghề linh hoạt nếu muốn đổi sang nhánh khác chuẩn bị cho Xứ Rồng.",
     ],
   },
   {
     tier: "T4",
-    titleVi: "Giai Đoạn T4 — Loong Haven (Mùa 2)",
-    titleEn: "Loong Haven / Season 2 (Endgame)",
-    dayRange: "Từ ~Ngày 47+",
-    levelRange: "Cấp 106+",
-    regionVi: "Loong Haven",
+    titleVi: "Giai Đoạn T4 — Xứ Rồng / Loong Haven (Mùa 2)",
+    titleEn: "Loong Haven / Dragon Realm (Season 2)",
+    dayRange: "Từ Ngày 47+ (20/12/2026+)",
+    levelRange: "Cấp 106 – 130+",
+    regionVi: "Xứ Rồng (Loong Haven)",
     regionEn: "Loong Haven",
     summary:
-      "Bản cập nhật Mùa 2 mở Chuyển Chức Bậc 4 (Hủy Diệt, Khống Chế, Chinh Phạt, Hộ Vệ), mở rộng thêm ô Ngọc, Ảo Thú trưởng thành và phó bản độ khó cao (Nightmare/Purgatory).",
+      "Mùa 2 Xứ Rồng mở Chuyển Chức Bậc 4 chính thức (Vệ Binh, Kẻ Chinh Phục, Kẻ Hủy Diệt, Kẻ Thống Trị), Thực Thể Hóa Fantomon ở Lv 108, Thánh Thú Siêu Phàm ở Lv 116 và mở ổ Ngọc cường hóa +130/+160/+190.",
     unlockConditions: [
-      "Đạt Cấp 106 và mở khóa khu vực Loong Haven (~47 ngày tuổi server).",
-      "Hoàn thiện nền tảng Cổ Vật 1 nguyên tố, Ngọc bậc cao và bộ trang bị cuối mùa T3.",
+      "Đạt Cấp 106 và mở khóa khu vực Xứ Rồng (Ngày 47 tuổi server gốc Funtap VN).",
+      "Hoàn thiện 20 ô Trưng Bày Cổ Vật (+20%), Ngọc bậc cao và bộ phôi cuối Mùa 1.",
     ],
     topPriorities: [
-      "Định hình đội hình Ảo Thú Thần Thoại endgame: Nyxarchon (xuyên thủ), Pandarial (giảm hồi chiêu Kỹ Thuật) và Aegiswing (sinh tồn ải khó).",
-      "Tận dụng các ô Ngọc mở rộng mới theo quy luật hệ số 1,5x mỗi bậc.",
-      "Theo dõi vòng xoay Bí Bảo Mùa 2 (Cây Thần Vàng / Đá Triết Gia) và Rương chọn Cổ Vật Loong Haven.",
+      "Xả nguyên liệu đã găm sang Mùa 2 để ăn lợi thế Sao Nguyên Thủy 27 điểm/sao (rẻ hơn 3,7 lần Mùa 1).",
+      "Hoàn thiện dàn Fantomon UR Thực Thể Hóa (Lv 108): Nyxarchon (-30% DEF), Pandarial (-1 CD Kỹ Thuật), Aegiswing (khiên sinh tồn) và Prismora.",
+      "Giữ quỹ Thương Nhân 4.000–4.500 Sao Mai và tích đủ 400 dụng cụ đào mỏ cho sự kiện Vé Cào May Mắn.",
+      "Đẩy cường hóa trang bị chạm mốc +130 / +160 / +190 để mở đủ 4 khe khảm Ngọc R12–R15.",
     ],
     criticalMistakes: [
-      "Đầu tư dàn trải Tinh Thể triệu hồi sang quá nhiều Ảo Thú Thần Thoại cùng lúc (mỗi con cần 60 Tinh Thể đổi + bản sao nâng mốc cấp 108).",
-      "Bỏ qua chỉ số sinh tồn/Chặn khi leo các ải độ khó Nightmare/Purgatory.",
+      "Dùng đá kế thừa Mila (300/1.200/3.200/8.000) lên đồ phụ lệch dòng nền gây cạn kiệt đá đầu Mùa 2.",
+      "Giữ nguyên bộ chỉ số full Tinh Thông thấp ATK khi đánh Thánh Thú Anh Hùng III+ / Siêu Phàm (BaseMastery 51.000 – 110.000).",
     ],
     tips: [
-      "Lưu ý dữ liệu cộng đồng: Ngưỡng LC chi tiết từng tầng T4 biến động theo bản cập nhật server — hãy bám sát quy tắc Dòng Nền, Chính Xác/Chặn và Bậc Ngọc thay vì chạy theo LC ảo.",
+      "Theo dõi sát điểm đảo chiều ATK vs Tinh Thông theo từng Boss Thánh Thú để tráo trang bị/món ăn đạt sát thương thực tối đa.",
     ],
   },
 ];
@@ -166,12 +232,20 @@ export const LC_BENCHMARKS: LcBenchmark[] = [
     note: "Chuyển chức T3 tại Aqualis IX, xả kho Stellatie & Vé Kỹ Năng",
   },
   {
-    dayLabel: "Hậu T3 (Aqualis Sâu)",
-    minLevel: 92,
-    targetLc: 1450000,
-    targetLcLabel: "1.450.000 – 2.050.000 LC",
+    dayLabel: "Hậu T3 (Đền & Gác Hoàng Tuyền)",
+    minLevel: 98,
+    targetLc: 1850000,
+    targetLcLabel: "1.450.000 – 2.250.000 LC",
     tier: "T3",
-    note: "Đúc đủ bộ trang bị cuối mùa (3 Vàng + 2 Đỏ)",
+    note: "Đúc bộ cuối Mùa 1 (2 Đỏ Đền Nguyên Thủy + 3 Vàng Gác Hoàng Tuyền)",
+  },
+  {
+    dayLabel: "Ngày 47+ (Xứ Rồng Mùa 2 • T4)",
+    minLevel: 106,
+    targetLc: 3200000,
+    targetLcLabel: "3.200.000+ LC",
+    tier: "T4",
+    note: "Chuyển chức T4 & mở Thực Thể Hóa Fantomon ở Cấp 108",
   },
 ];
 
@@ -215,15 +289,15 @@ export const T2_T3_STAGES: T2T3Stage[] = [
     dayRange: "Ngày 12 – 17+",
     goal: "Chạm Cấp 82 tại Aqualis IX, chuyển chức T3 và vượt mốc Phó Bản 580k → 930k+.",
     actions: [
-      "Xả toàn bộ Stellatie, Covenite và Vé Mảnh Kỹ Năng đã tích trữ để lấy bộ kỹ năng T3 (như Divine Wrath).",
+      "Xả toàn bộ Stellatie, Covenite và Vé Mảnh Kỹ Năng đã tích trữ để lấy bộ kỹ năng T3 (như Sấm Sét Thần / Divine Wrath).",
       "Xả ngay 6 lượt Phó Bản Aqualis mới đã tích sẵn; rã sạch mảnh trang bị phó bản cũ (vì đã bị khóa giao dịch).",
-      "Áp dụng mẹo tích bảo hiểm (Pity Building) khi nâng Ngọc Aqualis: đập ngọc rẻ cùng bậc lên sát 100% bảo hiểm rồi mới đập ngọc đắt.",
+      "Áp dụng mẹo tích bảo hiểm (Pity Building) khi nâng Ngọc Aqualis: đập ngọc rẻ cùng bậc lên sát 100% bảo hiểm rồi mới đập ngọc hiếm 7,5%.",
       "Tận dụng Tượng tăng sức mạnh + Thức ăn + thử lại 4–5 lần để vượt ải chênh lệch 20–25% LC.",
     ],
     avoid: [
-      "Không nâng dàn trải Cổ Vật 2 nguyên tố.",
+      "Không bỏ trống 20 ô Trưng Bày Cổ Vật (+20%).",
       "Không đi Phó Bản Aqualis với bot.",
-      "Không ưu tiên Đá Hắc Diện thấp bậc hơn Hồng Ngọc cao bậc.",
+      "Không ưu tiên Đá Hắc Diệu thấp bậc hơn Hồng Ngọc cao bậc.",
     ],
   },
 ];
@@ -250,7 +324,7 @@ export const DAILY_CHECKLIST_ITEMS: DailyTask[] = [
   {
     id: "zero-stamina",
     title: "Nhặt sạch nguyên liệu 0 Thể Lực & treo Nhà Đấu Giá",
-    detail: "Thu hoạch Thảo dược, Quặng, Đồ ăn không tốn thể lực và bán lấy Dawnium mỗi ngày.",
+    detail: "Thu hoạch Thảo dược, Quặng, Đồ ăn không tốn thể lực và bán lấy Sao Mai (Dawnium) mỗi ngày.",
     tag: "Kinh tế",
   },
   {
@@ -262,7 +336,7 @@ export const DAILY_CHECKLIST_ITEMS: DailyTask[] = [
   {
     id: "molly-guild",
     title: "Săn Kèo Molly giảm 40–50% & Cống hiến / Boss Bang",
-    detail: "Ghé shop bạn bè/bang hội (tối đa 10 lượt/tuần; mua tại nhà mình không trừ lượt).",
+    detail: "Ghé shop bạn bè/bang hội (tối đa 10 lượt/tuần; mua tại nhà mình không trừ lượt), giữ quỹ Thương Nhân 4.000–4.500 Sao Mai.",
     tag: "Bang hội",
   },
 ];
@@ -272,18 +346,24 @@ export const SECRET_REALM_LADDERS: SecretRealmLadder[] = [
     budget: "f2p",
     label: "F2P (Cày chay)",
     pattern: "2 / 2 / 2 / 2",
-    detail: "Mua 2 lượt mỗi loại Bí Cảnh để giữ cân bằng Kim Cương cho quỹ dự phòng 3.000 Dawnium và 2 lượt Phó Bản Ngày.",
+    detail: "Mua 2 lượt mỗi loại Bí Cảnh để giữ cân bằng Kim Cương cho quỹ dự phòng 3.000–4.500 Sao Mai và 2 lượt Phó Bản Ngày.",
   },
   {
     budget: "light",
     label: "Nạp nhẹ (Thẻ Tháng + Quỹ)",
     pattern: "4 / 2 / 2 / 4",
-    detail: "Ưu tiên 4 lượt Quặng Thô (Trang bị) và 4 lượt Cát Thời Gian (Cổ Vật) để bứt tốc chỉ số nền trước mốc Aqualis.",
+    detail: "Ưu tiên 4 lượt Quặng Thô (Trang bị) và 4 lượt Cát Thời Gian (Cổ Vật) để bứt tốc chỉ số nền và chạm mốc 104 Sao Nguyên Thủy.",
   },
   {
     budget: "mid",
-    label: "Nạp vừa",
+    label: "Nạp vừa (Chiến Lệnh + Thẻ Tuần)",
     pattern: "4 / 2 / 4 / 4",
-    detail: "Tối đa hóa đồng thời Quặng Thô, Rolla (nếu làm mới shop > 3 lần/ngày) và Cát Thời Gian.",
+    detail: "Tối đa hóa đồng thời Quặng Thô, Rolla (nếu làm mới shop > 3 lần/ngày) và Cát Thời Gian hướng tới mốc 128 Sao Nguyên Thủy.",
+  },
+  {
+    budget: "whale",
+    label: "Top Server / Whale",
+    pattern: "6 / 4 / 6 / 6",
+    detail: "Mua tối đa lượt Quặng Thô, Tinh Hoa & Cát Thời Gian mỗi ngày để đẩy cường hóa +130/+160/+190 và chạm mốc 176–200 Sao Nguyên Thủy.",
   },
 ];

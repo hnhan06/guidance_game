@@ -8,3 +8,5 @@ export * from "./faq";
 export * from "./knowledge-base";
 export * from "./codes";
 export * from "./equipment";
+export * from "./gems";
+export * from "./astralpact";

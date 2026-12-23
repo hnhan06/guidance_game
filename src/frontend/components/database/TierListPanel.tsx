@@ -7,6 +7,7 @@ import {
   FANTOMONS,
   RELICS_AND_TREASURES,
 } from "@/database/index";
+import type { ElementType, Rarity } from "@/database/types";
 import { ElementBadge, RarityBadge } from "@/frontend/components/ui/Badges";
 import { ArrowRight, Award, Crown, Shield, Sparkles } from "lucide-react";
 
@@ -22,8 +23,8 @@ interface UnifiedTierEntry {
   subtitle: string;
   reason: string;
   badgeText?: string;
-  rarity?: "rare" | "epic" | "legendary" | "mythic";
-  element?: "light" | "dark" | "fire" | "water" | "physical";
+  rarity?: Rarity;
+  element?: ElementType;
   href?: string;
 }
 

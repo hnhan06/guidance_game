@@ -56,12 +56,19 @@ export function evaluateSixThresholds(input: SixThresholdInput): SixThresholdRes
     f2p: "Áp dụng thang Bí Cảnh 2/2/2/2 để giữ quỹ 3.000 Dawnium & 2 lượt Phó Bản Ngày.",
     light: "Áp dụng thang Bí Cảnh 4/2/2/4 (ưu tiên Quặng Thô & Cát Thời Gian) + ưu tiên Thẻ Tháng & Quỹ Ảo Khế.",
     mid: "Áp dụng thang Bí Cảnh 4/2/4/4 (tối đa Quặng Thô, Rolla & Cát Thời Gian) + Chiến Lệnh.",
+    whale: "Áp dụng thang Bí Cảnh 6/4/6/6 đẩy nhanh cường hóa +130/+160/+190 và mốc 176–200 Sao Nguyên Thủy.",
+  };
+  const budgetLabelMap: Record<BudgetTier, string> = {
+    f2p: "F2P",
+    light: "Nạp nhẹ",
+    mid: "Nạp vừa",
+    whale: "Top Server / Whale",
   };
   items.push({
     id: 2,
     title: "Ngân sách & Thang mua Bí Cảnh",
     severity: "good",
-    statusLabel: input.budget === "f2p" ? "F2P" : input.budget === "light" ? "Nạp nhẹ" : "Nạp vừa",
+    statusLabel: budgetLabelMap[input.budget],
     recommendation: ladderMap[input.budget],
   });
 

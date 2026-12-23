@@ -1,10 +1,44 @@
 export type TierId = "T1" | "T2" | "T3" | "T4";
 export type Rarity = "rare" | "epic" | "legendary" | "mythic";
-export type ElementType = "light" | "dark" | "fire" | "water" | "physical";
+export type GameRarity = "N" | "R" | "SR" | "SSR" | "UR" | "MR" | "LR";
+export type ElementType =
+  | "light"
+  | "dark"
+  | "fire"
+  | "water"
+  | "wind"
+  | "physical"
+  | "true";
 export type ClassBranchSlug = "sorcerer" | "sage" | "duelist" | "knight";
-export type BudgetTier = "f2p" | "light" | "mid";
+export type SpendTier = "f2p" | "light" | "mid" | "whale";
+export type BudgetTier = SpendTier;
+export type EncyclopediaCategory =
+  | "skills"
+  | "relics"
+  | "monsters"
+  | "equipment"
+  | "gems"
+  | "fantomons"
+  | "companions"
+  | "food"
+  | "codes";
+export type VerificationTag = "tested" | "data_matched";
 export type AuditSeverity = "good" | "warn" | "critical";
 export type VerdictAction = "use_now" | "hoard" | "conditional";
+
+const LEGACY_RARITY_TO_GAME_RARITY: Record<Rarity, GameRarity> = {
+  rare: "R",
+  epic: "SR",
+  legendary: "SSR",
+  mythic: "UR",
+};
+
+export function normalizeToGameRarity(r: Rarity | GameRarity): GameRarity {
+  if (r in LEGACY_RARITY_TO_GAME_RARITY) {
+    return LEGACY_RARITY_TO_GAME_RARITY[r as Rarity];
+  }
+  return r as GameRarity;
+}
 
 export interface ClassEvolutionStep {
   tier: TierId;
@@ -13,6 +47,18 @@ export interface ClassEvolutionStep {
   unlockLevel: number;
   region: string;
   highlight: string;
+}
+
+export interface ClassT5Preview {
+  nameVi: string;
+  nameEn: string;
+  unlockNoteVi: string;
+}
+
+export interface ClassTicketPriority {
+  wishTargetVi: string;
+  starPactTargetVi: string;
+  holyBeastSwapNoteVi: string;
 }
 
 export interface GearSlotRule {
@@ -28,6 +74,7 @@ export interface SkillSlotItem {
   nameVi: string;
   nameEn: string;
   reason: string;
+  skillSlug?: string;
 }
 
 export interface SkillComboBuild {
@@ -37,8 +84,8 @@ export interface SkillComboBuild {
   modeLabel: string;
   title: string;
   sourceNote: string;
-  activeSkills: SkillSlotItem[]; // 4 Chiến Kỹ theo đúng thứ tự ra chiêu 1 -> 4
-  passiveCharms: SkillSlotItem[]; // 4 Bí Thuật / Charms
+  activeSkills: SkillSlotItem[]; // 4 Kỹ Thuật theo đúng thứ tự ra chiêu 1 -> 4
+  passiveCharms: SkillSlotItem[]; // 4 Bí Thuật
   rotationTip: string;
   statFocus: string;
 }
@@ -58,6 +105,8 @@ export interface ClassBranch {
   f2pFriendly: number; // 1-5
   summary: string;
   evolution: ClassEvolutionStep[];
+  t5Preview?: ClassT5Preview;
+  ticketPriority: ClassTicketPriority;
   gearSlots: GearSlotRule[];
   skillCombos: SkillComboBuild[];
   primarySubstat: string;
@@ -119,19 +168,41 @@ export interface SecretRealmLadder {
   detail: string;
 }
 
+export interface VnServerMilestone {
+  level: number;
+  titleVi: string;
+  detailVi: string;
+}
+
+export interface VnServerStatus {
+  anchorIso: string;
+  serverDay: number;
+  season: "S1" | "S2";
+  seasonLabelVi: string;
+  seasonDay: number;
+  currentPhaseSummaryVi: string;
+  milestones: VnServerMilestone[];
+}
+
 export interface Fantomon {
   id: string;
+  slug: string;
   nameVi: string;
   nameEn: string;
   aliases: string[];
   tier: "S" | "A" | "B";
   rarity: Rarity;
+  gameRarity: GameRarity;
+  synthesisShards: number;
   element: ElementType;
   roleVi: string;
   costNote: string;
   summary: string;
   skills: string[];
+  materializeSkillVi: string;
+  passiveStatVi?: string;
   bestFor: ClassBranchSlug[];
+  verificationTag?: VerificationTag;
   imageUrl?: string;
 }
 
@@ -179,6 +250,130 @@ export interface DamageLayer {
   rule: string;
 }
 
+export type BossBenchmarkKind =
+  | "holy_beast"
+  | "dungeon_boss"
+  | "coop_boss"
+  | "pvp_benchmark";
+
+export interface BossBenchmark {
+  id: string;
+  slug: string;
+  nameVi: string;
+  nameEn: string;
+  kind: BossBenchmarkKind;
+  regionVi: string;
+  recommendedLevel: number;
+  combatPower: number;
+  hp: number;
+  atk: number;
+  def: number;
+  spd: number;
+  blockPct: number;
+  critResPct: number;
+  baseMastery: number;
+  baseHarmony: number;
+  elementBody: ElementType;
+  hitboxTiles: [number, number];
+  counterElement?: ElementType;
+  mechanicNoteVi: string;
+}
+
+export interface FoodDiminishingBracket {
+  minEat: number;
+  maxEat: number | null;
+  multiplier: number;
+}
+
+export interface GemRankValue {
+  rank: number;
+  primaryValuePct: number;
+  secondaryValuePct?: number;
+}
+
+export interface GemFurnaceRate {
+  targetRank: number;
+  baseSuccessPct: number;
+  pityGainPerFailPct: number;
+  noteVi: string;
+}
+
+export interface GemGuideItem {
+  id: string;
+  slug: string;
+  nameVi: string;
+  nameEn: string;
+  aliases: string[];
+  category: "standard" | "rare_dual";
+  dropWeightPct: number;
+  gameRarity: GameRarity;
+  element: ElementType;
+  primaryStatLabel: string;
+  secondaryStatLabel?: string;
+  ranks: GemRankValue[];
+  recommendedClasses: ClassBranchSlug[];
+  pityTipVi: string;
+  summaryVi: string;
+  verificationTag: VerificationTag;
+}
+
+export interface EndgameDungeonDifficulty {
+  difficultyVi: "Thường" | "Khó" | "Ác Mộng";
+  recommendedCp: number;
+  goldDropPct: number;
+  redDropPct: number;
+}
+
+export interface EndgameDungeonGuide {
+  id: string;
+  nameVi: string;
+  nameEn: string;
+  season: "S1" | "S2";
+  unlockLevel: number;
+  difficulties: EndgameDungeonDifficulty[];
+  metaRuleVi: string;
+}
+
+export interface EndgameGearSetGuide {
+  id: string;
+  nameVi: string;
+  nameEn: string;
+  piecesRequired: string;
+  twoPieceEffectVi: string;
+  fullSetEffectVi: string;
+  bestFor: ClassBranchSlug[];
+  noteVi: string;
+}
+
+export interface AstralPactMilestone {
+  stars: 88 | 104 | 128 | 176 | 200;
+  tierLabelVi: string;
+  recommendedSpendTier: SpendTier;
+  rewardSummaryVi: string;
+  s1StopAdviceVi: string;
+}
+
+export interface PrimostarCurveBracket {
+  fromLevel: number;
+  toLevel: number;
+  pointsPerLevel: number;
+  primaryMaterialVi: string;
+  materialCostPerLevel: number;
+}
+
+export interface PrimostarUpgradeCurves {
+  gear: PrimostarCurveBracket[];
+  skill: PrimostarCurveBracket[];
+  relic: PrimostarCurveBracket[];
+}
+
+export interface StaminaYieldRates {
+  timeSandPerStamina: number;
+  rawOrePerStamina: number;
+  refinedStonePerStamina: number;
+  noteVi: string;
+}
+
 export interface SpdBenchmark {
   spd: number;
   ctPer50Turns: number;
@@ -221,7 +416,22 @@ export interface GlossaryTerm {
 
 export interface SearchDocument {
   id: string;
-  type: "class" | "fantomon" | "relic" | "roadmap" | "mechanics" | "faq" | "glossary" | "tool";
+  type:
+    | "class"
+    | "fantomon"
+    | "relic"
+    | "roadmap"
+    | "mechanics"
+    | "faq"
+    | "glossary"
+    | "tool"
+    | "skill"
+    | "monster"
+    | "food"
+    | "companion"
+    | "gem"
+    | "equipment"
+    | "code";
   typeLabel: string;
   title: string;
   subtitle: string;
