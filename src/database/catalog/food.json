@@ -1,0 +1,2359 @@
+[
+  {
+    "slug": "ky-niem-ky-ao-7525",
+    "nameVi": "Kỷ Niệm Kỳ Ảo",
+    "nameEn": "Kỷ Niệm Kỳ Ảo",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Toàn Chỉ Số (Công/Thủ/HP/Tốc Độ %)",
+    "basePctOrFlat": "Công +2%, Thủ +2%, HP +2%, Tốc Độ +2%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [],
+    "summaryVi": "Kỷ Niệm Kỳ Ảo (Kỷ Niệm Kỳ Ảo) cộng vĩnh viễn Công +2%, Thủ +2%, HP +2%, Tốc Độ +2%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "banh-u-hoang-gia-7526",
+    "nameVi": "Bánh Ú Hoàng Gia",
+    "nameEn": "Bánh Ú Hoàng Gia",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [],
+    "summaryVi": "Bánh Ú Hoàng Gia (Bánh Ú Hoàng Gia) cộng vĩnh viễn HP +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "banh-nguyet-hoa-luu-kim-7527",
+    "nameVi": "Bánh Nguyệt Hoa Lưu Kim",
+    "nameEn": "Bánh Nguyệt Hoa Lưu Kim",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [],
+    "summaryVi": "Bánh Nguyệt Hoa Lưu Kim (Bánh Nguyệt Hoa Lưu Kim) cộng vĩnh viễn Công +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "pizza-thit-vuong-mien-7560",
+    "nameVi": "Pizza Thịt Vương Miện",
+    "nameEn": "Royal Meat Pizza",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Thượng Hạng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trứng Chim Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Truffle Trắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Pizza Thịt Vương Miện (Royal Meat Pizza) cộng vĩnh viễn Công +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "banh-ngot-nam-truffle-7561",
+    "nameVi": "Bánh Ngọt Nấm Truffle",
+    "nameEn": "Truffle Cake",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Thượng Hạng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Sữa Ong Chúa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Truffle Trắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Ngọt Nấm Truffle (Truffle Cake) cộng vĩnh viễn Công +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "vu-dieu-thang-thien-7610",
+    "nameVi": "Vũ Điệu Thăng Thiên",
+    "nameEn": "Dance of Transcendence",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sữa Ong Chúa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Sao Mới Ốc Đảo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Sữa Lạc Đà Báu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Vũ Điệu Thăng Thiên (Dance of Transcendence) cộng vĩnh viễn HP +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "dem-trang-tron-7611",
+    "nameVi": "Đêm Trăng Tròn",
+    "nameEn": "Moonlight Delight",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nấm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trứng Chim Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bơ Tách Béo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Sữa Lạc Đà Báu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Đêm Trăng Tròn (Moonlight Delight) cộng vĩnh viễn HP +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "sashimi-vi-bien-7660",
+    "nameVi": "Sashimi Vị Biển",
+    "nameEn": "Ocean Gem Sashimi",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bạch Tuộc Thủy Triều",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Tôm Hùm Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sashimi Vị Biển (Ocean Gem Sashimi) cộng vĩnh viễn Thủ +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "tom-hum-nuong-bo-7661",
+    "nameVi": "Tôm Hùm Nướng Bơ",
+    "nameEn": "Buttery Lobster Bake",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Đường",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bơ Tách Béo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Sao Mới Ốc Đảo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Tôm Hùm Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Tôm Hùm Nướng Bơ (Buttery Lobster Bake) cộng vĩnh viễn Thủ +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "son-hai-hao-vi-7710",
+    "nameVi": "Sơn Hải Hảo Vị",
+    "nameEn": "Surf & Turf Hotpot",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Thượng Hạng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cua Càng Bự",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Linh Chi Chén Vàng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sơn Hải Hảo Vị (Surf & Turf Hotpot) cộng vĩnh viễn Tốc Độ +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "sui-cao-vang-tien-7711",
+    "nameVi": "Sủi Cảo Vàng Tiên",
+    "nameEn": "Golden Dumplings",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Thượng Hạng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cải Dại",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bạch Tuộc Thủy Triều",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Linh Chi Chén Vàng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sủi Cảo Vàng Tiên (Golden Dumplings) cộng vĩnh viễn Tốc Độ +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "kem-lanh-ruc-ro-7760",
+    "nameVi": "Kem Lạnh Rực Rỡ",
+    "nameEn": "Radiant Parfait",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sữa Lạc Đà Báu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trái Nắng Vàng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước Mắt Nữ Thần",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Kem Lạnh Rực Rỡ (Radiant Parfait) cộng vĩnh viễn HP +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "banh-vuong-ao-dieu-7761",
+    "nameVi": "Bánh Vuông Ảo Diệu",
+    "nameEn": "Dream Cake",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bột Mì",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trứng Chim Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trái Nắng Vàng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước Mắt Nữ Thần",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Vuông Ảo Diệu (Dream Cake) cộng vĩnh viễn HP +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "cocktail-tinh-tu-7810",
+    "nameVi": "Cocktail Tinh Tú",
+    "nameEn": "Meteor Special",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Trái Nắng Vàng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dứa Ánh Nắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Ánh Sao",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Cocktail Tinh Tú (Meteor Special) cộng vĩnh viễn Công +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "mousse-troi-sao-7811",
+    "nameVi": "Mousse Trời Sao",
+    "nameEn": "Starry Mousse",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sữa Công Viên",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Truffle Trắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dứa Ánh Nắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Ánh Sao",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Mousse Trời Sao (Starry Mousse) cộng vĩnh viễn Công +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "vu-dieu-bang-hoa-7860",
+    "nameVi": "Vũ Điệu Băng Hỏa",
+    "nameEn": "Frostflame Dance",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +3%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sữa Lạc Đà Báu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Pha Lê Băng Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Băng Lửa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Vũ Điệu Băng Hỏa (Frostflame Dance) cộng vĩnh viễn Tốc Độ +3%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "bang-hoa-dung-hop-7861",
+    "nameVi": "Băng Hỏa Dung Hợp",
+    "nameEn": "Frostflame Fusion",
+    "rarity": "UR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +7%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sao Mới Ốc Đảo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước Mắt Nữ Thần",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Pha Lê Băng Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Băng Lửa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Băng Hỏa Dung Hợp (Frostflame Fusion) cộng vĩnh viễn Tốc Độ +7%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "combo-nha-tham-hiem-7521",
+    "nameVi": "Combo Nhà Thám Hiểm",
+    "nameEn": "Adventurer's Special Platter",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [],
+    "summaryVi": "Combo Nhà Thám Hiểm (Adventurer's Special Platter) cộng vĩnh viễn Công +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "lau-bach-vi-7523",
+    "nameVi": "Lẩu Bách Vị",
+    "nameEn": "Wonder Hotpot",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Nạc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước Lẩu Ngàn Vị",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Lẩu Bách Vị (Wonder Hotpot) cộng vĩnh viễn Thủ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "trung-hoang-kim-7558",
+    "nameVi": "Trứng Hoàng Kim",
+    "nameEn": "Sunshine Scramble",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Mật Trăm Hoa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trứng Chim Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Trứng Hoàng Kim (Sunshine Scramble) cộng vĩnh viễn HP +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "banh-mam-xoi-7559",
+    "nameVi": "Bánh Mâm Xôi",
+    "nameEn": "Rounberry Cake",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dâu Doo Doo Mọng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Trứng Chim Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Mâm Xôi (Rounberry Cake) cộng vĩnh viễn HP +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "hao-quang-mat-troi-7608",
+    "nameVi": "Hào Quang Mặt Trời",
+    "nameEn": "Solar Halo",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bơ Mặn",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hạt Dẻ Vỏ Sắt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Ngôi Sao Ốc Đảo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Hào Quang Mặt Trời (Solar Halo) cộng vĩnh viễn Tốc Độ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "ca-ri-ham-7609",
+    "nameVi": "Cà Ri Hầm",
+    "nameEn": "Curry Feast",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Nạc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cà Ri Đậm Đà",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hạt Dẻ Vỏ Sắt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Ngôi Sao Ốc Đảo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Cà Ri Hầm (Curry Feast) cộng vĩnh viễn Tốc Độ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "bach-tuoc-nuong-minamoto-7658",
+    "nameVi": "Bạch Tuộc Nướng Minamoto",
+    "nameEn": "Classic Takoyaki",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Dâu Doo Doo Mọng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Miso Cay",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bạch Tuộc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bạch Tuộc Nướng Minamoto (Classic Takoyaki) cộng vĩnh viễn Công +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "sashimi-giai-nan-7659",
+    "nameVi": "Sashimi Giải Nạn",
+    "nameEn": "Lucky Sashimi",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Miso Cay",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cá Cánh Hoa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bạch Tuộc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sashimi Giải Nạn (Lucky Sashimi) cộng vĩnh viễn Công +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "pha-tran-tuong-quan-7708",
+    "nameVi": "Phá Trận Tướng Quân",
+    "nameEn": "Victory Feast",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Nạc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Ớt Yêu Ma",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cua Càng To",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Phá Trận Tướng Quân (Victory Feast) cộng vĩnh viễn Thủ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "mac-giap-vang-7709",
+    "nameVi": "Mặc Giáp Vàng",
+    "nameEn": "Crispy Gold",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Nạc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Măng Tre Núi Quý",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cua Càng To",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Mặc Giáp Vàng (Crispy Gold) cộng vĩnh viễn Thủ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "canh-ham-anh-nang-7758",
+    "nameVi": "Canh Hầm Ánh Nắng",
+    "nameEn": "Sunny Stew",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Dầu Hương Sấm Sét Thuần Khiết",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thịt Ốc Biển Mây Đuổi Gió",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Ánh Nắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Canh Hầm Ánh Nắng (Sunny Stew) cộng vĩnh viễn Công +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "mi-thanh-huy-7759",
+    "nameVi": "Mì Thánh Huy",
+    "nameEn": "Caramelized Radiance",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Mật Trăm Hoa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dầu Hương Sấm Sét Thuần Khiết",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Ánh Nắng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Mì Thánh Huy (Caramelized Radiance) cộng vĩnh viễn Công +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "sinh-to-thach-anh-7808",
+    "nameVi": "Sinh Tố Thạch Anh",
+    "nameEn": "Crystal Milkshake",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bơ Mặn",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bơ Ca Cao Đậm Đà",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dứa Pha Lê",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sinh Tố Thạch Anh (Crystal Milkshake) cộng vĩnh viễn HP +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "xuc-xich-dua-7809",
+    "nameVi": "Xúc Xích Dứa",
+    "nameEn": "Pineapple Hot Dog",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Nạc",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thịt Ốc Biển Mây Đuổi Gió",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Nhảy Sinh Lực",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dứa Pha Lê",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Xúc Xích Dứa (Pineapple Hot Dog) cộng vĩnh viễn HP +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "tom-cuc-dia-7858",
+    "nameVi": "Tôm Cực Địa",
+    "nameEn": "Arctic Shrimp Medley",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Ngô",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Siêu Cay Nồng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Tôm Biển Đông Lạnh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Tôm Cực Địa (Arctic Shrimp Medley) cộng vĩnh viễn Thủ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "banh-cuon-hoa-qua-7859",
+    "nameVi": "Bánh Cuộn Hoa Quả",
+    "nameEn": "Crystal Fruit Roll",
+    "rarity": "SSR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1.50%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Kem Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bột Mì",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Pha Lê Băng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Cuộn Hoa Quả (Crystal Fruit Roll) cộng vĩnh viễn Thủ +1.50%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "bap-cai-xao-7520",
+    "nameVi": "Bắp Cải Xào",
+    "nameEn": "Stir-Fried Cabbage",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [],
+    "summaryVi": "Bắp Cải Xào (Stir-Fried Cabbage) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "xien-que-tram-vi-7522",
+    "nameVi": "Xiên Que Trăm Vị",
+    "nameEn": "Wonder Skewers",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước Lẩu Bách Vị",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Xiên Que Trăm Vị (Wonder Skewers) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "thach-ngan-may-7524",
+    "nameVi": "Thạch Ngàn Mây",
+    "nameEn": "Skyreach Jelly",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Dâu Doo Doo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Keo Slime",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thạch Ngàn Mây (Skyreach Jelly) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "thit-nuong-mat-ong-7554",
+    "nameVi": "Thịt Nướng Mật Ong",
+    "nameEn": "Honeyed Roast",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Mật Ong",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Nướng Mật Ong (Honeyed Roast) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "hamburger-kanstein-7555",
+    "nameVi": "Hamburger Kanstein",
+    "nameEn": "Kanstein Burger",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Khoai Tây Ngọt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Hamburger Kanstein (Kanstein Burger) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "thit-chua-ngot-dau-7556",
+    "nameVi": "Thịt Chua Ngọt Dâu",
+    "nameEn": "Sweet 'n' Sour Meat",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dâu Doo Doo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Chua Ngọt Dâu (Sweet 'n' Sour Meat) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "ruou-qua-dada-7557",
+    "nameVi": "Rượu Quả Dada",
+    "nameEn": "Rounberry Wine",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dâu Doo Doo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Rượu Quả Dada (Rounberry Wine) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "thit-nuong-hoa-qua-7604",
+    "nameVi": "Thịt Nướng Hoa Quả",
+    "nameEn": "Fruit-Glazed Stew",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cà Ri",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai Nhọn",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Nướng Hoa Quả (Fruit-Glazed Stew) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "thit-ham-tagine-7605",
+    "nameVi": "Thịt Hầm Tagine",
+    "nameEn": "Tagine Pot Stew",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Khoai Tây Ngọt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cà Ri",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Hầm Tagine (Tagine Pot Stew) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "thit-nuong-hat-de-7606",
+    "nameVi": "Thịt Nướng Hạt Dẻ",
+    "nameEn": "Roast Meat with Chestnuts",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hạt Tiêu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hạt Dẻ Cứng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Nướng Hạt Dẻ (Roast Meat with Chestnuts) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "hat-de-xem-vo-7607",
+    "nameVi": "Hạt Dẻ Xém Vỏ",
+    "nameEn": "Toasted Sweet Nut",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bơ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hạt Dẻ Cứng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Hạt Dẻ Xém Vỏ (Toasted Sweet Nut) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "ramen-minamoto-7654",
+    "nameVi": "Ramen Minamoto",
+    "nameEn": "Classic Ramen Bowl",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Mật Ong",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Ramen Minamoto (Classic Ramen Bowl) cộng vĩnh viễn HP +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "vi-bien-7655",
+    "nameVi": "Vị Biển",
+    "nameEn": "Ocean's Bounty Platter",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Miso",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Thiên Vũ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Vị Biển (Ocean's Bounty Platter) cộng vĩnh viễn HP +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "tempura-ca-hoa-7656",
+    "nameVi": "Tempura Cá Hoa",
+    "nameEn": "Fish Tempura",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Quả Gai Nhọn",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Thiên Vũ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cá Cánh Hoa",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Tempura Cá Hoa (Fish Tempura) cộng vĩnh viễn HP +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "banh-dau-mat-ong-7704",
+    "nameVi": "Bánh Đậu Mật Ong",
+    "nameEn": "Honeyed Bean Cake",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Mật Ong",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đậu Giòn",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Đậu Mật Ong (Honeyed Bean Cake) cộng vĩnh viễn HP +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "thit-kho-tuong-7705",
+    "nameVi": "Thịt Kho Tương",
+    "nameEn": "Soy-Braised Meat",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đường",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đậu Giòn",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Kho Tương (Soy-Braised Meat) cộng vĩnh viễn HP +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "mang-ham-thit-7706",
+    "nameVi": "Măng Hầm Thịt",
+    "nameEn": "Braised Meat & Tender Bamboo",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Măng Tre",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Măng Hầm Thịt (Braised Meat & Tender Bamboo) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "su-tu-ham-7707",
+    "nameVi": "Sư Tử Hầm",
+    "nameEn": "Braised Meatballs",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Ớt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sư Tử Hầm (Braised Meatballs) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "thit-nuong-quan-doi-7754",
+    "nameVi": "Thịt Nướng Quân Đội",
+    "nameEn": "Legion Roast",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Măng Tre",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thịt Ốc Biển Mây",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Nướng Quân Đội (Legion Roast) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "cuon-thit-boc-hoa-7755",
+    "nameVi": "Cuộn Thịt Bọc Hoa",
+    "nameEn": "Floral Meat Roll",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dầu Hương Sấm Sét",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Hương Sao Đêm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Cuộn Thịt Bọc Hoa (Floral Meat Roll) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "oc-bien-xao-7756",
+    "nameVi": "Ốc Biển Xào",
+    "nameEn": "Runic Conch Slices",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Ớt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Dầu Hương Sấm Sét",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thịt Ốc Biển Mây",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Ốc Biển Xào (Runic Conch Slices) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "banh-tao-may-xanh-7757",
+    "nameVi": "Bánh Táo Mây Xanh",
+    "nameEn": "Cloudfruit Tart",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Dâu Doo Doo",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bơ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Hương Sao Đêm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Táo Mây Xanh (Cloudfruit Tart) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "socola-tan-chay-7804",
+    "nameVi": "Socola Tan Chảy",
+    "nameEn": "Molten Chocolate",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nấm Hương Sao Đêm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bơ Ca Cao Thơm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Socola Tan Chảy (Molten Chocolate) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "nuoc-ngot-nhay-mua-7805",
+    "nameVi": "Nước Ngọt Nhảy Múa",
+    "nameEn": "Pop Soda",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đường",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Nhảy",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Nước Ngọt Nhảy Múa (Pop Soda) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "banh-mat-ngo-do-7806",
+    "nameVi": "Bánh Mật Ngô Đỏ",
+    "nameEn": "Pumpkin Honey Jelly",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Gel Hổ Phách",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Mật Ong",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bí Ngô Khổng Lồ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Mật Ngô Đỏ (Pumpkin Honey Jelly) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "thach-kem-tuyet-min-7807",
+    "nameVi": "Thạch Kem Tuyết Mịn",
+    "nameEn": "Velvet Snow Cap",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tốc Độ %",
+    "basePctOrFlat": "Tốc Độ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bơ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bơ Ca Cao Thơm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Nhảy",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thạch Kem Tuyết Mịn (Velvet Snow Cap) cộng vĩnh viễn Tốc Độ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "tom-nong-cay-7854",
+    "nameVi": "Tôm Nóng Cay",
+    "nameEn": "Spicy Prawns",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Quả Cay Nồng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Tôm Đông Lạnh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Tôm Nóng Cay (Spicy Prawns) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "sup-thit-cay-nong-7855",
+    "nameVi": "Súp Thịt Cay Nồng",
+    "nameEn": "Volcano Broth",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Phòng Thủ %",
+    "basePctOrFlat": "Thủ +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Mềm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Ớt",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Cay Nồng",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Súp Thịt Cay Nồng (Volcano Broth) cộng vĩnh viễn Thủ +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "bong-tom-vang-7856",
+    "nameVi": "Bóng Tôm Vàng",
+    "nameEn": "Golden Shrimp Balls",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "Tấn Công %",
+    "basePctOrFlat": "Công +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bơ",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Tôm Đông Lạnh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bóng Tôm Vàng (Golden Shrimp Balls) cộng vĩnh viễn Công +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "S"
+  },
+  {
+    "slug": "tom-nuong-xot-rong-lua-7857",
+    "nameVi": "Tôm Nướng Xốt Rồng Lửa",
+    "nameEn": "Dragonfire Grilled Shrimp",
+    "rarity": "SR",
+    "category": "permanent",
+    "statType": "HP %",
+    "basePctOrFlat": "HP +1%",
+    "tenEatBonusVi": "10 lần ăn đầu đạt 100% hiệu suất vĩnh viễn; từ lần 11–30 còn 50%, từ lần 31–50 còn 20%.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thanh Long Nhiều Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Tôm Đông Lạnh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Tôm Nướng Xốt Rồng Lửa (Dragonfire Grilled Shrimp) cộng vĩnh viễn HP +1%; ưu tiên ăn đủ mốc 10 lần đầu để tối đa ROI chỉ số.",
+    "priorityTier": "A"
+  },
+  {
+    "slug": "hinh-nhan-dau-7550",
+    "nameVi": "Hình Nhân Đậu",
+    "nameEn": "Jelly Bean Pals",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Thủ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bột Mì",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Hình Nhân Đậu (Jelly Bean Pals) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Thủ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "salad-vui-ve-7551",
+    "nameVi": "Salad Vui Vẻ",
+    "nameEn": "Cheerful Greens",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu PB Hàng Ngày, Thủ +10%, duy trì 4 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Khoai Tây",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Salad Vui Vẻ (Cheerful Greens) cung cấp Trong trận đấu PB Hàng Ngày, Thủ +10%, duy trì 4 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "thit-ham-khoai-tay-7552",
+    "nameVi": "Thịt Hầm Khoai Tây",
+    "nameEn": "Stewed Meat and Potatoes",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Thủ +10%, duy trì 2 ",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Khoai Tây",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thịt Hầm Khoai Tây (Stewed Meat and Potatoes) cung cấp Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Thủ +10%, duy trì 2  trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "rau-cu-ham-thit-7553",
+    "nameVi": "Rau Củ Hầm Thịt",
+    "nameEn": "Meat & Veggie Pot",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bột Mì",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Rau Củ Hầm Thịt (Meat & Veggie Pot) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "nam-xien-thit-7600",
+    "nameVi": "Nấm Xiên Thịt",
+    "nameEn": "Mushroom & Meat Skewers",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Khoai Tây",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Nấm Xiên Thịt (Mushroom & Meat Skewers) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "sup-nam-7601",
+    "nameVi": "Súp Nấm",
+    "nameEn": "Mushroom Soup",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Công +10%, duy trì 1",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Súp Nấm (Mushroom Soup) cung cấp Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Công +10%, duy trì 1 trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "nuoc-qua-gai-7602",
+    "nameVi": "Nước Quả Gai",
+    "nameEn": "Prickly Refresher",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Công +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Nước Quả Gai (Prickly Refresher) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Công +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "suon-chien-7603",
+    "nameVi": "Sườn Chiên",
+    "nameEn": "Classic Steak",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu PB Hàng Ngày, Công +10%, duy trì 4 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hạt Tiêu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sườn Chiên (Classic Steak) cung cấp Trong trận đấu PB Hàng Ngày, Công +10%, duy trì 4 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "rong-bien-tuoi-7650",
+    "nameVi": "Rong Biển Tươi",
+    "nameEn": "Ocean Greens",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Sóng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Rong Biển Tươi (Ocean Greens) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "sushi-gao-xanh-7651",
+    "nameVi": "Sushi Gạo Xanh",
+    "nameEn": "Verdant Sushi",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Tốc Độ +10%, duy trì",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Sóng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Sushi Gạo Xanh (Verdant Sushi) cung cấp Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Tốc Độ +10%, duy trì trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "oden-7652",
+    "nameVi": "Oden",
+    "nameEn": "Oden",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Thảo Phạt Bạo Quân Hỗn Độn, Tốc Độ +10%, duy trì 1 trận đ",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Sóng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Oden (Oden) cung cấp Trong trận đấu Thảo Phạt Bạo Quân Hỗn Độn, Tốc Độ +10%, duy trì 1 trận đ trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-nuong-tuyet-vi-7700",
+    "nameVi": "Bánh Nướng Tuyệt Vị",
+    "nameEn": "Grilled Flatbread",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, HP +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Muối",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đậu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Nướng Tuyệt Vị (Grilled Flatbread) cung cấp Trong trận đấu Bản Đồ Quốc Gia, HP +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "dau-ham-thit-7701",
+    "nameVi": "Đậu Hầm Thịt",
+    "nameEn": "Braised Meat and Beans",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, HP +10%, duy trì 1 t",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đậu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Đậu Hầm Thịt (Braised Meat and Beans) cung cấp Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, HP +10%, duy trì 1 t trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "dau-phu-muoi-7702",
+    "nameVi": "Đậu Phụ Muối",
+    "nameEn": "Brined Tofu",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu PB Hàng Ngày, HP +10%, duy trì 4 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Muối",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đậu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Đậu Phụ Muối (Brined Tofu) cung cấp Trong trận đấu PB Hàng Ngày, HP +10%, duy trì 4 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "mi-sup-ngoc-bich-7703",
+    "nameVi": "Mì Súp Ngọc Bích",
+    "nameEn": "Emerald Noodles",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Thử Thách Thánh Thú, Tốc Độ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Muối",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bột Mì",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Sóng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Mì Súp Ngọc Bích (Emerald Noodles) cung cấp Trong trận đấu Thử Thách Thánh Thú, Tốc Độ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "salad-dem-sao-7750",
+    "nameVi": "Salad Đêm Sao",
+    "nameEn": "Starlit Greens",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Gel Hổ Phách",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Sóng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Lan Hương",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Salad Đêm Sao (Starlit Greens) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "mon-xao-may-mo-7751",
+    "nameVi": "Món Xào Mây Mờ",
+    "nameEn": "Cloud Sauté",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu PB Hàng Ngày, ST Chí Mạng +10%, duy trì 4 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Cải Dại",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bột Mì",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Lan Hương",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Món Xào Mây Mờ (Cloud Sauté) cung cấp Trong trận đấu PB Hàng Ngày, ST Chí Mạng +10%, duy trì 4 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "sup-cu-qua-tuoi-7752",
+    "nameVi": "Súp Củ Quả Tươi",
+    "nameEn": "Fruit Soup",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Công +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Súp Củ Quả Tươi (Fruit Soup) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Công +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-cuon-sky-7753",
+    "nameVi": "Bánh Cuộn Sky",
+    "nameEn": "Sky Roll",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Ảo Cảnh Song Ảnh, BUFF Trị Liệu +10%, duy trì 6 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Thịt Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Đậu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Cuộn Sky (Sky Roll) cung cấp Trong trận đấu Ảo Cảnh Song Ảnh, BUFF Trị Liệu +10%, duy trì 6 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "thach-ngot-bien-ca-7800",
+    "nameVi": "Thạch Ngọt Biển Cả",
+    "nameEn": "Ocean Jelly Delight",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Đường",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Lá Sóng Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Lan Hương",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Thạch Ngọt Biển Cả (Ocean Jelly Delight) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Tốc Độ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-kep-nhan-ngot-7801",
+    "nameVi": "Bánh Kẹp Nhân Ngọt",
+    "nameEn": "Sweet Sandwich Biscuit",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu PB Hàng Ngày, Chặn +10%, duy trì 4 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Đậu",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bí Ngô",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Kẹp Nhân Ngọt (Sweet Sandwich Biscuit) cung cấp Trong trận đấu PB Hàng Ngày, Chặn +10%, duy trì 4 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-bi-do-vang-7802",
+    "nameVi": "Bánh Bí Đỏ Vàng",
+    "nameEn": "Golden Pumpkin Pie",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Thủ +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sữa Công Viên",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Bí Ngô",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Bí Đỏ Vàng (Golden Pumpkin Pie) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Thủ +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "pudding-bup-be-7803",
+    "nameVi": "Pudding Búp Bê",
+    "nameEn": "Plush Pudding",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Thảo Phạt Bạo Quân Hỗn Độn, Công +10%, duy trì 1 trận đấu",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Đường",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Gel Hổ Phách",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Pudding Búp Bê (Plush Pudding) cung cấp Trong trận đấu Thảo Phạt Bạo Quân Hỗn Độn, Công +10%, duy trì 1 trận đấu trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "salad-thanh-long-7850",
+    "nameVi": "Salad Thanh Long",
+    "nameEn": "Dragon Fruit Salad",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Thảo Phạt Bạo Quân Hỗn Độn, BUFF ST +10%, duy trì 1 trận ",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Kem Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Quả Gai",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thanh Long",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Salad Thanh Long (Dragon Fruit Salad) cung cấp Trong trận đấu Thảo Phạt Bạo Quân Hỗn Độn, BUFF ST +10%, duy trì 1 trận  trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "sup-kem-rong-lua-7851",
+    "nameVi": "Súp Kem Rồng Lửa",
+    "nameEn": "Dragon Fruit Bisque",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, HP +10%, duy trì 2 t",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Kem Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hương Thảo Vi Quang",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thanh Long",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Súp Kem Rồng Lửa (Dragon Fruit Bisque) cung cấp Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, HP +10%, duy trì 2 t trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "kem-lanh-huong-thao-7852",
+    "nameVi": "Kem Lạnh Hương Thảo",
+    "nameEn": "Vanilla Ice Cream",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Tốc Độ +10%, duy trì",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Kem Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Hương Thảo Vi Quang",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Nấm Lan Hương",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Kem Lạnh Hương Thảo (Vanilla Ice Cream) cung cấp Trong trận đấu Bậc Thang Ảo Ảnh, Hành Trình Tri Kỷ, Tốc Độ +10%, duy trì trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "ho-qua-ruc-ro-7853",
+    "nameVi": "Hồ Quả Rực Rỡ",
+    "nameEn": "Sizzling Fruit Jam",
+    "rarity": "R",
+    "category": "combat_buff",
+    "statType": "Buff Chiến Đấu 1 Trận",
+    "basePctOrFlat": "Trong trận đấu Bản Đồ Quốc Gia, Chặn +10%, duy trì 1 trận đấu.",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Kem Tươi",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Khoai Tây",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Thanh Long",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Hồ Quả Rực Rỡ (Sizzling Fruit Jam) cung cấp Trong trận đấu Bản Đồ Quốc Gia, Chặn +10%, duy trì 1 trận đấu. trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-la-7500",
+    "nameVi": "Bánh Lá",
+    "nameEn": "Green Riceball",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 1.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Nước",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      },
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Thu thập & Treo máy bản đồ"
+      }
+    ],
+    "summaryVi": "Bánh Lá (Green Riceball) cung cấp Hồi 8% HP + 1.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "nam-nuong-than-7501",
+    "nameVi": "Nấm Nướng Than",
+    "nameEn": "Chargrilled Mushroom",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 5.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Hạt Tiêu",
+        "sourceVi": "Mở ở Rặng Núi Tro Tàn"
+      },
+      {
+        "nameVi": "Nấm",
+        "sourceVi": "Mở ở Rặng Núi Tro Tàn"
+      }
+    ],
+    "summaryVi": "Nấm Nướng Than (Chargrilled Mushroom) cung cấp Hồi 8% HP + 5.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "suong-som-7502",
+    "nameVi": "Sương Sớm",
+    "nameEn": "Verdant Dew",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 15.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Đường",
+        "sourceVi": "Mở ở Vùng Đầm Lầy"
+      },
+      {
+        "nameVi": "Cỏ Xanh",
+        "sourceVi": "Mở ở Vùng Đầm Lầy"
+      }
+    ],
+    "summaryVi": "Sương Sớm (Verdant Dew) cung cấp Hồi 8% HP + 15.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-rau-dai-7503",
+    "nameVi": "Bánh Rau Dại",
+    "nameEn": "Shepherd's Purse Pancake",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 45.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Muối",
+        "sourceVi": "Mở ở Xứ Rồng"
+      },
+      {
+        "nameVi": "Cải Dại",
+        "sourceVi": "Mở ở Xứ Rồng"
+      }
+    ],
+    "summaryVi": "Bánh Rau Dại (Shepherd's Purse Pancake) cung cấp Hồi 8% HP + 45.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-my-anh-sao-7504",
+    "nameVi": "Bánh Mỳ Ánh Sao",
+    "nameEn": "Starlight Bread",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 135.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Bột Quả Gỗ",
+        "sourceVi": "Mở ở Đảo Bay"
+      },
+      {
+        "nameVi": "Gel Hổ Phách",
+        "sourceVi": "Mở ở Đảo Bay"
+      }
+    ],
+    "summaryVi": "Bánh Mỳ Ánh Sao (Starlight Bread) cung cấp Hồi 8% HP + 135.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "bong-ngo-sua-7505",
+    "nameVi": "Bỏng Ngô Sữa",
+    "nameEn": "Milky Popcorn",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 400.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Sữa Công Viên",
+        "sourceVi": "Mở ở Harpadia"
+      },
+      {
+        "nameVi": "Ngô",
+        "sourceVi": "Mở ở Harpadia"
+      }
+    ],
+    "summaryVi": "Bỏng Ngô Sữa (Milky Popcorn) cung cấp Hồi 8% HP + 400.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  },
+  {
+    "slug": "banh-kem-huong-thao-7506",
+    "nameVi": "Bánh Kem Hương Thảo",
+    "nameEn": "Vanilla Cream Bun",
+    "rarity": "N",
+    "category": "combat_buff",
+    "statType": "Hồi Phục HP & Thể Lực",
+    "basePctOrFlat": "Hồi 8% HP + 1.200.000 HP",
+    "tenEatBonusVi": "Buff 1 trận đấu — dùng trước khi leo ải Boss khó hoặc đua hạng Thánh Thú.",
+    "ingredientsVi": [
+      {
+        "nameVi": "Kem Tươi",
+        "sourceVi": "Mở ở Ignis"
+      },
+      {
+        "nameVi": "Hương Thảo Vi Quang",
+        "sourceVi": "Mở ở Ignis"
+      }
+    ],
+    "summaryVi": "Bánh Kem Hương Thảo (Vanilla Cream Bun) cung cấp Hồi 8% HP + 1.200.000 HP trong trận đấu, hỗ trợ vượt ải Boss hoặc đua sát thương.",
+    "priorityTier": "B"
+  }
+]

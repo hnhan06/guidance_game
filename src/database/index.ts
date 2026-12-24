@@ -10,3 +10,4 @@ export * from "./codes";
 export * from "./equipment";
 export * from "./gems";
 export * from "./astralpact";
+export * from "./catalog";
