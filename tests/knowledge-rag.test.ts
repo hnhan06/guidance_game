@@ -1,4 +1,6 @@
 import { describe, it, expect, beforeEach } from "vitest";
+import fs from "node:fs";
+import path from "node:path";
 import {
   normalizeQuestionKey,
   retrieveKnowledge,
@@ -82,12 +84,41 @@ describe("knowledge-rag", () => {
       expect(results.length).toBeGreaterThan(0);
       expect(results.slice(0, 2).some((r) => r.id === "equip-helmet")).toBe(true);
     });
+
+    it("ranks kb-atk-vs-mastery-holy-beast as #1 for Orochi ATK vs Mastery query", () => {
+      const results = retrieveKnowledge("danh orochi nen dung atk hay tinh thong", 5);
+      expect(results.length).toBeGreaterThan(0);
+      expect(results[0].id).toBe("kb-atk-vs-mastery-holy-beast");
+    });
+
+    it("retrieves the 4 additional Task 3 verified chunks", () => {
+      expect(
+        retrieveKnowledge("20 o trung bay co vat thuc tinh", 5).some(
+          (r) => r.id === "kb-relic-20-display-awakening"
+        )
+      ).toBe(true);
+      expect(
+        retrieveKnowledge("ky si khien linh quang ho 36% chan 64%", 5).some(
+          (r) => r.id === "kb-knight-shield-block-36"
+        )
+      ).toBe(true);
+      expect(
+        retrieveKnowledge("quy tac an thuc an 10 lan giam dan", 5).some(
+          (r) => r.id === "kb-food-10-eat-rule"
+        )
+      ).toBe(true);
+      expect(
+        retrieveKnowledge("khe uoc tinh khong primostar s1 100 s2 27", 5).some(
+          (r) => r.id === "kb-primostar-s1-s2"
+        )
+      ).toBe(true);
+    });
   });
 
   describe("getKnowledgeCorpus and KB_VERSION", () => {
-    it("includes code- and equip- docs with non-empty passageText and href, and deterministic KB_VERSION", () => {
+    it("indexes >= 880 docs including code- and equip- docs with deterministic KB_VERSION", () => {
       const corpus = getKnowledgeCorpus();
-      expect(corpus.length).toBeGreaterThan(0);
+      expect(corpus.length).toBeGreaterThanOrEqual(880);
       expect(typeof KB_VERSION).toBe("string");
       expect(KB_VERSION.trim().length).toBeGreaterThan(0);
 
@@ -100,6 +131,30 @@ describe("knowledge-rag", () => {
         expect(doc.passageText.trim().length).toBeGreaterThan(0);
         expect(doc.href.trim().length).toBeGreaterThan(0);
       }
+    });
+
+    it("has valid precomputed public/ml/kb-manifest.json and kb-vectors.bin matching KB_VERSION", () => {
+      const manifestPath = path.resolve(process.cwd(), "public/ml/kb-manifest.json");
+      const vectorsPath = path.resolve(process.cwd(), "public/ml/kb-vectors.bin");
+
+      expect(fs.existsSync(manifestPath)).toBe(true);
+      expect(fs.existsSync(vectorsPath)).toBe(true);
+
+      const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8")) as {
+        version: string;
+        dims: number;
+        count: number;
+        docIds: string[];
+      };
+      const corpus = getKnowledgeCorpus();
+
+      expect(manifest.version).toBe(KB_VERSION);
+      expect(manifest.dims).toBe(384);
+      expect(manifest.count).toBe(corpus.length);
+      expect(manifest.docIds).toEqual(corpus.map((d) => d.id));
+
+      const stat = fs.statSync(vectorsPath);
+      expect(stat.size).toBe(manifest.count * 384);
     });
   });
 

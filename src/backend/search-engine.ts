@@ -9,8 +9,9 @@ import {
   RELICS_AND_TREASURES,
   ROADMAP_PHASES,
   ROI_PACKS,
+  getAllEncyclopediaEntries,
 } from "@/database/index";
-import type { SearchDocument } from "@/database/types";
+import type { EncyclopediaCategory, SearchDocument } from "@/database/types";
 
 export function normalizeText(text: string): string {
   return text
@@ -269,16 +270,87 @@ export function buildSearchIndex(): SearchDocument[] {
     });
   }
 
+  // Full 880+ Encyclopedia Catalog Entries (/database/[category]/[slug])
+  const CATEGORY_META: Record<
+    EncyclopediaCategory,
+    { type: SearchDocument["type"]; typeLabel: string }
+  > = {
+    skills: { type: "skill", typeLabel: "Kỹ Năng" },
+    relics: { type: "relic", typeLabel: "Cổ Vật" },
+    monsters: { type: "monster", typeLabel: "Quái & Boss" },
+    equipment: { type: "equipment", typeLabel: "Trang Bị" },
+    gems: { type: "gem", typeLabel: "Đá Quý" },
+    fantomons: { type: "fantomon", typeLabel: "Ảo Thú" },
+    companions: { type: "companion", typeLabel: "Đồng Hành" },
+    food: { type: "food", typeLabel: "Thức Ăn" },
+    codes: { type: "code", typeLabel: "Giftcode" },
+  };
+
+  for (const entry of getAllEncyclopediaEntries()) {
+    const meta = CATEGORY_META[entry.category];
+    const subtitleParts = [meta.typeLabel];
+    if (entry.nameEn && entry.nameEn !== entry.nameVi) {
+      subtitleParts.push(entry.nameEn);
+    }
+    if (entry.rarity) {
+      subtitleParts.push(entry.rarity);
+    }
+
+    docs.push({
+      id: `catalog-${entry.category}-${entry.slug}`,
+      type: meta.type,
+      typeLabel: meta.typeLabel,
+      title: entry.nameVi,
+      subtitle: subtitleParts.join(" • "),
+      summary: entry.summaryVi,
+      href: entry.href,
+      keywords: [
+        entry.slug,
+        entry.nameVi,
+        entry.nameEn,
+        ...entry.tags,
+        entry.element ?? "",
+        entry.rarity ?? "",
+      ].filter(Boolean),
+    });
+  }
+
   cachedIndex = docs;
   return docs;
 }
 
-export function searchWiki(
+const CATEGORY_FILTER_MAP: Record<string, SearchDocument["type"]> = {
+  skills: "skill",
+  skill: "skill",
+  relics: "relic",
+  relic: "relic",
+  monsters: "monster",
+  monster: "monster",
+  equipment: "equipment",
+  gems: "gem",
+  gem: "gem",
+  fantomons: "fantomon",
+  fantomon: "fantomon",
+  companions: "companion",
+  companion: "companion",
+  food: "food",
+  codes: "code",
+  code: "code",
+  class: "class",
+  classes: "class",
+  roadmap: "roadmap",
+  mechanics: "mechanics",
+  faq: "faq",
+  glossary: "glossary",
+  tool: "tool",
+};
+
+function scoreSearchDocs(
+  docs: SearchDocument[],
   query: string,
-  limit: number = 12
+  limit: number
 ): SearchDocument[] {
   const normQuery = normalizeText(query);
-  const docs = buildSearchIndex();
   if (!normQuery) return docs.slice(0, limit);
 
   const tokens = normQuery.split(" ").filter(Boolean);
@@ -291,6 +363,7 @@ export function searchWiki(
       const normKeywords = doc.keywords.map(normalizeText).join(" ");
 
       let score = 0;
+      if (normTitle === normQuery) score += 60;
       if (normTitle.includes(normQuery)) score += 100;
       if (normKeywords.includes(normQuery)) score += 70;
       if (normSub.includes(normQuery)) score += 50;
@@ -325,6 +398,24 @@ export function searchWiki(
   return scored;
 }
 
-export function searchAll(query: string, limit: number = 12): SearchDocument[] {
-  return searchWiki(query, limit);
+export function searchWiki(
+  query: string,
+  limit: number = 12
+): SearchDocument[] {
+  return scoreSearchDocs(buildSearchIndex(), query, limit);
+}
+
+export function searchAll(
+  query: string,
+  limit: number = 12,
+  categoryFilter?: string
+): SearchDocument[] {
+  const allDocs = buildSearchIndex();
+  const normalizedFilter = categoryFilter?.trim().toLowerCase();
+  if (!normalizedFilter || normalizedFilter === "all") {
+    return scoreSearchDocs(allDocs, query, limit);
+  }
+  const targetType = CATEGORY_FILTER_MAP[normalizedFilter] ?? normalizedFilter;
+  const filteredDocs = allDocs.filter((d) => d.type === targetType);
+  return scoreSearchDocs(filteredDocs, query, limit);
 }

@@ -10,6 +10,14 @@ import {
   RELICS_AND_TREASURES,
   ROADMAP_PHASES,
   VERIFIED_KNOWLEDGE_CHUNKS,
+  getAllEncyclopediaEntries,
+  type CatalogCompanionItem,
+  type CatalogFoodItem,
+  type CatalogMonsterItem,
+  type CatalogRelicItem,
+  type CatalogSkillItem,
+  type GemGuideItem,
+  type UnifiedEncyclopediaEntry,
 } from "@/database/index";
 
 export interface RetrievedKnowledge {
@@ -33,7 +41,7 @@ export interface CachedQaEntry {
   createdAt: number;
 }
 
-export type DocOrigin = "verified_chunk" | "faq" | "wiki";
+export type DocOrigin = "verified_chunk" | "faq" | "wiki" | "catalog";
 
 export interface KnowledgeCorpusDoc {
   id: string;
@@ -291,6 +299,75 @@ function makeIndexedDoc(input: {
   };
 }
 
+const CATALOG_SOURCE_LABELS: Record<UnifiedEncyclopediaEntry["category"], string> = {
+  skills: "Bách khoa Kỹ năng",
+  relics: "Bách khoa Cổ vật",
+  monsters: "Bách khoa Quái & Boss",
+  equipment: "Bách khoa Trang bị",
+  gems: "Bách khoa Đá quý",
+  fantomons: "Bách khoa Ảo thú",
+  companions: "Bách khoa Đồng hành",
+  food: "Bách khoa Thức ăn",
+  codes: "Bách khoa Giftcode",
+};
+
+function buildCatalogContent(entry: UnifiedEncyclopediaEntry): string {
+  switch (entry.category) {
+    case "skills": {
+      const s = entry.data as CatalogSkillItem;
+      return `${s.effectSummaryVi} ${s.metaUsageVi} Hệ: ${s.element}, Bậc: ${s.tier}, Phẩm: ${s.rarity}, Hồi chiêu: ${s.cooldownTurns} lượt, ${s.hitCountEst} hit, ${s.rangeLabelVi}.`;
+    }
+    case "monsters": {
+      const m = entry.data as CatalogMonsterItem;
+      return `${m.nameVi} (${m.kind}, ${m.regionVi}, Lv.${m.level}, LC ${m.combatPower.toLocaleString("en-US")}): HP ${m.stats.hp}, ATK ${m.stats.atk}, DEF ${m.stats.def}, SPD ${m.stats.spd}, Block ${m.stats.blockPct}%, BaseMastery ${m.stats.baseMastery}. ${m.counterGuideVi}`;
+    }
+    case "relics": {
+      const r = entry.data as CatalogRelicItem;
+      return `${r.nameVi} (${r.regionVi}, ${r.rarity}, hệ ${r.element}): ${r.mainStatLabel} ${r.baseMainStat} → ${r.maxMainStat6Star} (6 sao), Hòa hợp ${r.harmonyStat}. Nguồn: ${r.obtainSourceVi}. ${r.summaryVi}`;
+    }
+    case "food": {
+      const f = entry.data as CatalogFoodItem;
+      return `${f.nameVi} (${f.category}, ${f.rarity}, Tier ${f.priorityTier}): ${f.statType} ${f.basePctOrFlat}. Mốc 10 lần ăn: ${f.tenEatBonusVi}. ${f.summaryVi}`;
+    }
+    case "companions": {
+      const c = entry.data as CatalogCompanionItem;
+      return `${c.nameVi} (${c.groupVi}, Tier ${c.priorityTier}): ${c.statType} tối đa ${c.maxBonusPct}%. Quà thích: ${c.favoriteGiftVi}. ${c.summaryVi}`;
+    }
+    case "gems": {
+      const g = entry.data as GemGuideItem;
+      const dual = g.secondaryStatLabel ? ` + ${g.secondaryStatLabel}` : "";
+      return `${g.nameVi} (${g.gameRarity}, tỷ lệ ${g.dropWeightPct}%): ${g.primaryStatLabel}${dual}. ${g.summaryVi} ${g.pityTipVi}`;
+    }
+    default:
+      return entry.summaryVi;
+  }
+}
+
+function buildCatalogRagDoc(entry: UnifiedEncyclopediaEntry): IndexedKnowledgeDoc {
+  const title =
+    entry.nameEn && entry.nameEn !== entry.nameVi
+      ? `${entry.nameVi} (${entry.nameEn})`
+      : entry.nameVi;
+
+  return makeIndexedDoc({
+    id: `catalog-${entry.category}-${entry.slug}`,
+    origin: "catalog",
+    title,
+    source: CATALOG_SOURCE_LABELS[entry.category],
+    content: buildCatalogContent(entry),
+    href: entry.href,
+    baseWeight: 0.92,
+    keywords: [
+      entry.slug,
+      entry.nameVi,
+      entry.nameEn,
+      ...entry.tags,
+      entry.element ?? "",
+      entry.rarity ?? "",
+    ].filter(Boolean),
+  });
+}
+
 function buildKnowledgeIndex(): KnowledgeIndex {
   if (cachedIndex) return cachedIndex;
 
@@ -307,7 +384,7 @@ function buildKnowledgeIndex(): KnowledgeIndex {
         content,
         href: topicToHref(chunk.topic),
         directAnswer: content,
-        baseWeight: 1.55,
+        baseWeight: 1.65,
         keywords: chunk.keywords,
       })
     );
@@ -518,6 +595,11 @@ function buildKnowledgeIndex(): KnowledgeIndex {
         ],
       })
     );
+  }
+
+  // Full 880+ Encyclopedia Catalog Docs
+  for (const entry of getAllEncyclopediaEntries()) {
+    docs.push(buildCatalogRagDoc(entry));
   }
 
   // Compute corpus-wide DF, IDF, and avgDocLen for BM25

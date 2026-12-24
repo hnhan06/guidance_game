@@ -6,10 +6,12 @@ import {
 import {
   getKnowledgeCorpus,
   KB_VERSION,
+  retrieveKnowledge,
   type KnowledgeCorpusDoc,
 } from "@/backend/knowledge-rag";
 import {
   cosineSimilarity,
+  dotProductInt8Similarity,
   type SemanticScoreItem,
 } from "@/backend/ml-qa-engine";
 
@@ -28,7 +30,35 @@ interface WorkerGlobalScopeLike {
   onmessage: ((event: MessageEvent<MlWorkerInboundMessage>) => void) | null;
 }
 
-interface CachedVectorIndex {
+interface PrecomputedManifest {
+  version: string;
+  dims: number;
+  count: number;
+  docIds: string[];
+}
+
+type VectorIndex =
+  | {
+      kind: "int8";
+      version: string;
+      dim: number;
+      ids: string[];
+      int8Data: Int8Array;
+    }
+  | {
+      kind: "float";
+      version: string;
+      dim: number;
+      ids: string[];
+      floatData: Float32Array;
+    }
+  | {
+      kind: "on_demand";
+      version: string;
+      docCount: number;
+    };
+
+interface CachedFloatIndex {
   version: string;
   dim: number;
   ids: string[];
@@ -42,11 +72,13 @@ interface ProgressCallbackEvent {
 }
 
 const MODEL_ID = "Xenova/multilingual-e5-small";
+const MANIFEST_URL = "/ml/kb-manifest.json";
+const VECTORS_URL = "/ml/kb-vectors.bin";
 const IDB_NAME = "sxs_ml_vectors_v1";
 const IDB_STORE = "vectors";
 const IDB_VERSION = 1;
 const TOP_K_RESULTS = 12;
-const EMBED_BATCH_SIZE = 8;
+const ON_DEMAND_CANDIDATES = 20;
 
 // Configure Transformers.js to fetch weights from HF CDN and cache in browser Cache API
 env.allowLocalModels = false;
@@ -55,7 +87,7 @@ env.useBrowserCache = true;
 const workerScope = self as unknown as WorkerGlobalScopeLike;
 
 let extractor: FeatureExtractionPipeline | null = null;
-let vectorIndex: CachedVectorIndex | null = null;
+let vectorIndex: VectorIndex | null = null;
 let initPromise: Promise<void> | null = null;
 
 function emit(message: MlWorkerOutboundMessage): void {
@@ -107,10 +139,10 @@ function openVectorDb(): Promise<IDBDatabase | null> {
   });
 }
 
-async function readCachedVectors(
+async function readCachedFloatVectors(
   version: string,
   expectedDocs: readonly KnowledgeCorpusDoc[]
-): Promise<CachedVectorIndex | null> {
+): Promise<VectorIndex | null> {
   const db = await openVectorDb();
   if (!db) return null;
 
@@ -121,7 +153,7 @@ async function readCachedVectors(
       const req = store.get(version);
 
       req.onsuccess = () => {
-        const raw = req.result as Partial<CachedVectorIndex> | undefined;
+        const raw = req.result as Partial<CachedFloatIndex> | undefined;
         db.close();
 
         if (!raw || raw.version !== version) {
@@ -151,7 +183,13 @@ async function readCachedVectors(
           }
         }
 
-        resolve({ version, dim, ids, data });
+        resolve({
+          kind: "float",
+          version,
+          dim,
+          ids,
+          floatData: data,
+        });
       };
 
       req.onerror = () => {
@@ -169,36 +207,45 @@ async function readCachedVectors(
   });
 }
 
-async function writeCachedVectors(record: CachedVectorIndex): Promise<void> {
-  const db = await openVectorDb();
-  if (!db) return;
+async function tryFetchPrecomputedInt8Index(): Promise<VectorIndex | null> {
+  if (typeof fetch !== "function") return null;
 
-  await new Promise<void>((resolve) => {
-    try {
-      const tx = db.transaction(IDB_STORE, "readwrite");
-      const store = tx.objectStore(IDB_STORE);
-      store.put(record, record.version);
-      tx.oncomplete = () => {
-        db.close();
-        resolve();
-      };
-      tx.onerror = () => {
-        db.close();
-        resolve();
-      };
-      tx.onabort = () => {
-        db.close();
-        resolve();
-      };
-    } catch {
-      try {
-        db.close();
-      } catch {
-        // Ignore close errors
-      }
-      resolve();
+  try {
+    const manifestRes = await fetch(MANIFEST_URL);
+    if (!manifestRes.ok) return null;
+
+    const manifest = (await manifestRes.json()) as Partial<PrecomputedManifest>;
+    if (
+      manifest.version !== KB_VERSION ||
+      typeof manifest.dims !== "number" ||
+      manifest.dims <= 0 ||
+      typeof manifest.count !== "number" ||
+      manifest.count <= 0 ||
+      !Array.isArray(manifest.docIds) ||
+      manifest.docIds.length !== manifest.count
+    ) {
+      return null;
     }
-  });
+
+    const binRes = await fetch(VECTORS_URL);
+    if (!binRes.ok) return null;
+
+    const buffer = await binRes.arrayBuffer();
+    const int8Data = new Int8Array(buffer);
+    if (int8Data.length !== manifest.count * manifest.dims) {
+      return null;
+    }
+
+    return {
+      kind: "int8",
+      version: manifest.version,
+      dim: manifest.dims,
+      ids: manifest.docIds,
+      int8Data,
+    };
+  } catch {
+    return null;
+  }
 }
 
 async function embedBatch(
@@ -222,63 +269,6 @@ async function embedBatch(
   return { data, dim };
 }
 
-async function buildCorpusVectors(
-  pipe: FeatureExtractionPipeline,
-  corpus: readonly KnowledgeCorpusDoc[]
-): Promise<CachedVectorIndex> {
-  const total = corpus.length;
-  const ids = corpus.map((doc) => doc.id);
-
-  if (total === 0) {
-    return {
-      version: KB_VERSION,
-      dim: 0,
-      ids: [],
-      data: new Float32Array(0),
-    };
-  }
-
-  let dim = 0;
-  let merged: Float32Array | null = null;
-
-  for (let start = 0; start < total; start += EMBED_BATCH_SIZE) {
-    const end = Math.min(total, start + EMBED_BATCH_SIZE);
-    const batchTexts: string[] = [];
-    for (let i = start; i < end; i++) {
-      batchTexts.push(`passage: ${corpus[i].passageText}`);
-    }
-
-    const batchResult = await embedBatch(pipe, batchTexts);
-    if (!merged) {
-      dim = batchResult.dim;
-      merged = new Float32Array(total * dim);
-    }
-
-    const expectedSliceLen = (end - start) * dim;
-    if (batchResult.data.length !== expectedSliceLen) {
-      throw new Error(
-        `Unexpected batch embedding length: got ${batchResult.data.length}, expected ${expectedSliceLen}`
-      );
-    }
-
-    merged.set(batchResult.data, start * dim);
-
-    const pct = 78 + Math.round((end / total) * 20);
-    emit({
-      type: "progress",
-      percent: Math.min(98, pct),
-      status: `Đang lập chỉ mục ngữ nghĩa (${end}/${total})...`,
-    });
-  }
-
-  return {
-    version: KB_VERSION,
-    dim,
-    ids,
-    data: merged ?? new Float32Array(0),
-  };
-}
-
 async function ensureInitialized(): Promise<void> {
   if (extractor && vectorIndex) return;
   if (initPromise) return initPromise;
@@ -288,11 +278,12 @@ async function ensureInitialized(): Promise<void> {
       emit({
         type: "progress",
         percent: 5,
-        status: "Đang tải mô hình ngữ nghĩa ONNX...",
+        status: "Đang tải mô hình ngữ nghĩa ONNX & chỉ mục vector...",
       });
 
       let lastReportedPct = 5;
-      const loadedPipe = await pipeline("feature-extraction", MODEL_ID, {
+      const precomputedPromise = tryFetchPrecomputedInt8Index();
+      const pipelinePromise = pipeline("feature-extraction", MODEL_ID, {
         dtype: "q8",
         progress_callback: (rawInfo: unknown) => {
           const info = rawInfo as ProgressCallbackEvent | undefined;
@@ -303,8 +294,8 @@ async function ensureInitialized(): Promise<void> {
             Number.isFinite(info.progress)
           ) {
             const mapped = Math.min(
-              74,
-              Math.max(5, Math.round(5 + info.progress * 0.69))
+              85,
+              Math.max(5, Math.round(5 + info.progress * 0.8))
             );
             if (mapped > lastReportedPct) {
               lastReportedPct = mapped;
@@ -318,17 +309,32 @@ async function ensureInitialized(): Promise<void> {
         },
       });
 
+      const [precomputed, loadedPipe] = await Promise.all([
+        precomputedPromise,
+        pipelinePromise,
+      ]);
+
       extractor = loadedPipe;
+
+      if (precomputed && precomputed.kind === "int8") {
+        vectorIndex = precomputed;
+        emit({
+          type: "progress",
+          percent: 100,
+          status: "Đã nạp chỉ mục vector Int8 dựng sẵn",
+        });
+        emit({ type: "ready", docCount: precomputed.ids.length });
+        return;
+      }
 
       emit({
         type: "progress",
-        percent: 76,
+        percent: 90,
         status: "Đang kiểm tra bộ nhớ đệm vector...",
       });
 
       const corpus = getKnowledgeCorpus();
-      const cached = await readCachedVectors(KB_VERSION, corpus);
-
+      const cached = await readCachedFloatVectors(KB_VERSION, corpus);
       if (cached) {
         vectorIndex = cached;
         emit({
@@ -336,25 +342,23 @@ async function ensureInitialized(): Promise<void> {
           percent: 100,
           status: "Đã nạp chỉ mục ngữ nghĩa từ bộ nhớ đệm",
         });
-        emit({ type: "ready", docCount: cached.ids.length });
+        emit({ type: "ready", docCount: corpus.length });
         return;
       }
 
-      const built = await buildCorpusVectors(loadedPipe, corpus);
-      vectorIndex = built;
-
-      try {
-        await writeCachedVectors(built);
-      } catch {
-        // Ignore IndexedDB write failures in private browsing
-      }
-
+      // Graceful fallback when /ml/kb-vectors.bin is unavailable: avoid full-corpus
+      // WASM embedding freeze in browser and embed top BM25 candidates on demand.
+      vectorIndex = {
+        kind: "on_demand",
+        version: KB_VERSION,
+        docCount: corpus.length,
+      };
       emit({
         type: "progress",
         percent: 100,
-        status: "Mô hình ngữ nghĩa cục bộ đã sẵn sàng",
+        status: "Sẵn sàng (chế độ kết hợp BM25 & ONNX theo yêu cầu)",
       });
-      emit({ type: "ready", docCount: built.ids.length });
+      emit({ type: "ready", docCount: corpus.length });
     } catch (err) {
       initPromise = null;
       emit({ type: "error", message: getErrorMessage(err) });
@@ -374,22 +378,93 @@ async function handleEmbedQuery(
       await ensureInitialized();
     }
 
-    if (!extractor || !vectorIndex || vectorIndex.dim === 0) {
+    if (!extractor || !vectorIndex) {
       emit({ type: "query_result", requestId, scores: [] });
       return;
     }
 
-    const { data: queryVec } = await embedBatch(extractor, [`query: ${text}`]);
-    const { dim, ids, data } = vectorIndex;
+    if (vectorIndex.kind === "int8") {
+      const { dim, ids, int8Data } = vectorIndex;
+      if (dim <= 0 || ids.length === 0) {
+        emit({ type: "query_result", requestId, scores: [] });
+        return;
+      }
 
-    const scored: SemanticScoreItem[] = new Array(ids.length);
-    for (let i = 0; i < ids.length; i++) {
-      const docVec = data.subarray(i * dim, (i + 1) * dim);
-      scored[i] = {
-        id: ids[i],
+      const { data: queryVec } = await embedBatch(extractor, [`query: ${text}`]);
+      const scored: SemanticScoreItem[] = new Array(ids.length);
+      for (let i = 0; i < ids.length; i++) {
+        scored[i] = {
+          id: ids[i],
+          score: dotProductInt8Similarity(queryVec, int8Data, i, dim),
+        };
+      }
+      scored.sort((a, b) => b.score - a.score);
+      emit({
+        type: "query_result",
+        requestId,
+        scores: scored.slice(0, TOP_K_RESULTS),
+      });
+      return;
+    }
+
+    if (vectorIndex.kind === "float") {
+      const { dim, ids, floatData } = vectorIndex;
+      if (dim <= 0 || ids.length === 0) {
+        emit({ type: "query_result", requestId, scores: [] });
+        return;
+      }
+
+      const { data: queryVec } = await embedBatch(extractor, [`query: ${text}`]);
+      const scored: SemanticScoreItem[] = new Array(ids.length);
+      for (let i = 0; i < ids.length; i++) {
+        const docVec = floatData.subarray(i * dim, (i + 1) * dim);
+        scored[i] = {
+          id: ids[i],
+          score: cosineSimilarity(queryVec, docVec),
+        };
+      }
+      scored.sort((a, b) => b.score - a.score);
+      emit({
+        type: "query_result",
+        requestId,
+        scores: scored.slice(0, TOP_K_RESULTS),
+      });
+      return;
+    }
+
+    // on_demand fallback when precomputed binary is unavailable
+    const lexicalHits = retrieveKnowledge(text, ON_DEMAND_CANDIDATES);
+    if (lexicalHits.length === 0) {
+      emit({ type: "query_result", requestId, scores: [] });
+      return;
+    }
+
+    const corpusById = new Map(
+      getKnowledgeCorpus().map((doc) => [doc.id, doc] as const)
+    );
+    const candidates = lexicalHits
+      .map((hit) => corpusById.get(hit.id))
+      .filter((doc): doc is KnowledgeCorpusDoc => Boolean(doc));
+
+    if (candidates.length === 0) {
+      emit({ type: "query_result", requestId, scores: [] });
+      return;
+    }
+
+    const texts = [
+      `query: ${text}`,
+      ...candidates.map((doc) => `passage: ${doc.passageText}`),
+    ];
+    const { data, dim } = await embedBatch(extractor, texts);
+    const queryVec = data.subarray(0, dim);
+
+    const scored: SemanticScoreItem[] = candidates.map((doc, idx) => {
+      const docVec = data.subarray((idx + 1) * dim, (idx + 2) * dim);
+      return {
+        id: doc.id,
         score: cosineSimilarity(queryVec, docVec),
       };
-    }
+    });
 
     scored.sort((a, b) => b.score - a.score);
     emit({

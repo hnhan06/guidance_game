@@ -335,6 +335,71 @@ export function cosineSimilarity(
   return Number.isFinite(sim) ? sim : 0;
 }
 
+export function quantizeVectorInt8(vec: Float32Array | number[]): Int8Array {
+  const len = vec.length;
+  const out = new Int8Array(len);
+  if (len === 0) return out;
+
+  let normSq = 0;
+  for (let i = 0; i < len; i++) {
+    const v = vec[i];
+    if (Number.isFinite(v)) {
+      normSq += v * v;
+    }
+  }
+
+  const norm = Math.sqrt(normSq);
+  if (norm === 0 || !Number.isFinite(norm)) return out;
+
+  for (let i = 0; i < len; i++) {
+    const raw = vec[i];
+    if (!Number.isFinite(raw)) continue;
+    const normalized = raw / norm;
+    const scaled = Math.round(normalized * 127);
+    out[i] = Math.max(-127, Math.min(127, scaled));
+  }
+
+  return out;
+}
+
+export function dotProductInt8Similarity(
+  queryFloat: Float32Array | number[],
+  matrixInt8: Int8Array,
+  docIndex: number,
+  dims: number
+): number {
+  if (
+    !Number.isInteger(dims) ||
+    dims <= 0 ||
+    !Number.isInteger(docIndex) ||
+    docIndex < 0 ||
+    queryFloat.length !== dims
+  ) {
+    return 0;
+  }
+
+  const offset = docIndex * dims;
+  if (offset + dims > matrixInt8.length) return 0;
+
+  let dot = 0;
+  let normQ = 0;
+  let normD = 0;
+
+  for (let i = 0; i < dims; i++) {
+    const q = queryFloat[i];
+    const d = matrixInt8[offset + i];
+    dot += q * d;
+    normQ += q * q;
+    normD += d * d;
+  }
+
+  const denom = Math.sqrt(normQ) * Math.sqrt(normD);
+  if (denom === 0 || !Number.isFinite(denom)) return 0;
+
+  const sim = dot / denom;
+  return Number.isFinite(sim) ? sim : 0;
+}
+
 export function fuseRankingsRRF(
   lexicalIds: string[],
   semanticScores: SemanticScoreItem[],

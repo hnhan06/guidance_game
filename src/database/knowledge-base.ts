@@ -216,4 +216,110 @@ export const VERIFIED_KNOWLEDGE_CHUNKS: VerifiedKnowledgeChunk[] = [
     details:
       "Sau khi đẩy được tầng ải cao nhất trong ngày mới thu hoạch EXP Giường (1 lần ngay trước giờ reset ngày, trước trần 36 giờ) để tối đa lượng EXP nhận được. Đừng quên mở 100% Tượng Nữ Thần khu vực để nhận buff EXP vĩnh viễn.",
   },
+  {
+    id: "kb-atk-vs-mastery-holy-beast",
+    topic: "damage_mechanics",
+    title: "Đánh Thánh Thú (Yamata no Orochi) nên dùng ATK hay Tinh Thông?",
+    source: "Funtap VN & Prydwen Boss Benchmarks",
+    keywords: [
+      "danh orochi",
+      "orochi",
+      "yamata no orochi",
+      "thanh thu",
+      "holy beast",
+      "atk hay tinh thong",
+      "atk vs tinh thong",
+      "base mastery",
+      "51000",
+      "flamoenix",
+      "griffin",
+    ],
+    directAnswer:
+      "Khi đánh Thánh Thú cấp cao như Yamata no Orochi Anh Hùng III (BaseMastery 51.000, DEF 68.400) hoặc Flamoenix Anh Hùng III (BaseMastery 34.000), hãy ưu tiên Tấn Công (ATK) vượt trội Tinh Thông, kẹp kỹ năng khắc hệ (Gió khắc Nước +20% lên Orochi 5×5) và Ảo Thú Nyxarchon (-30% DEF).",
+    details:
+      "Ngược với Griffin (BaseMastery 11.000 — Tinh Thông vẫn rất mạnh), các Thánh Thú Anh Hùng III và Thánh Thú Siêu Phàm (BaseMastery 110.000) làm pha loãng hiệu quả biên của Tinh Thông: +1.000 ATK tăng tổng DPS thực cao hơn +1.000 Tinh Thông. Đừng quên Orochi có hitbox 5×5 nên các chiêu đa ô như Sấm Sét Thần đạt tối đa hit.",
+  },
+  {
+    id: "kb-relic-20-display-awakening",
+    topic: "relics",
+    title: "20 Ô Trưng Bày Cổ Vật (+20%/ô), 100% Bộ Sưu Tập & Hệ Số Thức Tỉnh Sao",
+    source: "Funtap VN & TapTap (杖剑传说)",
+    keywords: [
+      "20 o trung bay",
+      "trung bay co vat",
+      "thuc tinh co vat",
+      "100% bo suu tap",
+      "he so sao",
+      "4.0x",
+      "co vat chinh",
+      "display slot",
+    ],
+    directAnswer:
+      "Bảng Trưng Bày Cổ Vật có 20 ô (4 ô × 5 nguyên tố) mang lại +20% cộng hưởng tại mỗi ô đặt vào, đồng thời toàn bộ Cổ Vật trong kho cộng 100% chỉ số Bộ Sưu Tập. Khi nâng sao/Thức Tỉnh, Cổ Vật Chính nhảy vọt từ 2.0x (5 sao) lên 4.0x ở mốc tối đa.",
+    details:
+      "Hệ số sao Cổ Vật Chính tăng theo bậc [1, 1.2, 1.4, 1.6, 1.8, 2.0, 4.0], còn Cổ Vật Nguyên Tố tăng theo [1, 1.1, 1.2, 1.3, 1.4, 1.5, 2.0]. Hãy lấp đủ các ô trưng bày ưu tiên nguyên tố chủ lực và đừng bỏ quên mảnh rác vì chúng vẫn cộng 100% chỉ số thụ động vào Bộ Sưu Tập.",
+  },
+  {
+    id: "kb-knight-shield-block-36",
+    topic: "classes",
+    title: "Kỵ Sĩ: Khiên Linh Quang Hồ (+36% Chặn) & Mốc 64% Chặn Bảng PvE",
+    source: "Cẩm nang VN & Class Audit",
+    keywords: [
+      "ky si",
+      "knight",
+      "khien linh quang ho",
+      "vong bao ho",
+      "36%",
+      "64%",
+      "100% chan",
+      "ty le chan",
+      "block rate",
+    ],
+    directAnswer:
+      "Nhờ kỹ năng Khiên Linh Quang Hồ / Vòng Bảo Hộ cộng thẳng +36% Tỷ Lệ Chặn trong trận, Kỵ Sĩ chỉ cần đạt 64% Tỷ Lệ Chặn trên bảng chỉ số là chạm mốc 100% Chặn PvE (vô hiệu hóa hoàn toàn Chí Mạng của Boss). Trong PvP cần đẩy > 120% Chặn.",
+    details:
+      "Khóa dòng nền Tỷ Lệ Chặn % ở Vũ Khí Phụ cho Kỵ Sĩ và dùng Micaela giữ nguyên dòng khi lên đời đồ. Khi đã vượt 64% Chặn PvE, chuyển phần chỉ số thừa sang Phòng Thủ %, Kháng Nguyên Tố / Vật Lý và HP để tối đa sát thương phản chấn.",
+  },
+  {
+    id: "kb-food-10-eat-rule",
+    topic: "mechanics",
+    title: "Quy tắc ăn Thức Ăn Vĩnh Viễn (Mốc 10 lần 100% & Giảm Dần Hiệu Suất)",
+    source: "Bách khoa Sword x Staff (Funtap VN)",
+    keywords: [
+      "thuc an",
+      "food",
+      "10 lan",
+      "an 10 lan",
+      "giam dan",
+      "diminishing",
+      "mon an vinh vien",
+      "nau an",
+    ],
+    directAnswer:
+      "Thức ăn vĩnh viễn tuân theo quy tắc giảm dần hiệu suất: lần 1–10 giữ 100% giá trị (1.0x), lần 11–30 giảm còn 50% (0.5x), lần 31–50 còn 20% (0.2x), và từ lần 51 trở đi chỉ còn 5% (0.05x). Luôn ưu tiên ăn đủ mốc 10 lần mỗi món trước.",
+    details:
+      "Ưu tiên hoàn thành mốc 10 lần ăn (10-eat bonus) cho các món cộng Tấn Công, Tinh Thông, Chí Mạng và Chính Xác trước khi dồn nguyên liệu lên bậc 11–30. Riêng các món buff chiến đấu tạm thời nên dành để phá tường ải chênh 20–25% Lực Chiến hoặc đua Thánh Thú.",
+  },
+  {
+    id: "kb-primostar-s1-s2",
+    topic: "gacha_discipline",
+    title: "Khế Ước Tinh Không (Primostar): S1 100 điểm/sao vs S2 27 điểm/sao & Mốc dừng 88/104/128",
+    source: "Cẩm nang VN & Astral Pact Guide",
+    keywords: [
+      "khe uoc tinh khong",
+      "primostar",
+      "astral pact",
+      "s1",
+      "s2",
+      "100 diem",
+      "27 diem",
+      "88 sao",
+      "104 sao",
+      "128 sao",
+    ],
+    directAnswer:
+      "Ở Mùa 1 (S1), mỗi sao Khế Ước Tinh Không tốn 100 điểm, nhưng sang Mùa 2 Xứ Rồng (S2) chi phí giảm mạnh chỉ còn 27 điểm/sao (rẻ hơn ~3,7 lần). Vì vậy F2P nên dừng đúng mốc 88 sao, Thẻ Tháng dừng ở 104 sao và Chiến Lệnh dừng ở 128 sao rồi găm nguyên liệu sang S2.",
+    details:
+      "Tuyệt đối tránh nâng sao lẻ (ví dụ 129–175 sao) ở cuối S1 vì mỗi sao lẻ sẽ lỗ ~3,7 lần tài nguyên Đá Thô, Cát Thời Gian và Tinh Hoa Chiến Trận so với chờ mở Mùa 2 Loong Haven (Cấp 106).",
+  },
 ];
