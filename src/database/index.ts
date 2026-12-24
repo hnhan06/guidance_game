@@ -11,3 +11,4 @@ export * from "./equipment";
 export * from "./gems";
 export * from "./astralpact";
 export * from "./catalog";
+export * from "./top-server-seed";

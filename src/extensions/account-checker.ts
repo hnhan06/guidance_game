@@ -12,6 +12,9 @@ export interface SixThresholdInput {
   blockRatePct: number;
   critRatePct: number;
   accuracyPct: number;
+  includeT4Checks?: boolean;
+  primostarCount?: number;
+  miningToolsSaved?: number;
 }
 
 export interface ThresholdItemResult {
@@ -157,7 +160,35 @@ export function evaluateSixThresholds(input: SixThresholdInput): SixThresholdRes
     });
   }
 
-  const goodCount = items.filter((item) => item.severity === "good").length;
-  const score = Math.round((goodCount / items.length) * 100);
+  if (input.includeT4Checks) {
+    const primostar = Math.max(0, input.primostarCount ?? 104);
+    const primostarOk = primostar >= 88;
+    items.push({
+      id: 7,
+      title: "Khế Ước Tinh Không (Chốt tròn mốc Sao Nguyên Thủy Mùa 1 → 2)",
+      severity: primostarOk ? "good" : "warn",
+      statusLabel: `${primostar} Sao Nguyên Thủy`,
+      recommendation: primostarOk
+        ? "Đã chạm mốc Sao Nguyên Thủy nền tảng (≥ 88/104 sao) — dừng nâng lẻ 100 điểm/sao cuối Mùa 1 để găm nguyên liệu sang Mùa 2 (27 điểm/sao)."
+        : "Ưu tiên chạm tròn mốc 88 hoặc 104 Sao Nguyên Thủy trước Ngày 47 và tránh đẩy lẻ vượt mốc ở Mùa 1.",
+    });
+
+    const miningTools = Math.max(0, input.miningToolsSaved ?? 400);
+    const s2EconomyOk = dawnium >= 4000 && miningTools >= 400;
+    items.push({
+      id: 8,
+      title: "Quỹ Thương Nhân Xứ Rồng (≥ 4.000 Sao Mai) & 400 Dụng Cụ Đào Mỏ",
+      severity: s2EconomyOk ? "good" : "warn",
+      statusLabel: `${dawnium.toLocaleString("vi-VN")} SM • ${miningTools}/400 Mỏ`,
+      recommendation: s2EconomyOk
+        ? "Đã sẵn sàng ngân sách Thương Nhân Xứ Rồng (4.000–4.500 Sao Mai) và đủ 400 dụng cụ đào mỏ ăn trọn Vé Cào May Mắn Mùa 2."
+        : "Tích tối thiểu 4.000–4.500 Sao Mai đón Thương Nhân Mùa 2 và gom đủ 400 dụng cụ đào mỏ trước khi xả sự kiện Vé Cào May Mắn.",
+    });
+  }
+
+  const readyCount = items.filter(
+    (item) => item.severity === "good" || (item.id === 3 && hitStopRule)
+  ).length;
+  const score = Math.round((readyCount / items.length) * 100);
   return { score, items };
 }

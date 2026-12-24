@@ -496,6 +496,169 @@ export interface PowerAuditInput {
   spareGearShards: number;
   relicRollPct: number; // % completion of current region relics
   userQuestion?: string;
+  // ML Power Optimizer & Top Server extensions
+  equippedLoadout?: PlayerLoadout;
+  targetBossId?: string;
+  characterName?: string;
+  serverTag?: string;
+}
+
+export interface PlayerLoadout {
+  techniques: string[];
+  arcana: string[];
+  mainFantomonId?: string;
+}
+
+export interface TopServerProfile {
+  id: string;
+  characterName: string;
+  serverTag: string;
+  classBranch: ClassBranchSlug;
+  spendTier: SpendTier;
+  tier: TierId;
+  level: number;
+  serverDay: number;
+  combatPower: number;
+  stats: PowerAuditInput;
+  loadout: PlayerLoadout;
+  effectiveDpsScore: number;
+  cpEfficiencyScore: number;
+  isSeed?: boolean;
+  updatedAt: string;
+}
+
+export interface RadarAxisScore {
+  id: string;
+  labelVi: string;
+  playerPercentile: number;
+  topCohortPercentile: number;
+  targetPlayerPercentile?: number;
+  rawPlayerValue: string;
+  rawBenchmarkValue: string;
+}
+
+export interface MarginalStatGradient {
+  statKey: string;
+  labelVi: string;
+  deltaUnitLabel: string;
+  dpsGainPct: number;
+  recommendationVi: string;
+}
+
+export interface BossEvaluationResult {
+  boss: BossBenchmark;
+  effectiveDps: number;
+  survivabilityEhp: number;
+  effectiveBlockOrHitPct: number;
+  elementMultiplier: number;
+  loadoutSynergyMultiplier: number;
+  loadoutSynergyScore: number;
+  killReadinessVerdict: "solo_carry" | "ready" | "borderline" | "undergeared";
+  killReadinessLabelVi: string;
+  atkVsMasteryVerdict: "mastery_favored" | "balanced" | "atk_favored";
+  atkVsMasterySummaryVi: string;
+  marginalGradients: MarginalStatGradient[];
+}
+
+export interface OneVsOneDiffReport {
+  targetProfile: TopServerProfile;
+  dpsRatioPct: number;
+  statDeltas: Array<{
+    labelVi: string;
+    playerDisplay: string;
+    targetDisplay: string;
+    gapSummaryVi: string;
+  }>;
+  missingSkillsVi: string[];
+  fantomonComparisonVi: string;
+}
+
+export interface TopServerEvaluationResult {
+  cohortSize: number;
+  overallPercentile: number;
+  peerPercentile: number;
+  rankTierLabelVi: string;
+  cpEfficiencyScore: number;
+  fakeCpRatioPct: number;
+  fakeCpDiagnosisVi: string[];
+  radarAxes: RadarAxisScore[];
+  nearestNeighbors: Array<{
+    profile: TopServerProfile;
+    similarityPct: number;
+  }>;
+  oneVsOneDiff?: OneVsOneDiffReport;
+}
+
+export interface CounterfactualUpgrade {
+  id: string;
+  titleVi: string;
+  category:
+    | "stat_swap"
+    | "skill_combo"
+    | "fantomon"
+    | "relic_companion"
+    | "food_gem";
+  projectedDpsGainPct: number;
+  projectedPercentileJump: number;
+  concreteActionVi: string;
+}
+
+export interface MlPowerOptimizationReport {
+  bossEvaluation: BossEvaluationResult;
+  topServerEvaluation: TopServerEvaluationResult;
+  counterfactualUpgrades: CounterfactualUpgrade[];
+  executionMs: number;
+}
+
+export interface OutlierValidationResult {
+  valid: boolean;
+  errorsVi: string[];
+  mahalanobisDistance: number;
+  computedEffectiveDps: number;
+  computedCpEfficiency: number;
+}
+
+export interface PrimostarMaterialStock {
+  rawOre?: number;
+  refinedStone?: number;
+  rolla?: number;
+  battleEssence?: number;
+  timeSand?: number;
+}
+
+export interface PrimostarMaterialDeficitItem {
+  materialKey: keyof PrimostarMaterialStock;
+  labelVi: string;
+  required: number;
+  current: number;
+  deficit: number;
+}
+
+export interface PrimostarCalcInput {
+  season: "S1" | "S2";
+  spendTier?: SpendTier;
+  currentStars: number;
+  targetStars?: number;
+  avgGearLevel: number;
+  avgSkillLevel: number;
+  avgRelicLevel: number;
+  daysRemaining: number;
+  dailyStamina: number;
+  currentMaterials?: PrimostarMaterialStock;
+}
+
+export interface PrimostarCalcResult {
+  recommendedMilestone: AstralPactMilestone;
+  targetStars: number;
+  starCostPerUnit: number;
+  s1OverpushWarningVi?: string;
+  pointsNeeded: number;
+  materialDeficits: PrimostarMaterialDeficitItem[];
+  sandStaminaPct: number;
+  ironStaminaPct: number;
+  estimatedDaysNeeded: number;
+  withinSeasonFeasible: boolean;
+  adviceVi: string;
 }
 
 export interface GachaDecision {
