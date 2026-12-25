@@ -3,7 +3,7 @@ import { runLocalPowerAudit } from "@/backend/audit-service";
 import type { BudgetTier, ClassBranchSlug, PowerAuditInput } from "@/database/types";
 
 const VALID_CLASSES = new Set<ClassBranchSlug>(["sorcerer", "sage", "duelist", "knight"]);
-const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid"]);
+const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid", "whale"]);
 
 function finiteNum(val: unknown, fallback = 0): number {
   return typeof val === "number" && Number.isFinite(val) ? Math.max(0, val) : fallback;

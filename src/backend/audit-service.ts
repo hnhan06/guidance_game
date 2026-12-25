@@ -1,16 +1,19 @@
 import type {
+  MlPowerOptimizationReport,
   NextBestAction,
   PowerAuditInput,
   PowerAuditReport,
 } from "@/database/types";
 import { analyzeCurrentPower } from "@/extensions/power-audit";
 import { rankNextBestActions } from "@/extensions/agent-tracker";
+import { runMlPowerOptimization } from "@/extensions/ml-power-optimizer";
 
 export interface LocalAuditResponse {
   aiMode: "local_ml";
   ruleReport: PowerAuditReport;
   nextBestActions: NextBestAction[];
   summaryAdvice: string;
+  mlOptimization: MlPowerOptimizationReport;
 }
 
 export type AiAuditResponse = LocalAuditResponse;
@@ -56,6 +59,7 @@ export function runLocalPowerAudit(input: PowerAuditInput): LocalAuditResponse {
     ruleReport,
     nextBestActions,
     summaryAdvice,
+    mlOptimization: runMlPowerOptimization(input, undefined, { bossId: input.targetBossId }),
   };
 }
 

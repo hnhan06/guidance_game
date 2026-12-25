@@ -14,7 +14,7 @@ const VALID_CLASSES = new Set<ClassBranchSlug>([
   "duelist",
   "knight",
 ]);
-const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid"]);
+const VALID_BUDGETS = new Set<BudgetTier>(["f2p", "light", "mid", "whale"]);
 const MAX_QUESTION_LEN = 1500;
 const MAX_PROFILE_NOTE_LEN = 300;
 const MAX_SEMANTIC_ITEMS = 50;

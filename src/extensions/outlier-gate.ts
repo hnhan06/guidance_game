@@ -96,6 +96,29 @@ export function validateProfilePlausibility(
     }
   }
 
+  // Secondary combat fields: reject negatives and enforce physical upper bounds
+  const secondaryChecks: Array<[string, number | undefined, number]> = [
+    ["Tăng ST Với Quái Vật", input.monsterDmgPct, 250],
+    ["Kháng ST Từ Quái", input.monsterDmgResPct, 100],
+    ["Kháng Chí Mạng", input.critResPct, 150],
+    ["Kháng Chặn ST", input.blockDmgResPct, 250],
+    ["Kháng Nguyên Tố", input.elementalResFlat, 250_000],
+    ["Kháng Vật Lý", input.physicalResFlat, 250_000],
+    ["Trúng Hiệu Quả", input.effectHitFlat, 150_000],
+    ["Kháng Hiệu Quả", input.effectResFlat, 150_000],
+    ["Tinh Thông Nguyên Tố (%)", input.elementalMasteryPct, 600],
+  ];
+  for (const [labelVi, val, max] of secondaryChecks) {
+    if (val === undefined) continue;
+    if (typeof val !== "number" || !Number.isFinite(val)) {
+      errorsVi.push(`Chỉ số ${labelVi} không hợp lệ.`);
+    } else if (val < 0) {
+      errorsVi.push(`Chỉ số ${labelVi} không được nhận giá trị âm.`);
+    } else if (val > max) {
+      errorsVi.push(`Chỉ số ${labelVi} vượt giới hạn tối đa trong game (${max.toLocaleString("vi-VN")}).`);
+    }
+  }
+
   // Hard game-physics bounds
   if (!Number.isFinite(input.level) || input.level < 1 || input.level > 180) {
     errorsVi.push("Cấp độ nhân vật nằm ngoài giới hạn cho phép (Cấp 1 – 180).");
