@@ -53,7 +53,7 @@ export function DailyChecklistPanel() {
   return (
     <div className="space-y-5">
       {/* Bed EXP 36h Tracker */}
-      <div className="rounded-2xl border border-[#25314d] bg-[#131a2a] p-5">
+      <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 text-amber-300">
             <Clock className="h-5 w-5" />
@@ -64,7 +64,7 @@ export function DailyChecklistPanel() {
             label={`${bedStatus.hoursElapsed}h / 36h (${bedStatus.percentFull}%)`}
           />
         </div>
-        <div className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-[#0b0f19]">
+        <div className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-[var(--bg-muted)]">
           <div
             className={`h-full transition-all ${
               bedStatus.severity === "critical"
@@ -88,7 +88,7 @@ export function DailyChecklistPanel() {
       </div>
 
       {/* 6 Daily Checklist */}
-      <div className="rounded-2xl border border-[#25314d] bg-[#131a2a] p-5">
+      <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
         <div className="flex items-center justify-between gap-2">
           <div>
             <h2 className="text-base font-bold text-slate-100">
@@ -98,7 +98,7 @@ export function DailyChecklistPanel() {
           </div>
           <button
             onClick={() => setState((p) => ({ ...p, checkedIds: [] }))}
-            className="inline-flex items-center gap-1 rounded-lg border border-[#2b364d] bg-[#0b0f19] px-2.5 py-1.5 text-xs text-slate-300 hover:border-amber-400/50"
+            className="inline-flex items-center gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-2.5 py-1.5 text-xs text-slate-300 hover:border-amber-400/50"
           >
             <RotateCcw className="h-3.5 w-3.5" /> Bỏ tick hết
           </button>
@@ -114,7 +114,7 @@ export function DailyChecklistPanel() {
                   className={`flex w-full items-start gap-3 rounded-xl border p-3.5 text-left transition ${
                     checked
                       ? "border-emerald-500/40 bg-emerald-500/10"
-                      : "border-[#25314d] bg-[#0e1422] hover:border-slate-500"
+                      : "border-[var(--border-subtle)] bg-[var(--bg-muted)] hover:border-slate-500"
                   }`}
                 >
                   {checked ? (

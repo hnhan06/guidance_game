@@ -30,7 +30,7 @@ export function AccountThresholdsPanel() {
 
   return (
     <div className="space-y-5">
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#25314d] bg-[#131a2a] p-5">
+      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
         <div>
           <h2 className="text-lg font-bold text-slate-100">Tự Kiểm Tra 6 Ngưỡng Chuẩn Bị T2 → T3</h2>
           <p className="mt-1 text-xs text-slate-400">
@@ -44,20 +44,20 @@ export function AccountThresholdsPanel() {
           </div>
           <button
             onClick={resetForm}
-            className="rounded-xl border border-[#2b364d] bg-[#0b0f19] px-3 py-2 text-xs text-slate-300 hover:border-amber-400/50"
+            className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 text-xs text-slate-300 hover:border-amber-400/50"
           >
             Đặt lại
           </button>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 rounded-2xl border border-[#25314d] bg-[#131a2a] p-5 sm:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:grid-cols-4">
         <label className="space-y-1 text-xs">
           <span className="text-slate-400">Nghề T2</span>
           <select
             value={form.classBranch}
             onChange={(e) => setForm((p) => ({ ...p, classBranch: e.target.value as ClassBranchSlug }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-2.5 py-2 text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-2.5 py-2 text-slate-100"
           >
             <option value="sorcerer">Thuật Sĩ</option>
             <option value="sage">Hiền Triết</option>
@@ -70,7 +70,7 @@ export function AccountThresholdsPanel() {
           <select
             value={form.budget}
             onChange={(e) => setForm((p) => ({ ...p, budget: e.target.value as BudgetTier }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-2.5 py-2 text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-2.5 py-2 text-slate-100"
           >
             <option value="f2p">F2P</option>
             <option value="light">Nạp nhẹ</option>
@@ -83,7 +83,7 @@ export function AccountThresholdsPanel() {
             type="number"
             value={form.totalClassLevel}
             onChange={(e) => setForm((p) => ({ ...p, totalClassLevel: Number(e.target.value) || 0 }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-3 py-2 font-mono text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
           />
         </label>
         <label className="space-y-1 text-xs">
@@ -92,7 +92,7 @@ export function AccountThresholdsPanel() {
             type="number"
             value={form.t2ClassLevel}
             onChange={(e) => setForm((p) => ({ ...p, t2ClassLevel: Number(e.target.value) || 0 }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-3 py-2 font-mono text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
           />
         </label>
         <label className="space-y-1 text-xs">
@@ -101,7 +101,7 @@ export function AccountThresholdsPanel() {
             type="number"
             value={form.dawnium}
             onChange={(e) => setForm((p) => ({ ...p, dawnium: Number(e.target.value) || 0 }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-3 py-2 font-mono text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
           />
         </label>
         <label className="space-y-1 text-xs">
@@ -110,7 +110,7 @@ export function AccountThresholdsPanel() {
             type="number"
             value={form.fateFruits}
             onChange={(e) => setForm((p) => ({ ...p, fateFruits: Number(e.target.value) || 0 }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-3 py-2 font-mono text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
           />
         </label>
         <label className="space-y-1 text-xs">
@@ -119,7 +119,7 @@ export function AccountThresholdsPanel() {
             type="number"
             value={form.petCrystals}
             onChange={(e) => setForm((p) => ({ ...p, petCrystals: Number(e.target.value) || 0 }))}
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-3 py-2 font-mono text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
           />
         </label>
         <label className="space-y-1 text-xs">
@@ -136,14 +136,14 @@ export function AccountThresholdsPanel() {
                   : { ...p, elementalMasteryPct: Number(e.target.value) || 0 }
               )
             }
-            className="w-full rounded-lg border border-[#2b364d] bg-[#0b0f19] px-3 py-2 font-mono text-slate-100"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
           />
         </label>
       </div>
 
       <div className="grid gap-3 md:grid-cols-2">
         {result.items.map((item) => (
-          <div key={item.id} className="rounded-2xl border border-[#25314d] bg-[#131a2a] p-4">
+          <div key={item.id} className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
             <div className="flex items-center justify-between gap-2">
               <h3 className="text-sm font-bold text-slate-100">
                 #{item.id}. {item.title}

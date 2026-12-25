@@ -12,21 +12,25 @@ import {
   Moon,
   Search,
   Shield,
+  Sparkles,
   Sun,
+  Swords,
 } from "lucide-react";
 import { useAppTheme } from "@/frontend/components/ui/ThemeProvider";
+import { MAIN_NAV_ITEMS } from "./nav-items";
 
 const GlobalSearchModal = dynamic(
   () => import("./GlobalSearchModal").then((m) => m.GlobalSearchModal),
   { ssr: false }
 );
 
-const NAV_ITEMS = [
-  { href: "/", label: "Trang chủ", icon: Home },
-  { href: "/database", label: "Dữ liệu", icon: BookOpen },
-  { href: "/qa", label: "Q&A", icon: MessageSquareText },
-  { href: "/agent", label: "Agent", icon: Bot },
-] as const;
+const NAV_ICONS: Record<string, typeof Home> = {
+  "/": Home,
+  "/classes": Swords,
+  "/database": BookOpen,
+  "/qa": MessageSquareText,
+  "/agent": Bot,
+};
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -41,72 +45,94 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         setSearchOpen((prev) => !prev);
       }
     };
+    const onCustomOpen = () => setSearchOpen(true);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("sxs:open-search", onCustomOpen);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("sxs:open-search", onCustomOpen);
+    };
   }, []);
 
   const isLight = theme === "light";
 
   return (
     <div className="min-h-screen bg-[var(--bg-page)] text-[var(--text-primary)]">
-      {/* Sticky Top Navbar */}
-      <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-nav)] backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
-          {/* Left: Brand */}
+      {/* Sticky Glass Top Navbar */}
+      <header className="sxs-glass sticky top-0 z-40">
+        <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+          {/* Brand */}
           <Link href="/" className="flex shrink-0 items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--accent-gold)]/50 bg-gradient-to-br from-[#1e4fa8] to-[#4a90e2] text-white shadow-sm">
               <Shield className="h-5 w-5" />
             </div>
             <div>
-              <div className="text-sm font-bold tracking-tight text-[var(--text-primary)] sm:text-base">
+              <div className="text-sm font-extrabold tracking-tight text-[var(--text-primary)] sm:text-base">
                 SWORD <span className="text-[var(--accent-primary)]">x</span> STAFF
               </div>
-              <div className="text-[11px] text-[var(--text-muted)]">Wiki &amp; AI (T1–T4)</div>
+              <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--text-secondary)]">
+                Wiki VN &amp; ML Optimizer
+              </div>
             </div>
           </Link>
 
-          {/* Center: 4 Icon-Only Hover-Expand Navigation Items */}
+          {/* 5 Always-Visible Nav Items */}
           <nav
             aria-label="Điều hướng chính"
-            className="hidden md:flex items-center gap-2"
+            className="hidden lg:flex items-center gap-1.5"
           >
-            {NAV_ITEMS.map((item) => {
-              const Icon = item.icon;
+            {MAIN_NAV_ITEMS.map((item) => {
+              const Icon = NAV_ICONS[item.href] ?? BookOpen;
               const isActive =
                 item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+
+              if (item.cta) {
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    aria-current={isActive ? "page" : undefined}
+                    className={`ml-1 inline-flex h-10 items-center gap-2 rounded-full px-4 text-sm font-bold text-white shadow-sm transition hover:opacity-95 ${
+                      isActive
+                        ? "bg-gradient-to-r from-[#173f88] to-[#1e4fa8] ring-2 ring-[var(--accent-gold)]"
+                        : "bg-gradient-to-r from-[#1e4fa8] to-[#4a90e2]"
+                    }`}
+                  >
+                    <Sparkles className="h-4 w-4 text-[#f0cf73]" />
+                    <span>{item.label}</span>
+                  </Link>
+                );
+              }
+
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  aria-label={item.label}
-                  title={item.label}
                   aria-current={isActive ? "page" : undefined}
-                  className={`group inline-flex h-10 items-center justify-center rounded-full border px-2.5 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-primary)] ${
+                  className={`inline-flex h-10 items-center gap-2 rounded-full border px-3.5 text-sm font-semibold transition ${
                     isActive
-                      ? "border-[var(--accent-primary)]/35 bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]"
+                      ? "border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]"
                       : "border-transparent text-[var(--text-secondary)] hover:border-[var(--border-subtle)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
                   }`}
                 >
-                  <Icon className="h-[18px] w-[18px] shrink-0" />
-                  <span className="max-w-0 opacity-0 group-hover:max-w-[120px] group-hover:opacity-100 group-hover:ml-2 group-focus-visible:max-w-[120px] group-focus-visible:opacity-100 group-focus-visible:ml-2 transition-all duration-200 overflow-hidden whitespace-nowrap text-sm font-semibold">
-                    {item.label}
-                  </span>
+                  <Icon className="h-4 w-4 shrink-0" />
+                  <span>{item.label}</span>
                 </Link>
               );
             })}
           </nav>
 
-          {/* Right: Compact Search + 2-State Theme Toggle */}
+          {/* Search + Theme Toggle */}
           <div className="flex shrink-0 items-center gap-2">
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label="Tìm kiếm nhanh (Ctrl K)"
               title="Tìm kiếm nhanh (Ctrl K)"
-              className="inline-flex h-10 items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 text-xs font-medium text-[var(--text-secondary)] transition hover:border-[var(--accent-primary)] hover:text-[var(--text-primary)]"
+              className="inline-flex h-10 items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:border-[var(--accent-primary)] hover:text-[var(--text-primary)]"
             >
               <Search className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" />
-              <span className="hidden sm:inline">Tìm kiếm</span>
+              <span className="hidden sm:inline">Tìm 870+ mục</span>
               <kbd className="hidden rounded border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[11px] text-[var(--text-muted)] sm:inline">
                 Ctrl K
               </kbd>
@@ -126,17 +152,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </header>
 
       {/* Main Content */}
-      <main className="mx-auto max-w-6xl px-4 py-6 pb-24 sm:px-6 lg:px-8 md:pb-12">
+      <main className="mx-auto max-w-7xl px-4 py-6 pb-24 sm:px-6 lg:px-8 lg:pb-12">
         {children}
       </main>
 
-      {/* Mobile Bottom Navigation */}
+      {/* Mobile 5-Tab Sticky Bottom Bar */}
       <nav
         aria-label="Điều hướng di động"
-        className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-[var(--border-subtle)] bg-[var(--bg-nav)] backdrop-blur-md md:hidden"
+        className="sxs-glass fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-[var(--border-subtle)] lg:hidden"
       >
-        {NAV_ITEMS.map((item) => {
-          const Icon = item.icon;
+        {MAIN_NAV_ITEMS.map((item) => {
+          const Icon = NAV_ICONS[item.href] ?? BookOpen;
           const isActive =
             item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
           return (
@@ -144,12 +170,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               key={item.href}
               href={item.href}
               aria-current={isActive ? "page" : undefined}
-              className={`flex flex-col items-center justify-center gap-1 py-2.5 text-[11px] font-medium transition-colors ${
-                isActive ? "text-[var(--accent-primary)]" : "text-[var(--text-muted)]"
+              className={`flex flex-col items-center justify-center gap-0.5 py-2 text-[10px] font-semibold transition-colors ${
+                isActive
+                  ? "text-[var(--accent-primary)]"
+                  : item.cta
+                  ? "text-[var(--accent-gold)]"
+                  : "text-[var(--text-muted)]"
               }`}
             >
-              <Icon className="h-5 w-5" />
-              <span className="truncate">{item.label}</span>
+              <Icon className="h-4 w-4" />
+              <span className="truncate max-w-[68px]">{item.mobileLabel}</span>
             </Link>
           );
         })}
