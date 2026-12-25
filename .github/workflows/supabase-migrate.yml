@@ -33,4 +33,4 @@ jobs:
           fi
           TARGET_REF="${PROJECT_REF:-mdikqrrcvqnbapxnukrm}"
           supabase link --project-ref "$TARGET_REF"
-          supabase db push --linked --password "$SUPABASE_DB_PASSWORD"
+          supabase db push --remote --yes --password "$SUPABASE_DB_PASSWORD"
