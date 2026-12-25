@@ -39,3 +39,4 @@ export * from "./treasure-tracker";
 export * from "./ml-power-optimizer";
 export * from "./outlier-gate";
 export * from "./primostar-calculator";
+export * from "./share-codec";
