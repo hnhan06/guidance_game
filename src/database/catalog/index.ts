@@ -426,6 +426,29 @@ export function getEncyclopediaByCategory(
   return CATEGORY_LISTS.get(category) ?? [];
 }
 
+const VALID_ENCYCLOPEDIA_CATEGORIES = new Set<EncyclopediaCategory>([
+  "skills",
+  "relics",
+  "monsters",
+  "equipment",
+  "gems",
+  "fantomons",
+  "companions",
+  "food",
+  "codes",
+]);
+
+export function resolveDatabaseRouteEntry(
+  category: string,
+  slug: string
+): UnifiedEncyclopediaEntry | null {
+  if (!category || !slug) return null;
+  if (!VALID_ENCYCLOPEDIA_CATEGORIES.has(category as EncyclopediaCategory)) {
+    return null;
+  }
+  return getEncyclopediaEntry(category as EncyclopediaCategory, slug) ?? null;
+}
+
 export function getEncyclopediaEntry(
   category: EncyclopediaCategory,
   slug: string
