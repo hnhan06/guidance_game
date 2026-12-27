@@ -191,13 +191,13 @@ export function EncyclopediaExplorer() {
           <div>
             <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
               <BookOpen className="h-4 w-4" />
-              Bách Khoa Toàn Thư Funtap VN
+              Bách Khoa Toàn Thư SEA
             </div>
             <h1 className="mt-1 text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
-              Thư Viện Dữ Liệu 879+ Mục
+              Thư Viện Dữ Liệu Game
             </h1>
             <p className="mt-1 text-xs text-[var(--text-secondary)] sm:text-sm">
-              Chuyển nhanh giữa 9 chuyên mục chuẩn Funtap VN hoặc bấm vào từng mục để xem thông số
+              Chuyển nhanh giữa các chuyên mục chuẩn bản SEA hoặc bấm vào từng mục để xem thông số
               chi tiết, bảng nâng sao &amp; mẹo khắc chế.
             </p>
           </div>
@@ -242,9 +242,6 @@ export function EncyclopediaExplorer() {
               >
                 <Icon className="h-4 w-4 shrink-0" />
                 <span>{cat.label}</span>
-                <span className="rounded-full bg-[var(--bg-muted)] px-2 py-0.5 font-mono text-[11px] tabular-nums text-[var(--text-muted)]">
-                  {cat.count}
-                </span>
               </button>
             );
           })}
@@ -389,6 +386,7 @@ export function EncyclopediaExplorer() {
                       rarity={entry.rarity ?? "R"}
                       element={entry.element}
                       category={entry.category}
+                      slug={entry.slug}
                       size="md"
                     />
                     <div className="min-w-0 flex-1 space-y-1.5">

@@ -27,6 +27,7 @@ import {
   type VerdictAction,
   type VerificationTag,
 } from "@/database/types";
+import { resolveGameAssetImage } from "@/database/game-assets";
 
 const RARITY_STYLES: Record<Rarity, { label: string; className: string }> = {
   rare: { label: "Lam • R", className: "bg-sky-500/15 text-sky-700 dark:text-sky-300 border-sky-500/40" },
@@ -118,17 +119,22 @@ export function RpgItemFrame({
   rarity,
   element,
   category,
+  slug,
+  imageSrc,
   size = "md",
   label,
 }: {
   rarity: GameRarity | Rarity;
   element?: ElementType;
   category?: EncyclopediaCategory;
+  slug?: string;
+  imageSrc?: string;
   size?: "sm" | "md" | "lg";
   label?: string;
 }) {
   const normalized = normalizeToGameRarity(rarity);
   const Icon = getEmblemIcon(category, element);
+  const resolvedImage = resolveGameAssetImage({ slug, category, element, imageSrc });
   const boxSize =
     size === "sm" ? "h-9 w-9" : size === "lg" ? "h-14 w-14" : "h-11 w-11";
   const iconSize =
@@ -136,12 +142,21 @@ export function RpgItemFrame({
 
   return (
     <div
-      className={`sxs-rarity-box shrink-0 ${boxSize}`}
+      className={`sxs-rarity-box relative shrink-0 overflow-hidden ${boxSize}`}
       data-rarity={normalized}
       title={label ?? GAME_RARITY_LABELS[normalized]}
       aria-label={label ?? GAME_RARITY_LABELS[normalized]}
     >
-      <Icon className={iconSize} strokeWidth={2.2} />
+      {resolvedImage ? (
+        <img
+          src={resolvedImage}
+          alt={label ?? GAME_RARITY_LABELS[normalized]}
+          className="h-full w-full object-cover"
+          loading="lazy"
+        />
+      ) : (
+        <Icon className={iconSize} strokeWidth={2.2} />
+      )}
     </div>
   );
 }

@@ -10,5 +10,5 @@ export const MAIN_NAV_ITEMS: MainNavItem[] = [
   { href: "/classes", label: "Hệ phái", mobileLabel: "Hệ phái" },
   { href: "/database", label: "Bách khoa Wiki", mobileLabel: "Bách khoa" },
   { href: "/qa", label: "Hỏi Đáp AI", mobileLabel: "Hỏi Đáp" },
-  { href: "/agent", label: "Tối Ưu Sức Mạnh ML", mobileLabel: "Tối Ưu ML", cta: true },
+  { href: "/agent", label: "Cá nhân", mobileLabel: "Cá nhân", cta: true },
 ];

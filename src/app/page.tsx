@@ -14,16 +14,15 @@ import {
 } from "lucide-react";
 import { GIFT_CODES } from "@/database/codes";
 import { getVnServerStatus } from "@/database/roadmap";
-import { SEED_TOP_SERVER_PROFILES } from "@/database/top-server-seed";
 import { HeroSearchTrigger } from "@/frontend/components/home/HeroSearchTrigger";
 import { HomeStageSelector } from "@/frontend/components/home/HomeStageSelector";
 import { RpgItemFrame } from "@/frontend/components/ui/Badges";
 
 const QUICK_JUMP_CHIPS = [
-  { label: "Kỹ năng (342)", href: "/database?cat=skills" },
-  { label: "Cổ vật (261)", href: "/database?cat=relics" },
-  { label: "Thánh Thú & Quái (108)", href: "/database?cat=monsters" },
-  { label: "Món ăn (97)", href: "/database?cat=food" },
+  { label: "Kỹ năng", href: "/database?cat=skills" },
+  { label: "Cổ vật", href: "/database?cat=relics" },
+  { label: "Thánh Thú & Quái", href: "/database?cat=monsters" },
+  { label: "Món ăn", href: "/database?cat=food" },
   { label: "Giftcode", href: "/database?cat=codes" },
 ] as const;
 
@@ -32,6 +31,7 @@ const ENCYCLOPEDIA_TILES = [
     href: "/classes",
     category: "equipment" as const,
     rarity: "UR" as const,
+    slug: "class-sorcerer",
     title: "Hệ phái & Cây nghề T1–T4",
     desc: "Vệ Binh, Kẻ Chinh Phục, Kẻ Hủy Diệt, Kẻ Thống Trị + combo Boss/Map/PvP.",
   },
@@ -39,21 +39,24 @@ const ENCYCLOPEDIA_TILES = [
     href: "/database?cat=skills",
     category: "skills" as const,
     rarity: "SSR" as const,
-    title: "342 Kỹ Thuật & Bí Thuật",
+    slug: "skill-light",
+    title: "Kỹ Thuật & Bí Thuật",
     desc: "Hồi chiêu, số hit, tầm đánh và thứ tự ưu tiên vé quay Ước Nguyện / Khế Ước Sao.",
   },
   {
     href: "/database?cat=relics",
     category: "relics" as const,
     rarity: "MR" as const,
-    title: "261 Cổ Vật & 20 Ô Trưng Bày",
+    slug: "relic-default",
+    title: "Cổ Vật & Ô Trưng Bày",
     desc: "Quy tắc +20% ô trưng bày, 100% cộng ngầm và hệ số sao 0★→6★.",
   },
   {
     href: "/database?cat=monsters",
     category: "monsters" as const,
     rarity: "LR" as const,
-    title: "3 Thánh Thú & 105 Quái",
+    slug: "boss-orochi",
+    title: "Thánh Thú & Quái",
     desc: "Griffin, Flamoenix, Yamata no Orochi — hitbox, vòng khắc hệ & BaseMastery.",
   },
 ] as const;
@@ -69,7 +72,7 @@ export default function HomePage() {
         <div className="relative z-10 max-w-3xl space-y-5">
           <div className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/12 px-3.5 py-1 text-xs font-bold tracking-wide text-[#f0cf73]">
             <Sparkles className="h-3.5 w-3.5" />
-            GAME WIKI &amp; ML OPTIMIZER • FUNTAP VN
+            GAME WIKI &amp; CÁ NHÂN • SEA
           </div>
 
           <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
@@ -77,10 +80,10 @@ export default function HomePage() {
           </h1>
 
           <p className="text-sm leading-relaxed text-white/90 sm:text-base">
-            Bách khoa toàn thư <strong>870+ mục</strong> chuẩn thuật ngữ Funtap VN kết hợp{" "}
-            <strong className="text-[#f0cf73]">Tối Ưu Sức Mạnh ML</strong> — đo độ nhạy{" "}
-            <code className="rounded bg-white/15 px-1.5 py-0.5 text-xs">ATK vs Tinh Thông</code>{" "}
-            trước từng Thánh Thú và định vị bản thân với Top Server qua Radar 6 trục.
+            Bách khoa toàn thư chuẩn thuật ngữ bản <strong>SEA</strong> kết hợp mục{" "}
+            <strong className="text-[#f0cf73]">Cá nhân</strong> — đọc chỉ số từ ảnh chụp, đo độ
+            nhạy <code className="rounded bg-white/15 px-1.5 py-0.5 text-xs">ATK vs Tinh Thông</code>{" "}
+            trước từng Thánh Thú và so sánh 1-vs-1 trực tiếp với người chơi khác.
           </p>
 
           <HeroSearchTrigger />
@@ -102,25 +105,24 @@ export default function HomePage() {
 
       {/* Asymmetric Bento Grid */}
       <section className="grid gap-5 lg:grid-cols-12">
-        {/* Left Spotlight CTA: ML Power Optimizer */}
+        {/* Left Spotlight CTA: Personal Optimizer & 1-vs-1 */}
         <div className="sxs-bento-cta flex flex-col justify-between p-6 lg:col-span-5">
           <div className="space-y-4">
             <div className="inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#f0cf73]">
               <Bot className="h-3.5 w-3.5" />
-              Vũ Khí Độc Quyền • Tabular ML
+              Phân Tích Cá Nhân &amp; So Sánh 1-vs-1
             </div>
             <h2 className="text-2xl font-extrabold leading-snug text-white">
-              Tối Ưu Sức Mạnh ML
+              Cá Nhân &amp; Tối Ưu Sức Mạnh
             </h2>
             <p className="text-sm leading-relaxed text-white/90">
-              Tính đạo hàm sát thương thực trước Griffin, Flamoenix, Orochi; phát hiện{" "}
-              <strong>Lực Chiến Ảo</strong> bằng hồi quy Ridge và đọ <strong>1-vs-1</strong> trực
-              tiếp với {SEED_TOP_SERVER_PROFILES.length}+ hồ sơ Top Server.
+              Chụp ảnh thông số để điền tự động, tính sát thương thực trước Griffin, Flamoenix,
+              Orochi và đọ <strong>1-vs-1</strong> trực tiếp với ảnh chỉ số của người chơi khác.
             </p>
             <ul className="space-y-1.5 text-xs text-white/90">
+              <li>• Quét ảnh chụp màn hình thông số cá nhân &amp; đối thủ</li>
               <li>• Đánh giá điểm gãy ATK vs Tinh Thông theo từng Boss</li>
-              <li>• Radar 6 trục &amp; phân vị Top 1% / 5% / 15% cùng hệ phái</li>
-              <li>• Chọn 4 Kỹ Thuật + 4 Bí Thuật + Fantomon &amp; Chia sẻ Link</li>
+              <li>• Lộ trình cải thiện cụ thể để đuổi kịp sức mạnh đối thủ</li>
             </ul>
           </div>
 
@@ -130,7 +132,7 @@ export default function HomePage() {
               className="inline-flex items-center gap-2 rounded-full bg-[#f0cf73] px-5 py-2.5 text-sm font-extrabold text-[#10213f] shadow-md transition hover:brightness-105"
             >
               <Trophy className="h-4 w-4" />
-              Chạy Tối Ưu ML Ngay
+              Mở Mục Cá Nhân
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
@@ -206,12 +208,12 @@ export default function HomePage() {
               <div className="flex items-center justify-between">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-300">
                   <Gift className="h-4 w-4" />
-                  {activeCodes.length}+ Giftcode Đang Sống
+                  Giftcode SEA Đang Sống
                 </span>
                 <ArrowRight className="h-4 w-4 text-[var(--text-muted)] transition group-hover:translate-x-0.5 group-hover:text-[var(--accent-primary)]" />
               </div>
               <h3 className="mt-2 text-base font-bold text-[var(--text-primary)]">
-                Kho Giftcode Funtap VN
+                Kho Giftcode Bản SEA
               </h3>
               <div className="mt-2 flex flex-wrap gap-1.5">
                 {activeCodes.map((c) => (
@@ -233,10 +235,10 @@ export default function HomePage() {
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-xl font-bold text-[var(--text-primary)]">
-              Bách Khoa Toàn Thư 870+ Mục
+              Bách Khoa Toàn Thư
             </h2>
             <p className="text-xs text-[var(--text-secondary)]">
-              Chuẩn hóa dữ liệu Funtap VN, phân loại phẩm chất N → LR &amp; vòng khắc hệ.
+              Chuẩn hóa dữ liệu bản SEA, phân loại phẩm chất N → LR &amp; vòng khắc hệ.
             </p>
           </div>
           <Link
@@ -254,7 +256,7 @@ export default function HomePage() {
               href={tile.href}
               className="sxs-card group flex items-start gap-3.5 p-4 transition hover:border-[var(--accent-primary)]"
             >
-              <RpgItemFrame rarity={tile.rarity} category={tile.category} size="md" />
+              <RpgItemFrame rarity={tile.rarity} category={tile.category} slug={tile.slug} size="md" />
               <div className="min-w-0">
                 <h3 className="text-sm font-bold text-[var(--text-primary)] group-hover:text-[var(--accent-primary)]">
                   {tile.title}
@@ -279,7 +281,7 @@ export default function HomePage() {
         >
           <Crown className="h-5 w-5 shrink-0 text-[var(--accent-gold)]" />
           <div>
-            <div className="text-sm font-bold text-[var(--text-primary)]">18 Fantomon (4 UR)</div>
+            <div className="text-sm font-bold text-[var(--text-primary)]">Fantomon</div>
             <div className="text-xs text-[var(--text-secondary)]">
               Nyxarchon, Pandarial, Thực Thể Hóa Lv 108
             </div>
@@ -291,7 +293,7 @@ export default function HomePage() {
         >
           <BookOpen className="h-5 w-5 shrink-0 text-[var(--accent-primary)]" />
           <div>
-            <div className="text-sm font-bold text-[var(--text-primary)]">8 Ngọc R1–R15 &amp; Trang Bị</div>
+            <div className="text-sm font-bold text-[var(--text-primary)]">Ngọc &amp; Trang Bị</div>
             <div className="text-xs text-[var(--text-secondary)]">
               2 Đỏ Đền + 3 Vàng Gác, mốc lỗ +1/+130/+160/+190
             </div>
@@ -303,7 +305,7 @@ export default function HomePage() {
         >
           <Swords className="h-5 w-5 shrink-0 text-emerald-600 dark:text-emerald-400" />
           <div>
-            <div className="text-sm font-bold text-[var(--text-primary)]">97 Món Ăn &amp; 32 Đồng Hành</div>
+            <div className="text-sm font-bold text-[var(--text-primary)]">Món Ăn &amp; Đồng Hành</div>
             <div className="text-xs text-[var(--text-secondary)]">
               Quy tắc ăn 10 lần đầu 100% &amp; mốc +21% Tốc Độ
             </div>

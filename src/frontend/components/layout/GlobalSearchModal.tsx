@@ -70,7 +70,7 @@ export function GlobalSearchModal({ open, onClose }: Props) {
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Tìm trong 980+ mục: kỹ năng, cổ vật, Orochi, món ăn, đồng hành..."
+            placeholder="Tìm kỹ năng, cổ vật, Orochi, món ăn, đồng hành..."
             className="w-full bg-transparent text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
           />
           <button

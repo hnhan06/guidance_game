@@ -8,6 +8,7 @@ export interface SixThresholdInput {
   dawnium: number;
   fateFruits: number;
   petCrystals: number;
+  elementalMasteryFlat?: number;
   elementalMasteryPct: number;
   blockRatePct: number;
   critRatePct: number;
@@ -128,25 +129,38 @@ export function evaluateSixThresholds(input: SixThresholdInput): SixThresholdRes
         : "Tỷ Lệ Chặn chưa vượt 100%! Hãy ưu tiên dòng nền Chặn, Rương Cổ Vật Mythic chọn Tỷ Lệ Chặn và Đồng Hành khớp hệ Lv 50.",
     });
   } else if (input.classBranch === "sorcerer") {
-    const readySwap = input.elementalMasteryPct >= 100;
+    const flatMastery = input.elementalMasteryFlat;
+    const readySwap =
+      flatMastery !== undefined ? flatMastery >= 1800 : input.elementalMasteryPct >= 100;
+    const statusLabel =
+      flatMastery !== undefined
+        ? `Tinh Thông ${flatMastery.toLocaleString("vi-VN")}`
+        : `Tinh Thông ${input.elementalMasteryPct}%`;
     items.push({
       id: 6,
-      title: "Chỉ số thực chiến Thuật Sĩ (Tinh Thông ≥ 100%)",
+      title: "Chỉ số thực chiến Thuật Sĩ (Tinh Thông ≥ 1.800)",
       severity: readySwap ? "good" : "warn",
-      statusLabel: `Tinh Thông ${input.elementalMasteryPct}%`,
+      statusLabel,
       recommendation: readySwap
-        ? "Tinh Thông Nguyên Tố đã vượt 100%! Khi đánh Boss hãy đổi Nguyên Tố Hòa Hợp sang Bí Thuật Sấm Sét để tăng mạnh tổng DPS."
-        : "Chưa chạm mốc 100% Tinh Thông Nguyên Tố — giữ Nguyên Tố Hòa Hợp và ưu tiên dòng nền Tinh Thông trên Vũ khí, Vũ khí phụ & Giày (kể cả đồ phẩm Lam chuẩn dòng).",
+        ? "Tinh Thông Nguyên Tố đã đạt ngưỡng cao! Khi đánh Boss hãy đổi Nguyên Tố Hòa Hợp sang Bí Thuật Sấm Sét để tăng mạnh tổng DPS."
+        : "Chưa chạm mốc 1.800 Tinh Thông Nguyên Tố (số phẳng) — giữ Nguyên Tố Hòa Hợp và ưu tiên dòng nền Tinh Thông trên Vũ khí, Vũ khí phụ & Giày.",
     });
   } else if (input.classBranch === "sage") {
-    const ok = input.accuracyPct >= 20 && input.elementalMasteryPct >= 80;
+    const flatMastery = input.elementalMasteryFlat;
+    const masteryOk =
+      flatMastery !== undefined ? flatMastery >= 1400 : input.elementalMasteryPct >= 80;
+    const ok = input.accuracyPct >= 20 && masteryOk;
+    const masteryStr =
+      flatMastery !== undefined
+        ? flatMastery.toLocaleString("vi-VN")
+        : `${input.elementalMasteryPct}%`;
     items.push({
       id: 6,
-      title: "Chỉ số thực chiến Hiền Triết (Chính Xác & Tinh Thông)",
+      title: "Chỉ số thực chiến Hiền Triết (Chính Xác % & Tinh Thông)",
       severity: ok ? "good" : "warn",
-      statusLabel: `CX ${input.accuracyPct}% • TT ${input.elementalMasteryPct}%`,
+      statusLabel: `CX ${input.accuracyPct}% • TT ${masteryStr}`,
       recommendation:
-        "Ưu tiên Chính Xác trước Chí Mạng ở Đồng Hành Lv 50 để không bị Boss chặn đòn; lưu ý tháo kỹ năng triệu hồi khi gặp Boss hút máu tầng S Aqualis.",
+        "Ưu tiên Chính Xác % trước Chí Mạng ở Đồng Hành Lv 50 để không bị Boss chặn đòn; lưu ý tháo kỹ năng triệu hồi khi gặp Boss hút máu tầng S Aqualis.",
     });
   } else {
     const ok = input.critRatePct >= 40 && input.accuracyPct >= 15;

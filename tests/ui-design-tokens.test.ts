@@ -75,7 +75,7 @@ describe("Task 6 — Royal Cobalt & Gold design system", () => {
     expect(layout).toContain('"vietnamese"');
   });
 
-  it("exposes 5 always-visible main navigation items with the ML CTA last", () => {
+  it("exposes 5 main navigation items with hover-reveal labels and Cá nhân CTA last", () => {
     expect(MAIN_NAV_ITEMS.map((i) => i.href)).toEqual([
       "/",
       "/classes",
@@ -88,12 +88,13 @@ describe("Task 6 — Royal Cobalt & Gold design system", () => {
       "Hệ phái",
       "Bách khoa Wiki",
       "Hỏi Đáp AI",
-      "Tối Ưu Sức Mạnh ML",
+      "Cá nhân",
     ]);
     expect(MAIN_NAV_ITEMS.filter((i) => i.cta).map((i) => i.href)).toEqual(["/agent"]);
 
     const shell = read("src/frontend/components/layout/AppShell.tsx");
-    expect(shell).not.toContain("max-w-0");
+    expect(shell).toContain("max-w-0");
+    expect(shell).toContain("whitespace-nowrap");
     expect(shell).toContain("sxs-glass");
   });
 
@@ -110,6 +111,6 @@ describe("Task 6 — Royal Cobalt & Gold design system", () => {
     const home = read("src/app/page.tsx");
     expect(home).toContain("getVnServerStatus");
     expect(home).toContain("sxs-bento");
-    expect(home).toContain("Tối Ưu Sức Mạnh ML");
+    expect(home).toContain("Cá Nhân");
   });
 });

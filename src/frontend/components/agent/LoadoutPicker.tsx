@@ -6,6 +6,7 @@ import { CATALOG_SKILLS } from "@/database/catalog";
 import { CLASS_BRANCHES } from "@/database/classes";
 import { FANTOMONS } from "@/database/fantomons";
 import type { ClassBranchSlug, PlayerLoadout, TierId } from "@/database/types";
+import { RpgItemFrame } from "@/frontend/components/ui/Badges";
 
 interface Props {
   classBranch: ClassBranchSlug;
@@ -92,43 +93,65 @@ export function LoadoutPicker({ classBranch, tier, value, onChange }: Props) {
         {/* 4 Techniques */}
         <div className="space-y-2">
           <div className="text-xs font-bold text-[var(--text-primary)]">4 Kỹ Thuật (Thứ tự 1 → 4)</div>
-          {[0, 1, 2, 3].map((idx) => (
-            <select
-              key={`tech-${idx}`}
-              aria-label={`Kỹ Thuật ô ${idx + 1}`}
-              value={value.techniques[idx] ?? ""}
-              onChange={(e) => updateTech(idx, e.target.value)}
-              className="sxs-input w-full px-2.5 py-1.5 text-xs"
-            >
-              <option value="">-- Ô {idx + 1}: Chưa chọn --</option>
-              {techniques.map((s) => (
-                <option key={s.slug} value={s.slug}>
-                  [{s.tier}] {s.nameVi} ({s.element})
-                </option>
-              ))}
-            </select>
-          ))}
+          {[0, 1, 2, 3].map((idx) => {
+            const selectedSkill = techniques.find((s) => s.slug === value.techniques[idx]);
+            return (
+              <div key={`tech-${idx}`} className="flex items-center gap-2">
+                <RpgItemFrame
+                  rarity={selectedSkill?.rarity ?? "R"}
+                  element={selectedSkill?.element}
+                  category="skills"
+                  slug={selectedSkill?.slug}
+                  size="sm"
+                />
+                <select
+                  aria-label={`Kỹ Thuật ô ${idx + 1}`}
+                  value={value.techniques[idx] ?? ""}
+                  onChange={(e) => updateTech(idx, e.target.value)}
+                  className="sxs-input w-full px-2.5 py-1.5 text-xs"
+                >
+                  <option value="">-- Ô {idx + 1}: Chưa chọn --</option>
+                  {techniques.map((s) => (
+                    <option key={s.slug} value={s.slug}>
+                      [{s.tier}] {s.nameVi} ({s.element})
+                    </option>
+                  ))}
+                </select>
+              </div>
+            );
+          })}
         </div>
 
         {/* 4 Arcana */}
         <div className="space-y-2">
           <div className="text-xs font-bold text-[var(--text-primary)]">4 Bí Thuật (Bị động)</div>
-          {[0, 1, 2, 3].map((idx) => (
-            <select
-              key={`arc-${idx}`}
-              aria-label={`Bí Thuật ô ${idx + 1}`}
-              value={value.arcana[idx] ?? ""}
-              onChange={(e) => updateArcana(idx, e.target.value)}
-              className="sxs-input w-full px-2.5 py-1.5 text-xs"
-            >
-              <option value="">-- Bí Thuật P{idx + 1}: Chưa chọn --</option>
-              {arcana.map((s) => (
-                <option key={s.slug} value={s.slug}>
-                  [{s.tier}] {s.nameVi}
-                </option>
-              ))}
-            </select>
-          ))}
+          {[0, 1, 2, 3].map((idx) => {
+            const selectedArcana = arcana.find((s) => s.slug === value.arcana[idx]);
+            return (
+              <div key={`arc-${idx}`} className="flex items-center gap-2">
+                <RpgItemFrame
+                  rarity={selectedArcana?.rarity ?? "R"}
+                  element={selectedArcana?.element}
+                  category="skills"
+                  slug={selectedArcana?.slug}
+                  size="sm"
+                />
+                <select
+                  aria-label={`Bí Thuật ô ${idx + 1}`}
+                  value={value.arcana[idx] ?? ""}
+                  onChange={(e) => updateArcana(idx, e.target.value)}
+                  className="sxs-input w-full px-2.5 py-1.5 text-xs"
+                >
+                  <option value="">-- Bí Thuật P{idx + 1}: Chưa chọn --</option>
+                  {arcana.map((s) => (
+                    <option key={s.slug} value={s.slug}>
+                      [{s.tier}] {s.nameVi}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            );
+          })}
         </div>
       </div>
 

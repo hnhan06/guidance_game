@@ -66,7 +66,18 @@ export function buildSearchIndex(): SearchDocument[] {
     }
   );
 
-  // Giftcodes
+  // Giftcodes summary + individual codes
+  docs.push({
+    id: "codes-hub-sea",
+    type: "faq",
+    typeLabel: "Giftcode",
+    title: "Kho Giftcode Sword x Staff SEA",
+    subtitle: "Tổng hợp Giftcode bản SEA (Facebook / Discord / Google)",
+    summary: "Danh sách mã quà tặng Sword x Staff SEA mới nhất và hướng dẫn nhập code Android/PC/iOS.",
+    href: "/database?tab=codes",
+    keywords: ["giftcode", "gift code", "code", "code sea", "ma qua tang", "sword x staff sea"],
+  });
+
   for (const code of GIFT_CODES) {
     const statusVi = code.status === "active" ? "Đang hoạt động" : "Hết hạn";
     docs.push({

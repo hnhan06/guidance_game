@@ -88,14 +88,14 @@ export function CodesPanel() {
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-primary-soft)] px-3 py-1 text-xs font-bold text-[var(--accent-primary)]">
               <Gift className="h-3.5 w-3.5" />
-              Kho Giftcode Sword x Staff
+              Kho Giftcode Sword x Staff SEA
             </div>
             <h2 className="mt-2 text-lg font-bold text-[var(--text-primary)] sm:text-xl">
-              Mã Quà Tặng Mới Nhất &amp; Đánh Dấu Đã Nhập
+              Mã Quà Tặng Bản SEA (Facebook / Google)
             </h2>
             <p className="mt-1 text-xs text-[var(--text-secondary)] sm:text-sm">
-              Bấm sao chép nhanh 1 chạm rồi tích{" "}
-              <strong className="text-[var(--text-primary)]">Đã dùng</strong> để tự động lưu trạng thái trên trình duyệt.
+              Tổng hợp code dành riêng cho <strong className="text-[var(--text-primary)]">bản SEA</strong> (không dùng code Global/CN). Bấm sao chép rồi tích{" "}
+              <strong className="text-[var(--text-primary)]">Đã dùng</strong> để lưu trên trình duyệt.
             </p>
           </div>
 

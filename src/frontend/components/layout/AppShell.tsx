@@ -15,6 +15,7 @@ import {
   Sparkles,
   Sun,
   Swords,
+  User,
 } from "lucide-react";
 import { useAppTheme } from "@/frontend/components/ui/ThemeProvider";
 import { MAIN_NAV_ITEMS } from "./nav-items";
@@ -29,7 +30,7 @@ const NAV_ICONS: Record<string, typeof Home> = {
   "/classes": Swords,
   "/database": BookOpen,
   "/qa": MessageSquareText,
-  "/agent": Bot,
+  "/agent": User,
 };
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -71,12 +72,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 SWORD <span className="text-[var(--accent-primary)]">x</span> STAFF
               </div>
               <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--text-secondary)]">
-                Wiki VN &amp; ML Optimizer
+                Wiki SEA &amp; Cá nhân
               </div>
             </div>
           </Link>
 
-          {/* 5 Always-Visible Nav Items */}
+          {/* 5 Icon-First Hover-Reveal Single-Line Nav Items */}
           <nav
             aria-label="Điều hướng chính"
             className="hidden lg:flex items-center gap-1.5"
@@ -91,15 +92,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   <Link
                     key={item.href}
                     href={item.href}
+                    aria-label={item.label}
+                    title={item.label}
                     aria-current={isActive ? "page" : undefined}
-                    className={`ml-1 inline-flex h-10 items-center gap-2 rounded-full px-4 text-sm font-bold text-white shadow-sm transition hover:opacity-95 ${
+                    className={`group ml-1 inline-flex h-10 items-center justify-center rounded-full px-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:px-4 focus-visible:px-4 ${
                       isActive
                         ? "bg-gradient-to-r from-[#173f88] to-[#1e4fa8] ring-2 ring-[var(--accent-gold)]"
                         : "bg-gradient-to-r from-[#1e4fa8] to-[#4a90e2]"
                     }`}
                   >
-                    <Sparkles className="h-4 w-4 text-[#f0cf73]" />
-                    <span>{item.label}</span>
+                    <User className="h-4 w-4 shrink-0 text-[#f0cf73]" />
+                    <span className="max-w-0 overflow-hidden whitespace-nowrap opacity-0 transition-all duration-200 group-hover:ml-2 group-hover:max-w-[140px] group-hover:opacity-100 group-focus-visible:ml-2 group-focus-visible:max-w-[140px] group-focus-visible:opacity-100">
+                      {item.label}
+                    </span>
                   </Link>
                 );
               }
@@ -108,15 +113,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-label={item.label}
+                  title={item.label}
                   aria-current={isActive ? "page" : undefined}
-                  className={`inline-flex h-10 items-center gap-2 rounded-full border px-3.5 text-sm font-semibold transition ${
+                  className={`group inline-flex h-10 items-center justify-center rounded-full border px-3 text-sm font-semibold transition-all duration-200 hover:px-3.5 focus-visible:px-3.5 ${
                     isActive
                       ? "border-[var(--accent-primary)]/40 bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]"
                       : "border-transparent text-[var(--text-secondary)] hover:border-[var(--border-subtle)] hover:bg-[var(--bg-elevated)] hover:text-[var(--text-primary)]"
                   }`}
                 >
                   <Icon className="h-4 w-4 shrink-0" />
-                  <span>{item.label}</span>
+                  <span className="max-w-0 overflow-hidden whitespace-nowrap opacity-0 transition-all duration-200 group-hover:ml-2 group-hover:max-w-[160px] group-hover:opacity-100 group-focus-visible:ml-2 group-focus-visible:max-w-[160px] group-focus-visible:opacity-100">
+                    {item.label}
+                  </span>
                 </Link>
               );
             })}
@@ -132,7 +141,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               className="inline-flex h-10 items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:border-[var(--accent-primary)] hover:text-[var(--text-primary)]"
             >
               <Search className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" />
-              <span className="hidden sm:inline">Tìm 870+ mục</span>
+              <span className="hidden sm:inline">Tìm kiếm</span>
               <kbd className="hidden rounded border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[11px] text-[var(--text-muted)] sm:inline">
                 Ctrl K
               </kbd>

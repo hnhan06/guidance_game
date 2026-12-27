@@ -82,6 +82,7 @@ export function EncyclopediaDetailView({
             rarity={entry.rarity ?? "R"}
             element={entry.element}
             category={entry.category}
+            slug={entry.slug}
             size="lg"
           />
           <div className="min-w-0 flex-1 space-y-2">

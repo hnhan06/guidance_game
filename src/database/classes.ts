@@ -194,7 +194,7 @@ export const CLASS_BRANCHES: ClassBranch[] = [
           { order: 4, nameVi: "Cháy Sáng", nameEn: "Radiant Sear", skillSlug: "chay-sang", reason: "Tháo Ảo Ảnh Hư Không khi có Kỵ Sĩ bảo kê để tối đa 4 ô Bí Thuật công." },
         ],
         rotationTip: "Khi đi cùng Kỵ Sĩ hoặc không bị chết sốc, tuyệt đối tháo Ảo Ảnh Hư Không (Void Bubble) để lắp đủ 4 Bí Thuật sát thương.",
-        statFocus: "Tinh Thông Nguyên Tố ≥ 100–150%, Chính Xác đủ không bị Chặn, SPD 1,1x–1,9x Boss.",
+        statFocus: "Tinh Thông Nguyên Tố ≥ 1.800 điểm (số phẳng), Chính Xác % đủ không bị Chặn, SPD 1,1x–1,9x Boss.",
       },
       {
         id: "sorc-t3-boss",
@@ -278,11 +278,11 @@ export const CLASS_BRANCHES: ClassBranch[] = [
     fantomonEndgame: "Nyxarchon (-30% Phòng Thủ Boss), Pandarial (-1 lượt hồi Kỹ Thuật) & Prismora (khuếch đại Nguyên Tố)",
     bossSkillTips: [
       "Khi đi cùng Kỵ Sĩ hoặc không bị chết sốc, tháo bỏ Ảo Ảnh Hư Không (Void Bubble) để lắp đủ 4 Bí Thuật sát thương.",
-      "Khi Tinh Thông Nguyên Tố vượt mốc 100–150%, thay Nguyên Tố Hòa Hợp bằng Bí Thuật Sấm Sét cho tổng DPS cao hơn.",
+      "Khi Tinh Thông Nguyên Tố vượt mốc 1.800–2.500 điểm phẳng, thay Nguyên Tố Hòa Hợp bằng Bí Thuật Sấm Sét cho tổng DPS cao hơn.",
       "Trước Yamata no Orochi Anh Hùng III (BaseMastery 51.000, Cơ Thể Nước 5×5), tráo bớt Tinh Thông sang Tấn Công % và kẹp kỹ năng hệ Gió (+20%).",
     ],
-    keyStatCheckLabel: "Tinh Thông Nguyên Tố & Chí Mạng",
-    keyStatTarget: "TT ≥ 100–150% đi map • Đổi sang ATK % khi đánh Orochi III+",
+    keyStatCheckLabel: "Tinh Thông Nguyên Tố & Chí Mạng %",
+    keyStatTarget: "TT ≥ 1.800–2.500 đi map • Đổi sang ATK khi đánh Orochi III+",
   },
   {
     slug: "sage",

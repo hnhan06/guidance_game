@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles, Swords, ShieldCheck } from "lucide-react";
 import { CLASS_BRANCHES } from "@/database/classes";
-import { ElementBadge, TierBadge } from "@/frontend/components/ui/Badges";
+import { ElementBadge, RpgItemFrame, TierBadge } from "@/frontend/components/ui/Badges";
 
 export const metadata = {
   title: "Hệ Phái & Cây Nghề T1–T4 | Sword x Staff Wiki",
@@ -48,13 +48,22 @@ export default function ClassesHubPage() {
                 </span>
               </div>
 
-              <div>
-                <h2 className="text-lg font-extrabold text-[var(--text-primary)] group-hover:text-[var(--accent-primary)]">
-                  {branch.nameVi}
-                </h2>
-                <p className="font-mono text-xs text-[var(--text-secondary)]">
-                  {branch.nameEn} • {branch.roleVi}
-                </p>
+              <div className="flex items-start gap-3">
+                <RpgItemFrame
+                  rarity="UR"
+                  element={branch.element}
+                  slug={branch.slug}
+                  size="lg"
+                  label={branch.nameVi}
+                />
+                <div>
+                  <h2 className="text-lg font-extrabold text-[var(--text-primary)] group-hover:text-[var(--accent-primary)]">
+                    {branch.nameVi}
+                  </h2>
+                  <p className="font-mono text-xs text-[var(--text-secondary)]">
+                    {branch.nameEn} • {branch.roleVi}
+                  </p>
+                </div>
               </div>
 
               <p className="text-xs leading-relaxed text-[var(--text-secondary)]">

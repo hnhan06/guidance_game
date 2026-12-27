@@ -7,31 +7,26 @@ import {
   Activity,
   AlertTriangle,
   Bot,
-  Check,
   CheckSquare,
   ChevronDown,
   ChevronUp,
-  CloudUpload,
   History,
-  Link2,
   RotateCcw,
   Save,
   Sparkles,
   Star,
   Swords,
   Trash2,
-  TrendingUp,
+  User,
 } from "lucide-react";
 import { CLASS_BRANCHES } from "@/database/classes";
 import { BOSS_BENCHMARKS } from "@/database/mechanics";
-import { SEED_TOP_SERVER_PROFILES } from "@/database/top-server-seed";
 import type {
   AgentSnapshot,
   ClassBranchSlug,
   PlayerLoadout,
   PowerAuditInput,
   SpendTier,
-  TopServerProfile,
 } from "@/database/types";
 import {
   appendSnapshot,
@@ -41,11 +36,10 @@ import {
 } from "@/extensions/agent-tracker";
 import { detectTierFromLevel, runMlPowerOptimization } from "@/extensions/ml-power-optimizer";
 import { analyzeCurrentPower, parseGameNumber } from "@/extensions/power-audit";
-import { decodeProfileShareParam, encodeProfileShareParam } from "@/extensions/share-codec";
 import { LoadoutPicker } from "@/frontend/components/agent/LoadoutPicker";
+import { OpponentComparePanel } from "@/frontend/components/agent/OpponentComparePanel";
 import { PrimostarCalculatorPanel } from "@/frontend/components/agent/PrimostarCalculatorPanel";
-import { RadarChart6Axis } from "@/frontend/components/agent/RadarChart6Axis";
-import { TopServerLeaderboard } from "@/frontend/components/agent/TopServerLeaderboard";
+import { ScreenshotStatUploader } from "@/frontend/components/agent/ScreenshotStatUploader";
 import { AccountThresholdsPanel } from "@/frontend/components/tools/AccountThresholdsPanel";
 import { DailyChecklistPanel } from "@/frontend/components/tools/DailyChecklistPanel";
 import { SpdAndTreasurePanel } from "@/frontend/components/tools/SpdAndTreasurePanel";
@@ -55,7 +49,7 @@ import { useLocalStorage } from "@/frontend/hooks/useLocalStorage";
 type AgentTab = "optimizer" | "primostar" | "snapshots" | "checklists";
 
 const AGENT_TABS: Array<{ id: AgentTab; label: string; icon: typeof Bot }> = [
-  { id: "optimizer", label: "Tối Ưu Sức Mạnh ML", icon: Bot },
+  { id: "optimizer", label: "Phân Tích Cá Nhân", icon: User },
   { id: "primostar", label: "Sao Nguyên Thủy", icon: Star },
   { id: "snapshots", label: "Lịch Sử Mốc", icon: History },
   { id: "checklists", label: "Ngưỡng & Checklist", icon: CheckSquare },
@@ -63,7 +57,6 @@ const AGENT_TABS: Array<{ id: AgentTab; label: string; icon: typeof Bot }> = [
 
 const PROFILE_STORAGE_KEY = "sxs_v1_power_audit";
 const SNAPSHOTS_STORAGE_KEY = "sxs_v2_agent_snapshots";
-const DEVICE_ID_STORAGE_KEY = "sxs_v3_device_id";
 const MAX_SNAPSHOTS = 30;
 
 const DEFAULT_AGENT_INPUT: PowerAuditInput = {
@@ -198,27 +191,10 @@ function resolveAgentTab(raw: string | null): AgentTab {
   return "optimizer";
 }
 
-function getOrCreateDeviceId(): string {
-  if (typeof window === "undefined") return "server-render-id";
-  try {
-    const existing = window.localStorage.getItem(DEVICE_ID_STORAGE_KEY);
-    if (existing && existing.length >= 8) return existing;
-    const generated =
-      typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
-        ? crypto.randomUUID()
-        : `sxs-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
-    window.localStorage.setItem(DEVICE_ID_STORAGE_KEY, generated);
-    return generated;
-  } catch {
-    return `sxs-ephemeral-${Date.now()}`;
-  }
-}
-
 export function AgentWorkspace() {
   const router = useRouter();
   const params = useSearchParams();
   const rawTab = params.get("tab");
-  const shareParam = params.get("p");
 
   const [activeTab, setActiveTab] = useState<AgentTab>(resolveAgentTab(rawTab));
   const [input, setInput] = useLocalStorage<PowerAuditInput>(
@@ -229,50 +205,13 @@ export function AgentWorkspace() {
     SNAPSHOTS_STORAGE_KEY,
     []
   );
-  const [cohort, setCohort] = useState<TopServerProfile[]>(SEED_TOP_SERVER_PROFILES);
-  const [cohortSource, setCohortSource] = useState<"supabase_hybrid" | "seed_fallback">(
-    "seed_fallback"
-  );
-  const [compareTargetId, setCompareTargetId] = useState<string | undefined>(undefined);
   const [fullSheetOpen, setFullSheetOpen] = useState(false);
   const [ruleDetailsOpen, setRuleDetailsOpen] = useState(false);
   const [snapshotNote, setSnapshotNote] = useState("");
-  const [copiedShare, setCopiedShare] = useState(false);
-  const [syncState, setSyncState] = useState<{
-    loading: boolean;
-    message?: string;
-    isError?: boolean;
-  }>({ loading: false });
 
   useEffect(() => {
     setActiveTab(resolveAgentTab(rawTab));
   }, [rawTab]);
-
-  // Hydrate shared profile URL ?p=...
-  useEffect(() => {
-    if (!shareParam) return;
-    setInput((prev) => decodeProfileShareParam(shareParam, prev));
-  }, [shareParam, setInput]);
-
-  // Fetch hybrid cohort on mount (gracefully keeps 80 seed profiles on error)
-  useEffect(() => {
-    let active = true;
-    fetch("/api/top-server")
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (!active || !data || !Array.isArray(data.profiles)) return;
-        setCohort(data.profiles);
-        if (data.source === "supabase_hybrid" || data.source === "seed_fallback") {
-          setCohortSource(data.source);
-        }
-      })
-      .catch(() => {
-        // Offline / seed fallback already active
-      });
-    return () => {
-      active = false;
-    };
-  }, []);
 
   const snapshots = useMemo(
     () => (Array.isArray(rawSnapshots) ? rawSnapshots : []),
@@ -286,16 +225,10 @@ export function AgentWorkspace() {
   );
   const mlReport = useMemo(
     () =>
-      runMlPowerOptimization(input, cohort, {
+      runMlPowerOptimization(input, undefined, {
         bossId: input.targetBossId,
-        compareTargetId,
       }),
-    [input, cohort, compareTargetId]
-  );
-
-  const selectedCompareProfile = useMemo(
-    () => cohort.find((p) => p.id === compareTargetId),
-    [cohort, compareTargetId]
+    [input]
   );
 
   const handleSelectTab = (tab: AgentTab) => {
@@ -308,70 +241,12 @@ export function AgentWorkspace() {
     setInput((prev) => ({ ...prev, [key]: val }));
   };
 
-  const handleCopyShareLink = async () => {
-    const encoded = encodeProfileShareParam(input);
-    const url = `${window.location.origin}/agent?p=${encoded}`;
-    try {
-      await navigator.clipboard.writeText(url);
-      setCopiedShare(true);
-      setTimeout(() => setCopiedShare(false), 2200);
-    } catch {
-      router.replace(`/agent?p=${encoded}`, { scroll: false });
-    }
-  };
-
   const handleSaveSnapshot = () => {
     const snap = createSnapshot(input, snapshotNote);
     setRawSnapshots((prev) =>
       appendSnapshot(Array.isArray(prev) ? prev : [], snap, MAX_SNAPSHOTS)
     );
     setSnapshotNote("");
-  };
-
-  const handleSyncTopServer = async () => {
-    setSyncState({ loading: true });
-    try {
-      const deviceToken = getOrCreateDeviceId();
-      const res = await fetch("/api/top-server", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          deviceToken,
-          characterName: (input.characterName || "ChiếnBinhVN").trim(),
-          serverTag: (input.serverTag || "S1").trim().toUpperCase(),
-          input,
-        }),
-      });
-      const json = await res.json();
-      if (!res.ok) {
-        const msg =
-          Array.isArray(json.errorsVi) && json.errorsVi.length > 0
-            ? json.errorsVi[0]
-            : json.error || "Không thể đồng bộ hồ sơ.";
-        setSyncState({ loading: false, isError: true, message: msg });
-        return;
-      }
-
-      if (json.profile) {
-        setCohort((prev) => {
-          const withoutDup = prev.filter((p) => p.id !== json.profile.id);
-          return [json.profile as TopServerProfile, ...withoutDup];
-        });
-      }
-      setSyncState({
-        loading: false,
-        isError: false,
-        message: json.persistedToCloud
-          ? "Đã đồng bộ hồ sơ lên Supabase Cộng đồng và cập nhật phân vị!"
-          : "Hồ sơ hợp lệ! Đã đối chiếu trên Seed Cohort (chưa bật Supabase Cloud).",
-      });
-    } catch {
-      setSyncState({
-        loading: false,
-        isError: true,
-        message: "Lỗi kết nối máy chủ khi đồng bộ Top Server.",
-      });
-    }
   };
 
   const latestSnap = snapshots[snapshots.length - 1];
@@ -396,15 +271,14 @@ export function AgentWorkspace() {
           <div>
             <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
               <Sparkles className="h-4 w-4 text-[var(--accent-gold)]" />
-              Physics-Informed Tabular ML • {mlReport.executionMs.toFixed(1)}ms
+              Hồ Sơ Cá Nhân • Sword x Staff SEA
             </div>
             <h1 className="mt-1 text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
-              Tối Ưu Sức Mạnh ML (Boss &amp; Top Server)
+              Cá Nhân — Phân Tích &amp; So Sánh 1-vs-1
             </h1>
             <p className="mt-1 text-xs text-[var(--text-secondary)] sm:text-sm">
-              Đo độ nhạy <code className="font-mono">ATK vs Tinh Thông</code> trước từng Thánh
-              Thú, phát hiện <strong>Lực Chiến Ảo</strong> bằng hồi quy Ridge và đọ{" "}
-              <strong>1-vs-1</strong> với Top Server.
+              Chụp ảnh thông số để điền nhanh, đo độ nhạy <code className="font-mono">ATK vs Tinh Thông</code>{" "}
+              trước từng Thánh Thú và đọ <strong>1-vs-1</strong> trực tiếp với ảnh chỉ số của người chơi khác.
             </p>
           </div>
           <Link
@@ -461,24 +335,6 @@ export function AgentWorkspace() {
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
-                  onClick={handleCopyShareLink}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-bold text-[var(--text-primary)] hover:border-[var(--accent-primary)]"
-                >
-                  {copiedShare ? (
-                    <>
-                      <Check className="h-3.5 w-3.5 text-emerald-500" />
-                      Đã chép Link!
-                    </>
-                  ) : (
-                    <>
-                      <Link2 className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
-                      Chia sẻ Link
-                    </>
-                  )}
-                </button>
-
-                <button
-                  type="button"
                   onClick={() => setInput(DEFAULT_AGENT_INPUT)}
                   className="inline-flex items-center gap-1 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-primary)]"
                 >
@@ -487,6 +343,18 @@ export function AgentWorkspace() {
                 </button>
               </div>
             </div>
+
+            {/* Screenshot OCR Auto-Fill */}
+            <ScreenshotStatUploader
+              title="Chụp / Tải ảnh thông số cá nhân để điền tự động"
+              subtitle="Hệ thống đọc bảng chỉ số trong game (hỗ trợ cả tiếng Việt & tiếng Anh bản SEA)"
+              onStatsExtracted={(extracted) =>
+                setInput((prev) => ({
+                  ...prev,
+                  ...extracted,
+                }))
+              }
+            />
 
             {/* Quick Mode (~10 Core Combat Fields + Identity + Target Boss) */}
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 text-xs">
@@ -781,6 +649,42 @@ export function AgentWorkspace() {
                       className="sxs-input w-full px-2.5 py-1.5 font-mono"
                     />
                   </label>
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-muted)]">Kháng Nguyên Tố</span>
+                    <input
+                      type="number"
+                      value={input.elementalResFlat ?? 0}
+                      onChange={(e) => setNumField("elementalResFlat", e.target.value)}
+                      className="sxs-input w-full px-2.5 py-1.5 font-mono"
+                    />
+                  </label>
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-muted)]">Kháng Vật Lý</span>
+                    <input
+                      type="number"
+                      value={input.physicalResFlat ?? 0}
+                      onChange={(e) => setNumField("physicalResFlat", e.target.value)}
+                      className="sxs-input w-full px-2.5 py-1.5 font-mono"
+                    />
+                  </label>
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-muted)]">Trúng Hiệu Quả</span>
+                    <input
+                      type="number"
+                      value={input.effectHitFlat ?? 0}
+                      onChange={(e) => setNumField("effectHitFlat", e.target.value)}
+                      className="sxs-input w-full px-2.5 py-1.5 font-mono"
+                    />
+                  </label>
+                  <label className="space-y-1">
+                    <span className="text-[var(--text-muted)]">Kháng Hiệu Quả</span>
+                    <input
+                      type="number"
+                      value={input.effectResFlat ?? 0}
+                      onChange={(e) => setNumField("effectResFlat", e.target.value)}
+                      className="sxs-input w-full px-2.5 py-1.5 font-mono"
+                    />
+                  </label>
                 </div>
               )}
             </div>
@@ -793,14 +697,14 @@ export function AgentWorkspace() {
               onChange={(next) => setInput((p) => ({ ...p, equippedLoadout: next }))}
             />
 
-            {/* Sync to Top Server + Save Snapshot Bar */}
+            {/* Character Identity + Save Snapshot Bar */}
             <div className="flex flex-col gap-3 border-t border-[var(--border-subtle)] pt-4 lg:flex-row lg:items-center lg:justify-between">
               <div className="flex flex-wrap items-center gap-2 text-xs">
                 <input
                   value={input.characterName ?? ""}
                   onChange={(e) => setInput((p) => ({ ...p, characterName: e.target.value }))}
-                  placeholder="Tên nhân vật (2–32 ký tự)"
-                  className="sxs-input w-44 px-3 py-2 font-semibold"
+                  placeholder="Tên nhân vật của bạn"
+                  className="sxs-input w-48 px-3 py-2 font-semibold"
                   aria-label="Tên nhân vật"
                 />
                 <input
@@ -810,15 +714,6 @@ export function AgentWorkspace() {
                   className="sxs-input w-24 px-3 py-2 font-mono font-bold uppercase"
                   aria-label="Mã Server"
                 />
-                <button
-                  type="button"
-                  disabled={syncState.loading}
-                  onClick={handleSyncTopServer}
-                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#1e4fa8] to-[#4a90e2] px-4 py-2 font-bold text-white shadow-sm hover:opacity-95 disabled:opacity-60"
-                >
-                  <CloudUpload className="h-4 w-4 text-[#f0cf73]" />
-                  {syncState.loading ? "Đang đồng bộ..." : "Đồng bộ & Đọ Top Server"}
-                </button>
               </div>
 
               <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -838,24 +733,11 @@ export function AgentWorkspace() {
                 </button>
               </div>
             </div>
-
-            {syncState.message && (
-              <div
-                className={`rounded-xl border p-3 text-xs font-semibold ${
-                  syncState.isError
-                    ? "border-red-500/40 bg-red-500/10 text-red-700 dark:text-red-300"
-                    : "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-                }`}
-              >
-                {syncState.message}
-              </div>
-            )}
           </section>
 
-          {/* DUAL ML DASHBOARD */}
+          {/* BOSS PHYSICS & MARGINAL SENSITIVITY + FAKE CP CHECK */}
           <div className="grid gap-6 lg:grid-cols-12 lg:items-start">
-            {/* LEFT: Boss Physics & Marginal Sensitivity */}
-            <section className="sxs-bento p-5 space-y-4 lg:col-span-6">
+            <section className="sxs-bento p-5 space-y-4 lg:col-span-7">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
@@ -939,40 +821,20 @@ export function AgentWorkspace() {
               </div>
             </section>
 
-            {/* RIGHT: Top Server ML Percentile, Fake-CP Ridge & 6-Axis Radar */}
-            <section className="sxs-bento p-5 space-y-4 lg:col-span-6">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
-                    <TrendingUp className="h-4 w-4" />
-                    2. Định Vị Top Server ML ({topServerEvaluation.cohortSize} hồ sơ)
-                  </div>
-                  <h2 className="mt-0.5 text-lg font-extrabold text-[var(--text-primary)]">
-                    {topServerEvaluation.rankTierLabelVi}
-                  </h2>
+            {/* RIGHT: Fake-CP Ridge Check & Top Recommendations */}
+            <section className="sxs-bento p-5 space-y-4 lg:col-span-5">
+              <div>
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
+                  <Activity className="h-4 w-4" />
+                  2. Chẩn Đoán Lực Chiến Ảo &amp; Tối Ưu Cá Nhân
                 </div>
-                <span className="rounded-full bg-[var(--accent-primary)] px-3 py-1 font-mono text-xs font-extrabold text-white tabular-nums">
-                  Vượt {topServerEvaluation.overallPercentile.toFixed(1)}% Server
-                </span>
-              </div>
-
-              {/* Efficiency + Peer Percentile */}
-              <div className="grid gap-3 sm:grid-cols-2 text-xs">
-                <div className="rounded-2xl bg-[var(--bg-muted)] p-3">
-                  <div className="text-[var(--text-muted)]">Hiệu suất Lực Chiến (Ridge ML)</div>
-                  <div className="mt-1 font-mono text-lg font-extrabold text-[var(--text-primary)] tabular-nums">
-                    {Math.round(topServerEvaluation.cpEfficiencyScore)}/100
-                    <span className="ml-2 text-xs font-semibold text-amber-600 dark:text-amber-300">
-                      (LC ảo ~{Math.round(topServerEvaluation.fakeCpRatioPct)}%)
-                    </span>
-                  </div>
-                </div>
-                <div className="rounded-2xl bg-[var(--bg-muted)] p-3">
-                  <div className="text-[var(--text-muted)]">Cùng hệ phái &amp; nhóm nạp</div>
-                  <div className="mt-1 font-mono text-lg font-extrabold text-[var(--accent-primary)] tabular-nums">
-                    P{topServerEvaluation.peerPercentile.toFixed(1)}
-                  </div>
-                </div>
+                <h2 className="mt-0.5 text-lg font-extrabold text-[var(--text-primary)]">
+                  Hiệu suất Lực Chiến: {Math.round(topServerEvaluation.cpEfficiencyScore)}/100
+                </h2>
+                <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
+                  Ước tính Lực Chiến Ảo ~{Math.round(topServerEvaluation.fakeCpRatioPct)}% so với
+                  sát thương thực tế trước Boss.
+                </p>
               </div>
 
               {/* Fake-CP Diagnoses */}
@@ -987,83 +849,32 @@ export function AgentWorkspace() {
                 </div>
               )}
 
-              {/* 1-vs-1 Diff Banner if selected */}
-              {topServerEvaluation.oneVsOneDiff && (
-                <div className="rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-3.5 text-xs space-y-2">
-                  <div className="flex items-center justify-between">
-                    <strong className="text-emerald-800 dark:text-emerald-200">
-                      Đang đọ 1-vs-1: {topServerEvaluation.oneVsOneDiff.targetProfile.characterName} (
-                      {topServerEvaluation.oneVsOneDiff.targetProfile.serverTag})
-                    </strong>
-                    <button
-                      type="button"
-                      onClick={() => setCompareTargetId(undefined)}
-                      className="text-[11px] font-bold underline"
-                    >
-                      Tắt đọ
-                    </button>
-                  </div>
-                  <div className="grid gap-1.5 sm:grid-cols-2">
-                    {topServerEvaluation.oneVsOneDiff.statDeltas.map((sd) => (
-                      <div key={sd.labelVi} className="rounded-lg bg-[var(--bg-surface)] px-2.5 py-1.5">
-                        <div className="font-bold">{sd.labelVi}</div>
-                        <div className="font-mono text-[11px] text-[var(--text-secondary)]">
-                          {sd.playerDisplay} vs {sd.targetDisplay}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  {topServerEvaluation.oneVsOneDiff.missingSkillsVi.length > 0 && (
-                    <div className="text-[11px] text-[var(--text-secondary)]">
-                      <strong>Chiêu bạn chưa lắp giống đối thủ:</strong>{" "}
-                      {topServerEvaluation.oneVsOneDiff.missingSkillsVi.join(", ")}
-                    </div>
-                  )}
+              <div className="space-y-2.5">
+                <div className="text-xs font-bold uppercase tracking-wide text-[var(--text-muted)]">
+                  Gợi ý nâng cấp hiệu quả nhất cho bạn
                 </div>
-              )}
-
-              <RadarChart6Axis
-                axes={topServerEvaluation.radarAxes}
-                targetLabel={selectedCompareProfile?.characterName}
-              />
+                {counterfactualUpgrades.slice(0, 4).map((up, idx) => (
+                  <div
+                    key={up.id}
+                    className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-muted)] p-3 text-xs space-y-1"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-bold text-[var(--text-primary)]">
+                        #{idx + 1}. {up.titleVi}
+                      </span>
+                      <span className="font-mono font-extrabold text-emerald-700 dark:text-emerald-300">
+                        +{up.projectedDpsGainPct.toFixed(1)}% DPS
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-[var(--text-secondary)]">{up.concreteActionVi}</p>
+                  </div>
+                ))}
+              </div>
             </section>
           </div>
 
-          {/* Counterfactual Top 5 Upgrades */}
-          <section className="sxs-card p-5 space-y-3">
-            <h2 className="text-base font-extrabold text-[var(--text-primary)]">
-              Top 5 Nâng Cấp Tăng Hạng Nhanh Nhất (Counterfactual ML)
-            </h2>
-            <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-              {counterfactualUpgrades.map((up, idx) => (
-                <div
-                  key={up.id}
-                  className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-muted)] p-4 text-xs space-y-1.5"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono font-extrabold text-[var(--accent-primary)]">
-                      #{idx + 1} • +{up.projectedDpsGainPct.toFixed(1)}% DPS
-                    </span>
-                    <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-bold text-emerald-700 dark:text-emerald-300">
-                      +{up.projectedPercentileJump.toFixed(1)} bậc %
-                    </span>
-                  </div>
-                  <div className="font-bold text-[var(--text-primary)]">{up.titleVi}</div>
-                  <p className="text-[var(--text-secondary)] leading-relaxed">
-                    {up.concreteActionVi}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* Top Server Public Leaderboard */}
-          <TopServerLeaderboard
-            profiles={cohort}
-            source={cohortSource}
-            selectedCompareId={compareTargetId}
-            onSelectCompare={setCompareTargetId}
-          />
+          {/* 1-vs-1 Opponent Screenshot Comparison & Catch-Up Plan */}
+          <OpponentComparePanel myInput={input} bossId={input.targetBossId} />
 
           {/* Collapsible Classic Rule Audit & Gacha Summary */}
           <section className="sxs-card p-5">

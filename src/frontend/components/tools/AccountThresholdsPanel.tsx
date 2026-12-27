@@ -15,6 +15,7 @@ const DEFAULT_THRESHOLDS: SixThresholdInput = {
   dawnium: 2800,
   fateFruits: 190,
   petCrystals: 48,
+  elementalMasteryFlat: 1850,
   elementalMasteryPct: 108,
   blockRatePct: 10,
   critRatePct: 35,
@@ -124,16 +125,20 @@ export function AccountThresholdsPanel() {
         </label>
         <label className="space-y-1 text-xs">
           <span className="text-slate-400">
-            {form.classBranch === "knight" ? "Tỷ Lệ Chặn (%)" : "Tinh Thông NT (%)"}
+            {form.classBranch === "knight" ? "Tỷ Lệ Chặn (%)" : "Tinh Thông NT (số phẳng)"}
           </span>
           <input
             type="number"
-            value={form.classBranch === "knight" ? form.blockRatePct : form.elementalMasteryPct}
+            value={
+              form.classBranch === "knight"
+                ? form.blockRatePct
+                : form.elementalMasteryFlat ?? 1850
+            }
             onChange={(e) =>
               setForm((p) =>
                 p.classBranch === "knight"
                   ? { ...p, blockRatePct: Number(e.target.value) || 0 }
-                  : { ...p, elementalMasteryPct: Number(e.target.value) || 0 }
+                  : { ...p, elementalMasteryFlat: Number(e.target.value) || 0 }
               )
             }
             className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-2 font-mono text-slate-100"
