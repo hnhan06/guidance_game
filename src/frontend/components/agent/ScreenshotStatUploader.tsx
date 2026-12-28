@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   ImagePlus,
   Loader2,
-  Sparkles,
   Trash2,
   X,
   Zap,
@@ -39,46 +38,6 @@ const SLOT_CONFIG: ReadonlyArray<{ id: OcrSlotId; label: string }> = [
   { id: "fantomon", label: "7. Fantomon" },
 ];
 
-async function compressImageToBase64(file: File): Promise<{ imageBase64: string; mimeType: string }> {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onerror = () => reject(new Error("Không thể đọc tệp ảnh."));
-    reader.onload = () => {
-      const dataUrl = String(reader.result || "");
-      const img = new Image();
-      img.onerror = () => reject(new Error("Tệp không phải hình ảnh hợp lệ."));
-      img.onload = () => {
-        const maxDim = 1600;
-        let { width, height } = img;
-        if (width > maxDim || height > maxDim) {
-          const ratio = Math.min(maxDim / width, maxDim / height);
-          width = Math.round(width * ratio);
-          height = Math.round(height * ratio);
-        }
-        const canvas = document.createElement("canvas");
-        canvas.width = width;
-        canvas.height = height;
-        const ctx = canvas.getContext("2d");
-        if (!ctx) {
-          resolve({
-            imageBase64: dataUrl.split(",")[1] || "",
-            mimeType: file.type || "image/jpeg",
-          });
-          return;
-        }
-        ctx.drawImage(img, 0, 0, width, height);
-        const compressed = canvas.toDataURL("image/jpeg", 0.85);
-        resolve({
-          imageBase64: compressed.split(",")[1] || "",
-          mimeType: "image/jpeg",
-        });
-      };
-      img.src = dataUrl;
-    };
-    reader.readAsDataURL(file);
-  });
-}
-
 export function ScreenshotStatUploader({
   title,
   subtitle,
@@ -94,7 +53,6 @@ export function ScreenshotStatUploader({
   const slotFilesRef = useRef(slotFiles);
   slotFilesRef.current = slotFiles;
 
-  const [aiLoading, setAiLoading] = useState(false);
   const [status, setStatus] = useState<{
     type: "success" | "error";
     message: string;
@@ -112,10 +70,11 @@ export function ScreenshotStatUploader({
 
   const filledSlotIds = OCR_SLOTS.filter((id) => Boolean(slotFiles[id]));
   const filledCount = filledSlotIds.length;
-  const busy = isScanning || aiLoading;
 
   const assignFiles = (files: File[], explicitSlot?: OcrSlotId) => {
-    const imageFiles = files.filter((f) => f.type.startsWith("image/") || /\.(png|jpe?g|webp)$/i.test(f.name));
+    const imageFiles = files.filter(
+      (f) => f.type.startsWith("image/") || /\.(png|jpe?g|webp)$/i.test(f.name)
+    );
     if (imageFiles.length === 0) return;
 
     setStatus(null);
@@ -195,7 +154,7 @@ export function ScreenshotStatUploader({
   };
 
   const handleQuickScan = async () => {
-    if (filledCount === 0 || busy) return;
+    if (filledCount === 0 || isScanning) return;
     setStatus(null);
 
     const inputMap: OcrSlotInputMap = {};
@@ -214,52 +173,8 @@ export function ScreenshotStatUploader({
     } catch {
       setStatus({
         type: "error",
-        message: "Không thể đọc ảnh cục bộ. Thử ảnh rõ hơn hoặc dùng Quét sâu bằng AI.",
+        message: "Không thể đọc ảnh. Vui lòng thử ảnh rõ nét hơn hoặc nhập tay bên dưới.",
       });
-    }
-  };
-
-  const handleAiScan = async () => {
-    if (filledCount === 0 || busy) return;
-    setAiLoading(true);
-    setStatus(null);
-
-    try {
-      const images = await Promise.all(
-        filledSlotIds.map((id) => compressImageToBase64(slotFiles[id]!.file))
-      );
-
-      const res = await fetch("/api/ocr-stats", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ images }),
-      });
-      const json = await res.json();
-
-      if (!res.ok || !json.ok) {
-        setStatus({
-          type: "error",
-          message: json.errorVi || "Không thể đọc thông số từ ảnh.",
-        });
-        return;
-      }
-
-      onStatsExtracted(json.stats as Partial<PowerAuditInput>);
-      const warningText =
-        Array.isArray(json.warningsVi) && json.warningsVi.length > 0
-          ? ` ${json.warningsVi[0]}`
-          : "";
-      setStatus({
-        type: "success",
-        message: `Đã nhận diện ${json.detectedFieldsCount} chỉ số từ ${filledCount} ảnh.${warningText}`,
-      });
-    } catch {
-      setStatus({
-        type: "error",
-        message: "Lỗi khi xử lý hoặc gửi ảnh lên máy chủ OCR.",
-      });
-    } finally {
-      setAiLoading(false);
     }
   };
 
@@ -271,7 +186,6 @@ export function ScreenshotStatUploader({
       tabIndex={0}
       className="rounded-2xl border border-dashed border-[var(--accent-primary)]/45 bg-[var(--accent-primary-soft)]/50 p-4 space-y-3 transition focus:outline-none focus:ring-2 focus:ring-[var(--accent-primary)]"
     >
-      {/* Hidden file inputs */}
       <input
         ref={multiInputRef}
         type="file"
@@ -300,7 +214,7 @@ export function ScreenshotStatUploader({
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-start gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-primary)] text-white shadow-sm">
-            {busy ? <Loader2 className="h-5 w-5 animate-spin" /> : <Camera className="h-5 w-5" />}
+            {isScanning ? <Loader2 className="h-5 w-5 animate-spin" /> : <Camera className="h-5 w-5" />}
           </div>
           <div>
             <div className="text-xs font-extrabold text-[var(--text-primary)]">{title}</div>
@@ -313,7 +227,7 @@ export function ScreenshotStatUploader({
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
-            disabled={busy}
+            disabled={isScanning}
             onClick={() => multiInputRef.current?.click()}
             className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] disabled:opacity-60"
           >
@@ -324,7 +238,7 @@ export function ScreenshotStatUploader({
           {filledCount > 0 && (
             <button
               type="button"
-              disabled={busy}
+              disabled={isScanning}
               onClick={clearAll}
               className="inline-flex items-center gap-1 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-red-500 disabled:opacity-60"
             >
@@ -346,12 +260,12 @@ export function ScreenshotStatUploader({
                 role="button"
                 tabIndex={0}
                 onClick={() => {
-                  if (busy) return;
+                  if (isScanning) return;
                   targetSlotRef.current = slot.id;
                   slotInputRef.current?.click();
                 }}
                 onKeyDown={(e) => {
-                  if ((e.key === "Enter" || e.key === " ") && !busy) {
+                  if ((e.key === "Enter" || e.key === " ") && !isScanning) {
                     e.preventDefault();
                     targetSlotRef.current = slot.id;
                     slotInputRef.current?.click();
@@ -416,7 +330,7 @@ export function ScreenshotStatUploader({
             </div>
             <button
               type="button"
-              disabled={busy}
+              disabled={isScanning}
               aria-label="Xóa ảnh"
               onClick={() => clearSlot("stats_top")}
               className="rounded-full p-1.5 text-[var(--text-muted)] hover:bg-[var(--bg-muted)] hover:text-red-500"
@@ -427,11 +341,11 @@ export function ScreenshotStatUploader({
         )
       )}
 
-      {/* Action Buttons */}
+      {/* Action Button */}
       <div className="flex flex-wrap items-center gap-2">
         <button
           type="button"
-          disabled={busy || filledCount === 0}
+          disabled={isScanning || filledCount === 0}
           onClick={() => void handleQuickScan()}
           className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-primary)] px-4 py-2 text-xs font-bold text-white shadow-sm transition hover:opacity-95 disabled:opacity-50"
         >
@@ -443,26 +357,7 @@ export function ScreenshotStatUploader({
           ) : (
             <>
               <Zap className="h-3.5 w-3.5" />
-              Quét nhanh
-            </>
-          )}
-        </button>
-
-        <button
-          type="button"
-          disabled={busy || filledCount === 0}
-          onClick={() => void handleAiScan()}
-          className="inline-flex items-center gap-1.5 rounded-full border border-[var(--accent-primary)]/40 bg-[var(--bg-surface)] px-4 py-2 text-xs font-bold text-[var(--accent-primary)] transition hover:border-[var(--accent-primary)] disabled:opacity-50"
-        >
-          {aiLoading ? (
-            <>
-              <Loader2 className="h-3.5 w-3.5 animate-spin" />
-              Đang quét bằng AI...
-            </>
-          ) : (
-            <>
-              <Sparkles className="h-3.5 w-3.5" />
-              Quét sâu bằng AI
+              Quét ảnh
             </>
           )}
         </button>

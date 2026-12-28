@@ -126,8 +126,8 @@ describe("Task 6 — Royal Cobalt & Gold design system", () => {
     expect(uploader).toContain("OCR_SLOTS");
     expect(uploader).toContain('"7-slot"');
     expect(uploader).toContain('"single"');
-    expect(uploader).toContain("Quét nhanh");
-    expect(uploader).toContain("Quét sâu bằng AI");
+    expect(uploader).toContain("Quét ảnh");
+    expect(uploader).not.toContain("Quét sâu bằng AI");
 
     const opponent = read("src/frontend/components/agent/OpponentComparePanel.tsx");
     expect(opponent).toContain('mode="single"');
