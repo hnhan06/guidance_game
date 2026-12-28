@@ -1,5 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
-import { extractStatsFromScreenshot } from "@/backend/ocr-stats-service";
+import {
+  extractStatsFromScreenshot,
+  type OcrImageInput,
+} from "@/backend/ocr-stats-service";
 
 export async function POST(req: NextRequest) {
   let body: unknown;
@@ -19,11 +22,16 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  const { imageBase64, mimeType } = body as Record<string, unknown>;
-  const result = await extractStatsFromScreenshot({
-    imageBase64: typeof imageBase64 === "string" ? imageBase64 : "",
-    mimeType: typeof mimeType === "string" ? mimeType : "",
-  });
+  const record = body as Record<string, unknown>;
+  const result =
+    record.images !== undefined
+      ? await extractStatsFromScreenshot({
+          images: record.images as OcrImageInput[],
+        })
+      : await extractStatsFromScreenshot({
+          imageBase64: typeof record.imageBase64 === "string" ? record.imageBase64 : "",
+          mimeType: typeof record.mimeType === "string" ? record.mimeType : "",
+        });
 
   if (!result.ok) {
     return NextResponse.json(result, { status: result.status });

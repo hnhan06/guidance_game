@@ -354,7 +354,7 @@ export function QaWorkspace() {
             Trung Tâm <span className="text-[var(--accent-primary)]">Hỏi–Đáp ML</span> &amp; Tra Cứu
           </h1>
           <p className="mt-1.5 text-sm text-[var(--text-secondary)]">
-            Trả lời tức thì từ kho tri thức Sword x Staff nội bộ (ONNX Semantic + BM25 Hybrid) — không cần API bên ngoài.
+            Trả lời tức thì từ kho tri thức Sword x Staff nội bộ.
           </p>
         </div>
 

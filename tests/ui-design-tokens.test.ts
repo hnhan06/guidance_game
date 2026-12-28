@@ -113,4 +113,23 @@ describe("Task 6 — Royal Cobalt & Gold design system", () => {
     expect(home).toContain("sxs-bento");
     expect(home).toContain("Cá Nhân");
   });
+
+  it("removes QUICK_PRESETS and clutter from AgentWorkspace and wires 7-slot/single OCR modes", () => {
+    const workspace = read("src/frontend/components/agent/AgentWorkspace.tsx");
+    expect(workspace).not.toContain("QUICK_PRESETS");
+    expect(workspace).not.toContain("Mẫu nhanh");
+    expect(workspace).not.toContain("Mở rộng Bảng Đầy Đủ");
+    expect(workspace).not.toContain("SEA");
+    expect(workspace).toContain('mode="7-slot"');
+
+    const uploader = read("src/frontend/components/agent/ScreenshotStatUploader.tsx");
+    expect(uploader).toContain("OCR_SLOTS");
+    expect(uploader).toContain('"7-slot"');
+    expect(uploader).toContain('"single"');
+    expect(uploader).toContain("Quét nhanh");
+    expect(uploader).toContain("Quét sâu bằng AI");
+
+    const opponent = read("src/frontend/components/agent/OpponentComparePanel.tsx");
+    expect(opponent).toContain('mode="single"');
+  });
 });

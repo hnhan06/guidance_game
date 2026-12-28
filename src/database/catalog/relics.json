@@ -16,7 +16,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Giác Ngộ Tuệ Căn (Enlightenment's Fruit) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giác Ngộ Tuệ Căn (Enlightenment's Fruit) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/giac-ngo-tue-can.webp"
   },
   {
     "slug": "sung-phon-vinh-vo-lo",
@@ -35,7 +36,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Sừng Phồn Vinh Vô Lo (Horn of Abundance) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp BUFF ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Sừng Phồn Vinh Vô Lo (Horn of Abundance) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp BUFF ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/sung-phon-vinh-vo-lo.webp"
   },
   {
     "slug": "binh-tham-lam",
@@ -54,7 +56,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Tham Lam (Avarice Jug) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Tham Lam (Avarice Jug) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-tham-lam.webp"
   },
   {
     "slug": "hop-tai-uong",
@@ -73,7 +76,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hộp Tai Ương (Blight Casket) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hộp Tai Ương (Blight Casket) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hop-tai-uong.webp"
   },
   {
     "slug": "cung-artermis",
@@ -92,7 +96,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cung Artermis (Lunar Pursuit Bow) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cung Artermis (Lunar Pursuit Bow) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cung-artermis.webp"
   },
   {
     "slug": "dan-cau-bao",
@@ -111,7 +116,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đàn Cầu Bão (Stormcaller's Lyre) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đàn Cầu Bão (Stormcaller's Lyre) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dan-cau-bao.webp"
   },
   {
     "slug": "chuoi-kiem-tien-nu",
@@ -130,7 +136,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chuôi Kiếm Tiên Nữ (Nymph's Sword Hilt) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tỷ Lệ Chí Mạng % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chuôi Kiếm Tiên Nữ (Nymph's Sword Hilt) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tỷ Lệ Chí Mạng % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chuoi-kiem-tien-nu.webp"
   },
   {
     "slug": "noi-thuy-sinh-phi-thuy",
@@ -149,7 +156,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nôi Thủy Sinh Phỉ Thúy (Aquaborn Cradle) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Kháng Chí Mạng % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nôi Thủy Sinh Phỉ Thúy (Aquaborn Cradle) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Kháng Chí Mạng % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/noi-thuy-sinh-phi-thuy.webp"
   },
   {
     "slug": "tinh-the-lua-tim-rong",
@@ -168,7 +176,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tinh Thể Lửa Tim Rồng (Dragonheart Inferno) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tinh Thể Lửa Tim Rồng (Dragonheart Inferno) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tinh-the-lua-tim-rong.webp"
   },
   {
     "slug": "hoa-lua-ma-dai",
@@ -187,7 +196,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hoa Lửa Ma Dại (Hellbloom Delusion) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tốc Độ (46 → 570436 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hoa Lửa Ma Dại (Hellbloom Delusion) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tốc Độ (46 → 570436 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoa-lua-ma-dai.webp"
   },
   {
     "slug": "nguon-luc-so-0",
@@ -206,7 +216,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nguồn Lực Số 0 (Prime Dynamo) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công (64 → 748696 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nguồn Lực Số 0 (Prime Dynamo) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công (64 → 748696 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nguon-luc-so-0.webp"
   },
   {
     "slug": "dinh-quang-minh",
@@ -225,7 +236,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đỉnh Quang Minh (Pinnacle Radiance) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp ST Chí Mạng % (7.5 → 30 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đỉnh Quang Minh (Pinnacle Radiance) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp ST Chí Mạng % (7.5 → 30 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dinh-quang-minh.webp"
   },
   {
     "slug": "dong-ho-bong-toi",
@@ -244,7 +256,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đồng Hồ Bóng Tối (Doomsday Chronometer) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (51 → 598956 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đồng Hồ Bóng Tối (Doomsday Chronometer) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (51 → 598956 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dong-ho-bong-toi.webp"
   },
   {
     "slug": "khoa-ma-co-than",
@@ -263,7 +276,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Khóa Ma Cơ Thần (Clockwork Arcanum) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Khóa Ma Cơ Thần (Clockwork Arcanum) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/khoa-ma-co-than.webp"
   },
   {
     "slug": "can-can-trat-tu",
@@ -282,7 +296,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cán Cân Trật Tự (Scales of Order) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cán Cân Trật Tự (Scales of Order) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/can-can-trat-tu.webp"
   },
   {
     "slug": "banh-xe-nguoc-gio-vinh-cuu",
@@ -301,7 +316,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bánh Xe Ngược Gió Vĩnh Cửu (Eternal Gale Wheel) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bánh Xe Ngược Gió Vĩnh Cửu (Eternal Gale Wheel) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/banh-xe-nguoc-gio-vinh-cuu.webp"
   },
   {
     "slug": "giot-suong-nguon-song",
@@ -320,7 +336,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Giọt Sương Nguồn Sống (Genesis Dew) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tỷ Lệ Chặn % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giọt Sương Nguồn Sống (Genesis Dew) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tỷ Lệ Chặn % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/giot-suong-nguon-song.webp"
   },
   {
     "slug": "quan-tai-sa-mac",
@@ -339,7 +356,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Quan Tài Sa Mạc (Sandfall Sarcophagus) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Quan Tài Sa Mạc (Sandfall Sarcophagus) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (64 → 748696 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/quan-tai-sa-mac.webp"
   },
   {
     "slug": "mat-lua-co-than",
@@ -358,7 +376,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mắt Lửa Cơ Thần (Ignis Oculus) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mắt Lửa Cơ Thần (Ignis Oculus) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mat-lua-co-than.webp"
   },
   {
     "slug": "ngai-vang-ruc-chay",
@@ -377,7 +396,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ngai Vàng Rực Cháy (Everburn Throne) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tấn Công (58 → 713044 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ngai Vàng Rực Cháy (Everburn Throne) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tấn Công (58 → 713044 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ngai-vang-ruc-chay.webp"
   },
   {
     "slug": "ke-giu-vang-than-luat",
@@ -396,7 +416,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Kệ Giữ Vàng Thần Luật (Divine Codex Vault) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Kệ Giữ Vàng Thần Luật (Divine Codex Vault) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ke-giu-vang-than-luat.webp"
   },
   {
     "slug": "guong-anh-sang-tam-thuoc",
@@ -415,7 +436,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Gương Ánh Sáng Tám Thước (Yata Luminary Mirror) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tốc Độ (51 → 598956 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Gương Ánh Sáng Tám Thước (Yata Luminary Mirror) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tốc Độ (51 → 598956 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/guong-anh-sang-tam-thuoc.webp"
   },
   {
     "slug": "ao-giap-tang-hon",
@@ -434,7 +456,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Áo Giáp Táng Hồn (Soulkeeper's Armor) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công (64 → 748696 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Áo Giáp Táng Hồn (Soulkeeper's Armor) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công (64 → 748696 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ao-giap-tang-hon.webp"
   },
   {
     "slug": "ben-hoang-tuyen",
@@ -453,7 +476,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bến Hoàng Tuyền (Yomi Fang) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bến Hoàng Tuyền (Yomi Fang) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ben-hoang-tuyen.webp"
   },
   {
     "slug": "tui-gio-di-do",
@@ -472,7 +496,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Túi Gió Dị Đô (Wind Pouch) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (64 → 748696 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Túi Gió Dị Đô (Wind Pouch) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (64 → 748696 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tui-gio-di-do.webp"
   },
   {
     "slug": "kiem-bao-troi",
@@ -491,7 +516,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Kiếm Bão Trời (Skywisp Blade) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (51 → 598956 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Kiếm Bão Trời (Skywisp Blade) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (51 → 598956 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/kiem-bao-troi.webp"
   },
   {
     "slug": "trai-tim-song-bien",
@@ -510,7 +536,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Trái Tim Sóng Biển (Maelstrom Core) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Kháng Chặn ST % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Trái Tim Sóng Biển (Maelstrom Core) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Kháng Chặn ST % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/trai-tim-song-bien.webp"
   },
   {
     "slug": "bua-rua-than-co-xua",
@@ -529,7 +556,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Rùa Thần Cổ Xưa (Elder Tortoise Charm) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Rùa Thần Cổ Xưa (Elder Tortoise Charm) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (318 → 3743492 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-rua-than-co-xua.webp"
   },
   {
     "slug": "that-kiem-viem-thien",
@@ -548,7 +576,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Thất Kiếm Viêm Thiên (Sunblade) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tấn Công % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Thất Kiếm Viêm Thiên (Sunblade) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tấn Công % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/that-kiem-viem-thien.webp"
   },
   {
     "slug": "an-luan-hoi-hoa-nguc",
@@ -567,7 +596,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ấn Luân Hồi Hỏa Ngục (Pyrocycle Sigil) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ấn Luân Hồi Hỏa Ngục (Pyrocycle Sigil) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/an-luan-hoi-hoa-nguc.webp"
   },
   {
     "slug": "tuong-meo-chieu-tai",
@@ -586,7 +616,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Tượng Mèo Chiêu Tài (Maneki Statue) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Vàng Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tượng Mèo Chiêu Tài (Maneki Statue) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Vàng Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tuong-meo-chieu-tai.webp"
   },
   {
     "slug": "cay-than-vang",
@@ -605,7 +636,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Cây Thần Vàng (Golden Divine Tree) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Gỗ Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cây Thần Vàng (Golden Divine Tree) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Gỗ Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cay-than-vang.webp"
   },
   {
     "slug": "tuong-than-may-man",
@@ -624,7 +656,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Tượng Thần May Mắn (Lucky Statue) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Thưởng Phó Bản Ngày % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tượng Thần May Mắn (Lucky Statue) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Thưởng Phó Bản Ngày % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tuong-than-may-man.webp"
   },
   {
     "slug": "ngoc-khoi-nguyen",
@@ -643,7 +676,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Ngọc Khởi Nguyên (Primal Gem) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Thưởng Ngọc % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ngọc Khởi Nguyên (Primal Gem) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Thưởng Ngọc % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ngoc-khoi-nguyen.webp"
   },
   {
     "slug": "may-do-bau-vat",
@@ -662,7 +696,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Máy Dò Báu Vật (Treasure Detector) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tỷ Lệ Thưởng Kho Báu % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Máy Dò Báu Vật (Treasure Detector) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tỷ Lệ Thưởng Kho Báu % (10 → 40 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/may-do-bau-vat.webp"
   },
   {
     "slug": "uoc-mo-vang-vong",
@@ -681,7 +716,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Ước Mơ Vang Vọng (Starwish Refrain) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ước Mơ Vang Vọng (Starwish Refrain) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/uoc-mo-vang-vong.webp"
   },
   {
     "slug": "may-tang-cuong-tin-hieu",
@@ -700,7 +736,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Máy Tăng Cường Tín Hiệu (Signal Booster) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Máy Tăng Cường Tín Hiệu (Signal Booster) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/may-tang-cuong-tin-hieu.webp"
   },
   {
     "slug": "nguyet-quang-bao-hap",
@@ -719,7 +756,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Nguyệt Quang Bảo Hạp (Moonlight Treasure Box) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nguyệt Quang Bảo Hạp (Moonlight Treasure Box) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nguyet-quang-bao-hap.webp"
   },
   {
     "slug": "vuong-mien-than-vuong",
@@ -738,7 +776,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Vương Miện Thần Vương (Divine King's Crown) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vương Miện Thần Vương (Divine King's Crown) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vuong-mien-than-vuong.webp"
   },
   {
     "slug": "dong-ho-cat-vo-tan",
@@ -757,7 +796,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Đồng Hồ Cát Vô Tận (Infinity Hourglass) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Cát Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đồng Hồ Cát Vô Tận (Infinity Hourglass) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Cát Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dong-ho-cat-vo-tan.webp"
   },
   {
     "slug": "binh-tinh-hoa",
@@ -776,7 +816,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bình Tinh Hoa (Quintessence Vial) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Tinh Hoa Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Tinh Hoa (Quintessence Vial) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Tinh Hoa Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-tinh-hoa.webp"
   },
   {
     "slug": "vuong-mien-gai-tim",
@@ -795,7 +836,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Vương Miện Gai Tím (Bauhinia Crown) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Kháng Chặn ST % (5 → 20 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vương Miện Gai Tím (Bauhinia Crown) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Kháng Chặn ST % (5 → 20 ở 6★) cùng +200 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vuong-mien-gai-tim.webp"
   },
   {
     "slug": "nuoc-thanh",
@@ -814,7 +856,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Nước Thánh (Sanctified Essence) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Quả Vận Mệnh Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nước Thánh (Sanctified Essence) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Quả Vận Mệnh Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nuoc-thanh.webp"
   },
   {
     "slug": "huong-dan-anh-hung",
@@ -833,7 +876,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Hướng Dẫn Anh Hùng (Hero's Handbook) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp EXP Phụ Bản % (5 → 20 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hướng Dẫn Anh Hùng (Hero's Handbook) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp EXP Phụ Bản % (5 → 20 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/huong-dan-anh-hung.webp"
   },
   {
     "slug": "tui-du-lich",
@@ -852,7 +896,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Túi Du Lịch (Travel Bag) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Thưởng Kho Báu % (10 → 23 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Túi Du Lịch (Travel Bag) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Thưởng Kho Báu % (10 → 23 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tui-du-lich.webp"
   },
   {
     "slug": "hoa-tay-co-vu",
@@ -871,7 +916,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Hoa Tay Cổ Vũ (Inspirational Poms) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hoa Tay Cổ Vũ (Inspirational Poms) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp HP % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoa-tay-co-vu.webp"
   },
   {
     "slug": "goc-cay-lau-doi",
@@ -890,7 +936,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Gốc Cây Lâu Đời (Eonwood Remnant) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Gỗ Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Gốc Cây Lâu Đời (Eonwood Remnant) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Gỗ Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/goc-cay-lau-doi.webp"
   },
   {
     "slug": "hop-qua-nguyen-lieu-ruc-ro",
@@ -909,7 +956,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Hộp Quà Nguyên Liệu Rực Rỡ (Flavor Bonanza) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Thức Ăn Pet Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hộp Quà Nguyên Liệu Rực Rỡ (Flavor Bonanza) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Thức Ăn Pet Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hop-qua-nguyen-lieu-ruc-ro.webp"
   },
   {
     "slug": "da-hien-triet",
@@ -928,7 +976,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Đá Hiền Triết (Philosopher's Stone) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Đá Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Hiền Triết (Philosopher's Stone) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Đá Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-hien-triet.webp"
   },
   {
     "slug": "nuoc-sinh-luc",
@@ -947,7 +996,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Nước Sinh Lực (Vitality Elixir) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Thể Lực Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nước Sinh Lực (Vitality Elixir) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Thể Lực Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nuoc-sinh-luc.webp"
   },
   {
     "slug": "khuc-ca-du-hanh-vu-tru",
@@ -966,7 +1016,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Khúc Ca Du Hành Vũ Trụ (Melodic Universe) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Khúc Ca Du Hành Vũ Trụ (Melodic Universe) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/khuc-ca-du-hanh-vu-tru.webp"
   },
   {
     "slug": "guong-dong-phu-tuyet",
@@ -985,7 +1036,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Gương Đồng Phủ Tuyết (Snowbound Mirror) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Gương Đồng Phủ Tuyết (Snowbound Mirror) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST % (2.5 → 10 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/guong-dong-phu-tuyet.webp"
   },
   {
     "slug": "vuong-mien-ngoc-bich",
@@ -1004,7 +1056,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Vương Miện Ngọc Bích (Blue Diamond Crown) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Tỷ Lệ Chặn % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vương Miện Ngọc Bích (Blue Diamond Crown) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Tỷ Lệ Chặn % (5 → 20 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vuong-mien-ngoc-bich.webp"
   },
   {
     "slug": "tieng-vang-chien-thang",
@@ -1023,7 +1076,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Tiếng Vang Chiến Thắng (Triumph Chime) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Tinh Hoa Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tiếng Vang Chiến Thắng (Triumph Chime) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Tinh Hoa Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tieng-vang-chien-thang.webp"
   },
   {
     "slug": "lo-luyen-co",
@@ -1042,7 +1096,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Lò Luyện Cổ (Primal Forge) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Đá Thô Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Lò Luyện Cổ (Primal Forge) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Đá Thô Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/lo-luyen-co.webp"
   },
   {
     "slug": "be-ren-than",
@@ -1061,7 +1116,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bệ Rèn Thần (Godsmith Anvil) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Trang Bị Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bệ Rèn Thần (Godsmith Anvil) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Trang Bị Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/be-ren-than.webp"
   },
   {
     "slug": "den-long-noi",
@@ -1080,7 +1136,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Đèn Lồng Nổi (Mistfall Lantern) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đèn Lồng Nổi (Mistfall Lantern) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/den-long-noi.webp"
   },
   {
     "slug": "bong-da-uoc-mo",
@@ -1099,7 +1156,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bóng Đá Ước Mơ (Blazing Dream Ball) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bóng Đá Ước Mơ (Blazing Dream Ball) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bong-da-uoc-mo.webp"
   },
   {
     "slug": "da-mach-dia",
@@ -1118,7 +1176,8 @@
       "Tích Lũy Tài Nguyên"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Đá Mạch Địa (Leyline Rock) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Đá Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Mạch Địa (Leyline Rock) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Đá Treo Máy % (10 → 40 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-mach-dia.webp"
   },
   {
     "slug": "gio-pha-phach",
@@ -1137,7 +1196,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Giỏ Phá Phách (Impish Basket) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tấn Công % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giỏ Phá Phách (Impish Basket) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tấn Công % (12.5 → 50 ở 6★) cùng +200 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/gio-pha-phach.webp"
   },
   {
     "slug": "nhan-hoan-my",
@@ -1156,7 +1216,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nhẫn Hoàn Mỹ (Flawless Band) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp HP % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nhẫn Hoàn Mỹ (Flawless Band) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp HP % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nhan-hoan-my.webp"
   },
   {
     "slug": "riu-vua-vang",
@@ -1175,7 +1236,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Rìu Vua Vàng (Golden Monarch's Axe) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tốc Độ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Rìu Vua Vàng (Golden Monarch's Axe) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tốc Độ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/riu-vua-vang.webp"
   },
   {
     "slug": "hoang-hau-tuyet-tran",
@@ -1194,7 +1256,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hoàng Hậu Tuyệt Trần (Exalted Queen) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp BUFF ST % (1.5 → 6 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hoàng Hậu Tuyệt Trần (Exalted Queen) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp BUFF ST % (1.5 → 6 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoang-hau-tuyet-tran.webp"
   },
   {
     "slug": "giao-xe-chop",
@@ -1213,7 +1276,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Giáo Xẻ Chớp (Thunderbolt Halberd) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Kháng ST % (1.5 → 6 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giáo Xẻ Chớp (Thunderbolt Halberd) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Kháng ST % (1.5 → 6 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/giao-xe-chop.webp"
   },
   {
     "slug": "chia-da-hac-dieu",
@@ -1232,7 +1296,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chìa Đá Hắc Diệu (Obsidian Key) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chìa Đá Hắc Diệu (Obsidian Key) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chia-da-hac-dieu.webp"
   },
   {
     "slug": "xuc-sac-dua-cot",
@@ -1251,7 +1316,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Xúc Sắc Đùa Cợt (Trickster's Dice) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Xúc Sắc Đùa Cợt (Trickster's Dice) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/xuc-sac-dua-cot.webp"
   },
   {
     "slug": "guong-trang-diem-man-dem",
@@ -1270,7 +1336,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Gương Trang Điểm Màn Đêm (Night's Vanity Mirror) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Gương Trang Điểm Màn Đêm (Night's Vanity Mirror) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/guong-trang-diem-man-dem.webp"
   },
   {
     "slug": "tuong-ac-quy-nho",
@@ -1289,7 +1356,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tượng Ác Quỷ Nhỏ (Imp's Statuette) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tượng Ác Quỷ Nhỏ (Imp's Statuette) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tuong-ac-quy-nho.webp"
   },
   {
     "slug": "mui-ten-bach-trung",
@@ -1308,7 +1376,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mũi Tên Bách Trúng (Truestrike Arrow) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công (35 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mũi Tên Bách Trúng (Truestrike Arrow) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công (35 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mui-ten-bach-trung.webp"
   },
   {
     "slug": "ang-tho-gio-ao",
@@ -1327,7 +1396,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Áng Thơ Gió Ảo (Windscape Reverie) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (35 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Áng Thơ Gió Ảo (Windscape Reverie) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (35 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ang-tho-gio-ao.webp"
   },
   {
     "slug": "bang-do-anh-hao-duoi-gio",
@@ -1346,7 +1416,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Băng Đô Anh Hào Đuổi Gió (Zephyr Headband) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp HP (173 → 2139136 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Băng Đô Anh Hào Đuổi Gió (Zephyr Headband) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp HP (173 → 2139136 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bang-do-anh-hao-duoi-gio.webp"
   },
   {
     "slug": "sao-thoi-gian",
@@ -1365,7 +1436,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Sáo Thời Gian (Chronoflute) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tốc Độ (28 → 342260 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Sáo Thời Gian (Chronoflute) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tốc Độ (28 → 342260 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/sao-thoi-gian.webp"
   },
   {
     "slug": "giap-tay-dong-nuoc-yen-a",
@@ -1384,7 +1456,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Giáp Tay Dòng Nước Yên Ả (Stillwater Vambrace) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giáp Tay Dòng Nước Yên Ả (Stillwater Vambrace) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/giap-tay-dong-nuoc-yen-a.webp"
   },
   {
     "slug": "tach-tra-hoang-hon",
@@ -1403,7 +1476,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tách Trà Hoàng Hôn (Twilight Teacup) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tách Trà Hoàng Hôn (Twilight Teacup) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tach-tra-hoang-hon.webp"
   },
   {
     "slug": "hoa-tai-song-ngu",
@@ -1422,7 +1496,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hoa Tai Song Ngư (Pisces Earrings) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hoa Tai Song Ngư (Pisces Earrings) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoa-tai-song-ngu.webp"
   },
   {
     "slug": "binh-luyen-kim-toa-huong",
@@ -1441,7 +1516,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Luyện Kim Tỏa Hương (Alchemist's Perfume) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Luyện Kim Tỏa Hương (Alchemist's Perfume) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-luyen-kim-toa-huong.webp"
   },
   {
     "slug": "day-lua-yeu-nhay-mua",
@@ -1460,7 +1536,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dây Lửa Yêu Nhảy Múa (Phantomfire Chain) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Trúng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dây Lửa Yêu Nhảy Múa (Phantomfire Chain) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Trúng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/day-lua-yeu-nhay-mua.webp"
   },
   {
     "slug": "tu-va-thieu-dot",
@@ -1479,7 +1556,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tù Và Thiêu Đốt (Wildfire Horn) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Kháng Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tù Và Thiêu Đốt (Wildfire Horn) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Kháng Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tu-va-thieu-dot.webp"
   },
   {
     "slug": "vong-tro-tan",
@@ -1498,7 +1576,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vòng Tro Tàn (Ashen Hoop) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tinh Thông Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vòng Tro Tàn (Ashen Hoop) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tinh Thông Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vong-tro-tan.webp"
   },
   {
     "slug": "mui-ten-anh-hung",
@@ -1517,7 +1596,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mũi Tên Anh Hùng (Burst Arrow) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Kháng Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mũi Tên Anh Hùng (Burst Arrow) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Kháng Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mui-ten-anh-hung.webp"
   },
   {
     "slug": "chung-nhan-dung-si-cay-thanh",
@@ -1536,7 +1616,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chứng Nhận Dũng Sĩ Cây Thánh (Hero's Arbor Emblem) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Chỉ Số Đặc Biệt Boss (10 → 40 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chứng Nhận Dũng Sĩ Cây Thánh (Hero's Arbor Emblem) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Chỉ Số Đặc Biệt Boss (10 → 40 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chung-nhan-dung-si-cay-thanh.webp"
   },
   {
     "slug": "vuong-mien-vo-han",
@@ -1555,7 +1636,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vương Miện Vô Hạn (Crown of Unbinding) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vương Miện Vô Hạn (Crown of Unbinding) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vuong-mien-vo-han.webp"
   },
   {
     "slug": "tui-uyen-bac",
@@ -1574,7 +1656,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Túi Uyên Bác (Omniscient Satchel) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Túi Uyên Bác (Omniscient Satchel) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tui-uyen-bac.webp"
   },
   {
     "slug": "gang-bach-kim-van-sao",
@@ -1593,7 +1676,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Găng Bạch Kim Vân Sao (Astral Gauntlets) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Găng Bạch Kim Vân Sao (Astral Gauntlets) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/gang-bach-kim-van-sao.webp"
   },
   {
     "slug": "chi-dan-anh-sang",
@@ -1612,7 +1696,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chỉ Dẫn Ánh Sáng (Luminous Edict) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chỉ Dẫn Ánh Sáng (Luminous Edict) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chi-dan-anh-sang.webp"
   },
   {
     "slug": "gach-vang-dien-ma",
@@ -1631,7 +1716,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Gạch Vàng Điện Ma (Pandemonium Ingot) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP (173 → 2139136 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Gạch Vàng Điện Ma (Pandemonium Ingot) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP (173 → 2139136 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/gach-vang-dien-ma.webp"
   },
   {
     "slug": "dong-ho-cat-ao",
@@ -1650,7 +1736,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đồng Hồ Cát Ảo (Phantom Hourglass) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (28 → 342260 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đồng Hồ Cát Ảo (Phantom Hourglass) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (28 → 342260 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dong-ho-cat-ao.webp"
   },
   {
     "slug": "roi-bi-van-vuc-sau",
@@ -1669,7 +1756,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Roi Bí Văn Vực Sâu (Abyssal Glyph Whip) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Roi Bí Văn Vực Sâu (Abyssal Glyph Whip) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/roi-bi-van-vuc-sau.webp"
   },
   {
     "slug": "guong-nhat-thuc",
@@ -1688,7 +1776,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Gương Nhật Thực (Eclipse Mirror) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Kháng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Gương Nhật Thực (Eclipse Mirror) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Kháng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/guong-nhat-thuc.webp"
   },
   {
     "slug": "co-van-menh",
@@ -1707,7 +1796,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cờ Vận Mệnh (Fate's Grand Banner) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cờ Vận Mệnh (Fate's Grand Banner) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/co-van-menh.webp"
   },
   {
     "slug": "huy-hieu-en-vuot-bao",
@@ -1726,7 +1816,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Huy Hiệu Én Vượt Bão (Stormswallow Medal) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Kháng Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Huy Hiệu Én Vượt Bão (Stormswallow Medal) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Kháng Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/huy-hieu-en-vuot-bao.webp"
   },
   {
     "slug": "giao-gio-bang-gia",
@@ -1745,7 +1836,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Giáo Gió Băng Giá (Frostbite Lance) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giáo Gió Băng Giá (Frostbite Lance) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/giao-gio-bang-gia.webp"
   },
   {
     "slug": "may-day-song-nhiet",
@@ -1764,7 +1856,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Máy Đẩy Sóng Nhiệt (Heat Propulsor) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Kháng Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Máy Đẩy Sóng Nhiệt (Heat Propulsor) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Kháng Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/may-day-song-nhiet.webp"
   },
   {
     "slug": "may-chieu-bong",
@@ -1783,7 +1876,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Máy Chiếu Bóng (Mirror of Reflections) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Máy Chiếu Bóng (Mirror of Reflections) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/may-chieu-bong.webp"
   },
   {
     "slug": "bua-thuy-dieu-cuong-vu",
@@ -1802,7 +1896,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Thủy Điểu Cuồng Vũ (Waterfowl Charm) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Kháng Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Thủy Điểu Cuồng Vũ (Waterfowl Charm) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Kháng Nguyên Tố (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-thuy-dieu-cuong-vu.webp"
   },
   {
     "slug": "binh-klein-bi-an",
@@ -1821,7 +1916,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Klein Bí Ẩn (Blue Enigma) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Trúng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Klein Bí Ẩn (Blue Enigma) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Trúng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-klein-bi-an.webp"
   },
   {
     "slug": "hop-ma-lam-lanh",
@@ -1840,7 +1936,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hộp Ma Làm Lạnh (Frost Casket) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Kháng Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hộp Ma Làm Lạnh (Frost Casket) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Kháng Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hop-ma-lam-lanh.webp"
   },
   {
     "slug": "cang-sao-vo",
@@ -1859,7 +1956,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Càng Sao Vỡ (Starcleaver) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tỷ Lệ Chí Mạng % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Càng Sao Vỡ (Starcleaver) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tỷ Lệ Chí Mạng % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cang-sao-vo.webp"
   },
   {
     "slug": "phien-da-loi-dat",
@@ -1878,7 +1976,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Phiến Đá Lõi Đất (Geocore Tablet) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Kháng Chí Mạng % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Phiến Đá Lõi Đất (Geocore Tablet) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Kháng Chí Mạng % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/phien-da-loi-dat.webp"
   },
   {
     "slug": "sung-phun-giap",
@@ -1897,7 +1996,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Súng Phun Giáp (Carapace Flamethrower) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Kháng Chặn ST % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Súng Phun Giáp (Carapace Flamethrower) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Kháng Chặn ST % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/sung-phun-giap.webp"
   },
   {
     "slug": "bua-ran-can-duoi",
@@ -1916,7 +2016,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Rắn Cắn Đuôi (Ouroboros Charm) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tỷ Lệ Chặn % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Rắn Cắn Đuôi (Ouroboros Charm) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tỷ Lệ Chặn % (3 → 12 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-ran-can-duoi.webp"
   },
   {
     "slug": "phien-da-xa-xua",
@@ -1935,7 +2036,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Phiến Đá Xa Xưa (Ancient Tablet) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Chỉ Số Đặc Biệt Boss (10 → 40 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Phiến Đá Xa Xưa (Ancient Tablet) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Chỉ Số Đặc Biệt Boss (10 → 40 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/phien-da-xa-xua.webp"
   },
   {
     "slug": "hon-set-tan-niem",
@@ -1954,7 +2056,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hồn Sét Tàn Niệm (Thunder Wraith) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tấn Công (35 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hồn Sét Tàn Niệm (Thunder Wraith) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tấn Công (35 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hon-set-tan-niem.webp"
   },
   {
     "slug": "chuong-ao-anh-troi-cao",
@@ -1973,7 +2076,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chuông Ảo Ảnh Trời Cao (Celestial Chime) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Phòng Thủ (35 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chuông Ảo Ảnh Trời Cao (Celestial Chime) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Phòng Thủ (35 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chuong-ao-anh-troi-cao.webp"
   },
   {
     "slug": "hop-nhac-tam-not-ao",
@@ -1992,7 +2096,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hộp Nhạc Tám Nốt Ảo (Mirage Musicbox) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Trúng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hộp Nhạc Tám Nốt Ảo (Mirage Musicbox) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Trúng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hop-nhac-tam-not-ao.webp"
   },
   {
     "slug": "da-dan-hon-binh-minh",
@@ -2011,7 +2116,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Dẫn Hồn Bình Minh (Dawnstone Beacon) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Kháng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Dẫn Hồn Bình Minh (Dawnstone Beacon) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Kháng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-dan-hon-binh-minh.webp"
   },
   {
     "slug": "cuon-tranh-bach-quy",
@@ -2030,7 +2136,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cuộn Tranh Bách Quỷ (Demon Scroll) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tinh Thông Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cuộn Tranh Bách Quỷ (Demon Scroll) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tinh Thông Vật Lý (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cuon-tranh-bach-quy.webp"
   },
   {
     "slug": "hoa-bi-ngan-u-minh",
@@ -2049,7 +2156,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hoa Bỉ Ngạn U Minh (Netherbloom) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Kháng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hoa Bỉ Ngạn U Minh (Netherbloom) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Kháng Hiệu Quả (28 → 427824 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoa-bi-ngan-u-minh.webp"
   },
   {
     "slug": "pha-le-u-am",
@@ -2068,7 +2176,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Pha Lê U Ám (Abyssal Obsidian) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Pha Lê U Ám (Abyssal Obsidian) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/pha-le-u-am.webp"
   },
   {
     "slug": "co-bong-toi",
@@ -2087,7 +2196,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cờ Bóng Tối (Shadow Banner) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Phòng Thủ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cờ Bóng Tối (Shadow Banner) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Phòng Thủ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/co-bong-toi.webp"
   },
   {
     "slug": "ten-exorcism",
@@ -2106,7 +2216,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tên Exorcism (Banebreaker Arrow) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tên Exorcism (Banebreaker Arrow) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ten-exorcism.webp"
   },
   {
     "slug": "luoi-dao-xoay-phong-ma",
@@ -2125,7 +2236,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Lưỡi Dao Xoáy Phong Ma (Cyclone Shuriken) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Lưỡi Dao Xoáy Phong Ma (Cyclone Shuriken) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/luoi-dao-xoay-phong-ma.webp"
   },
   {
     "slug": "gang-skyhawk",
@@ -2144,7 +2256,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Găng Skyhawk (Skyhawk Gauntlet) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Găng Skyhawk (Skyhawk Gauntlet) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/gang-skyhawk.webp"
   },
   {
     "slug": "quat-daitengu",
@@ -2163,7 +2276,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Quạt Daitengu (Tengu's Feather Fan) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Quạt Daitengu (Tengu's Feather Fan) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/quat-daitengu.webp"
   },
   {
     "slug": "luoi-dao-vua-ca-chep",
@@ -2182,7 +2296,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Lưỡi Dao Vua Cá Chép (Cascade Kingblade) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tấn Công % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Lưỡi Dao Vua Cá Chép (Cascade Kingblade) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tấn Công % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/luoi-dao-vua-ca-chep.webp"
   },
   {
     "slug": "truong-vang-ngu-nuoc",
@@ -2201,7 +2316,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Trượng Vàng Ngự Nước (Aqua Scepter) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Phòng Thủ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Trượng Vàng Ngự Nước (Aqua Scepter) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Phòng Thủ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/truong-vang-ngu-nuoc.webp"
   },
   {
     "slug": "ao-long-tien-linh",
@@ -2220,7 +2336,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Áo Lông Tiên Linh (Celestial Haori) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Áo Lông Tiên Linh (Celestial Haori) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ao-long-tien-linh.webp"
   },
   {
     "slug": "nuoc-linh-ngu-than",
@@ -2239,7 +2356,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nước Linh Ngự Thần (Kami's Elixir) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tốc Độ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nước Linh Ngự Thần (Kami's Elixir) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tốc Độ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nuoc-linh-ngu-than.webp"
   },
   {
     "slug": "ma-nao-do",
@@ -2258,7 +2376,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mã Não Đỏ (Crimson Agate) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mã Não Đỏ (Crimson Agate) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tấn Công (39 → 449216 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ma-nao-do.webp"
   },
   {
     "slug": "vay-ruc-lua",
@@ -2277,7 +2396,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vảy Rực Lửa (Scorching Scales) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vảy Rực Lửa (Scorching Scales) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Phòng Thủ (39 → 449216 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vay-ruc-lua.webp"
   },
   {
     "slug": "bay-cay-sung-phun-lua",
@@ -2296,7 +2416,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bảy Cây Súng Phun Lửa (Flame Spear) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bảy Cây Súng Phun Lửa (Flame Spear) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp HP (190 → 2246092 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bay-cay-sung-phun-lua.webp"
   },
   {
     "slug": "sung-hoa-boc-pha",
@@ -2315,7 +2436,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Súng Hỏa Bộc Phá (Scarlet Cannon) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Súng Hỏa Bộc Phá (Scarlet Cannon) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tốc Độ (31 → 359372 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/sung-hoa-boc-pha.webp"
   },
   {
     "slug": "bua-ngu-nuoc-nguon",
@@ -2334,7 +2456,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Ngự Nước Nguồn (Aquorigin Charm) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Chỉ Số Đặc Biệt Boss (10 → 40 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Ngự Nước Nguồn (Aquorigin Charm) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Chỉ Số Đặc Biệt Boss (10 → 40 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-ngu-nuoc-nguon.webp"
   },
   {
     "slug": "bua-kiem-than",
@@ -2353,7 +2476,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Kiếm Thần (Divine Blade Charm) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Kiếm Thần (Divine Blade Charm) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-kiem-than.webp"
   },
   {
     "slug": "bua-khien-than",
@@ -2372,7 +2496,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Khiên Thần (Divine Shield Charm) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Khiên Thần (Divine Shield Charm) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-khien-than.webp"
   },
   {
     "slug": "bup-be-merri",
@@ -2391,7 +2516,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Búp Bê Merri (Merri Doll) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tấn Công % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Búp Bê Merri (Merri Doll) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp Tấn Công % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bup-be-merri.webp"
   },
   {
     "slug": "bua-kiem-ma",
@@ -2409,7 +2535,8 @@
       "Guild War"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Kiếm Ma (Dark Blade Charm) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Kiếm Ma (Dark Blade Charm) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-kiem-ma.webp"
   },
   {
     "slug": "bua-giap-ma",
@@ -2427,7 +2554,8 @@
       "Guild War"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Giáp Ma (Dark Armor Charm) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Giáp Ma (Dark Armor Charm) là cổ vật hệ Bóng Tối tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-giap-ma.webp"
   },
   {
     "slug": "bua-sach-ma",
@@ -2445,7 +2573,8 @@
       "Guild War"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Sách Ma (Arcane Grimoire Charm) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Sách Ma (Arcane Grimoire Charm) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-sach-ma.webp"
   },
   {
     "slug": "bua-than-truong",
@@ -2464,7 +2593,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Thần Trượng (Divine Staff Charm) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Thần Trượng (Divine Staff Charm) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-than-truong.webp"
   },
   {
     "slug": "tui-gam-tuong-van",
@@ -2483,7 +2613,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Túi Gấm Tường Vân (Blessmist Pouch) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Túi Gấm Tường Vân (Blessmist Pouch) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tui-gam-tuong-van.webp"
   },
   {
     "slug": "hoa-mong-tuong",
@@ -2502,7 +2633,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Hoa Mộng Tưởng (Whimsical Bloom) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hoa Mộng Tưởng (Whimsical Bloom) là cổ vật hệ Gió tại Sự Kiện & Đặc Biệt, cung cấp Tốc Độ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoa-mong-tuong.webp"
   },
   {
     "slug": "bua-sach-than",
@@ -2521,7 +2653,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Sách Thần (Divine Codex Charm) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Sách Thần (Divine Codex Charm) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-sach-than.webp"
   },
   {
     "slug": "bua-giap-than",
@@ -2540,7 +2673,8 @@
       "Phó Bản Ác Mộng"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Giáp Thần (Celestial Armor Charm) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Giáp Thần (Celestial Armor Charm) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST Quái Vật % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-giap-than.webp"
   },
   {
     "slug": "bua-truong-phep",
@@ -2558,7 +2692,8 @@
       "Guild War"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Trượng Phép (Wand Charm) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Trượng Phép (Wand Charm) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Tăng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-truong-phep.webp"
   },
   {
     "slug": "bua-khien-ma",
@@ -2576,7 +2711,8 @@
       "Guild War"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bùa Khiên Ma (Ward Charm) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Khiên Ma (Ward Charm) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Kháng ST PvP % (4.8 → 19.2 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-khien-ma.webp"
   },
   {
     "slug": "bat-ngo-ngay-dong",
@@ -2595,7 +2731,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Bất Ngờ Ngày Đông (Winter Surprise) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Phòng Thủ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bất Ngờ Ngày Đông (Winter Surprise) là cổ vật hệ Lửa tại Sự Kiện & Đặc Biệt, cung cấp Phòng Thủ % (7.5 → 30 ở 6★) cùng +120 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bat-ngo-ngay-dong.webp"
   },
   {
     "slug": "bo-hung-than-bi",
@@ -2614,7 +2751,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bọ Hung Thần Bí (Mystic Scarab) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bọ Hung Thần Bí (Mystic Scarab) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bo-hung-than-bi.webp"
   },
   {
     "slug": "mu-nam-huynh-quang",
@@ -2633,7 +2771,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mũ Nấm Huỳnh Quang (Glowshroom Cap) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mũ Nấm Huỳnh Quang (Glowshroom Cap) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mu-nam-huynh-quang.webp"
   },
   {
     "slug": "cuon-tranh-binh-minh",
@@ -2652,7 +2791,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cuộn Tranh Bình Minh (Dawn's Scroll) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cuộn Tranh Bình Minh (Dawn's Scroll) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cuon-tranh-binh-minh.webp"
   },
   {
     "slug": "canh-buom-pha-le",
@@ -2671,7 +2811,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cánh Bướm Pha Lê (Prismwing) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cánh Bướm Pha Lê (Prismwing) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/canh-buom-pha-le.webp"
   },
   {
     "slug": "pha-le-mo-mong",
@@ -2690,7 +2831,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Pha Lê Mơ Mộng (Crystal of Phantasma) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tấn Công % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Pha Lê Mơ Mộng (Crystal of Phantasma) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tấn Công % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/pha-le-mo-mong.webp"
   },
   {
     "slug": "kim-bo-cap",
@@ -2709,7 +2851,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Kim Bọ Cạp (Scorpion Tail Brooch) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Kim Bọ Cạp (Scorpion Tail Brooch) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/kim-bo-cap.webp"
   },
   {
     "slug": "bit-mat-mang-nhen",
@@ -2728,7 +2871,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bịt Mắt Mạng Nhện (Spiderweb Eyepatch) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp HP % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bịt Mắt Mạng Nhện (Spiderweb Eyepatch) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp HP % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bit-mat-mang-nhen.webp"
   },
   {
     "slug": "vuong-mien-gai",
@@ -2747,7 +2891,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vương Miện Gai (Crown of Tendrils) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vương Miện Gai (Crown of Tendrils) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vuong-mien-gai.webp"
   },
   {
     "slug": "mong-vuot-san-cao",
@@ -2766,7 +2911,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Móng Vuốt Săn Cáo (Fox Hunter's Claw) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Móng Vuốt Săn Cáo (Fox Hunter's Claw) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mong-vuot-san-cao.webp"
   },
   {
     "slug": "na-thun-ke-luot-gio",
@@ -2785,7 +2931,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ná Thun Kẻ Lướt Gió (Windrunner's Sling) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ná Thun Kẻ Lướt Gió (Windrunner's Sling) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/na-thun-ke-luot-gio.webp"
   },
   {
     "slug": "sao-tieng-gio",
@@ -2804,7 +2951,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Sáo Tiếng Gió (Windwhisper's Flute) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Sáo Tiếng Gió (Windwhisper's Flute) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/sao-tieng-gio.webp"
   },
   {
     "slug": "coi-do-tham",
@@ -2823,7 +2971,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Còi Do Thám (Scout's Whistle) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Còi Do Thám (Scout's Whistle) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/coi-do-tham.webp"
   },
   {
     "slug": "binh-suong-may-man",
@@ -2842,7 +2991,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Sương May Mắn (Lucky Dewdrop Vial) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tốc Độ (18 → 228172 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Sương May Mắn (Lucky Dewdrop Vial) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tốc Độ (18 → 228172 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-suong-may-man.webp"
   },
   {
     "slug": "khan-nhen-to-nuoc",
@@ -2861,7 +3011,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Khăn Nhện Tơ Nước (Waterflow Veil) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Khăn Nhện Tơ Nước (Waterflow Veil) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/khan-nhen-to-nuoc.webp"
   },
   {
     "slug": "di-mao-tho-san",
@@ -2880,7 +3031,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Di Mạo Thợ Săn (Hunter's Requiem) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tinh Thông Vật Lý (18 → 285216 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Di Mạo Thợ Săn (Hunter's Requiem) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tinh Thông Vật Lý (18 → 285216 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/di-mao-tho-san.webp"
   },
   {
     "slug": "ong-tre-bong-bong",
@@ -2899,7 +3051,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ống Tre Bong Bóng (Bubble Tube) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Kháng Vật Lý (18 → 285216 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ống Tre Bong Bóng (Bubble Tube) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Kháng Vật Lý (18 → 285216 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ong-tre-bong-bong.webp"
   },
   {
     "slug": "duoc-nguoi-mua-lua",
@@ -2918,7 +3071,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đuốc Người Múa Lửa (Flame Dancer) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đuốc Người Múa Lửa (Flame Dancer) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/duoc-nguoi-mua-lua.webp"
   },
   {
     "slug": "that-lung-ran-lua-van",
@@ -2937,7 +3091,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Thắt Lưng Rắn Lửa Vằn (Fire Serpent Belt) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Thắt Lưng Rắn Lửa Vằn (Fire Serpent Belt) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/that-lung-ran-lua-van.webp"
   },
   {
     "slug": "boomerang-lua",
@@ -2956,7 +3111,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Boomerang Lửa (Spark Boomerang) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Boomerang Lửa (Spark Boomerang) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/boomerang-lua.webp"
   },
   {
     "slug": "hop-diem-ao-anh",
@@ -2975,7 +3131,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hộp Diêm Ảo Ảnh (Mirage Tinder Box) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hộp Diêm Ảo Ảnh (Mirage Tinder Box) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hop-diem-ao-anh.webp"
   },
   {
     "slug": "bo-chinh-nhiet-di-dong-i",
@@ -2994,7 +3151,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bộ Chỉnh Nhiệt Di Động I (Portable Air Temperature Controller I) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (18 → 228172 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bộ Chỉnh Nhiệt Di Động I (Portable Air Temperature Controller I) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (18 → 228172 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bo-chinh-nhiet-di-dong-i.webp"
   },
   {
     "slug": "may-do-vang",
@@ -3013,7 +3171,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Máy Dò Vàng (Gold Seeker) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Máy Dò Vàng (Gold Seeker) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/may-do-vang.webp"
   },
   {
     "slug": "den-long-nguoi-mu",
@@ -3032,7 +3191,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đèn Lồng Người Mù (Warm Lantern) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đèn Lồng Người Mù (Warm Lantern) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/den-long-nguoi-mu.webp"
   },
   {
     "slug": "bua-sam-set",
@@ -3051,7 +3211,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Búa Sấm Sét (Thunderbolt Maul) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp HP % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Búa Sấm Sét (Thunderbolt Maul) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp HP % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-sam-set.webp"
   },
   {
     "slug": "dan-khoi-sang",
@@ -3070,7 +3231,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đạn Khói Sáng (Luminbomb) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tốc Độ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đạn Khói Sáng (Luminbomb) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tốc Độ % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dan-khoi-sang.webp"
   },
   {
     "slug": "xieng-xich-luu-day",
@@ -3089,7 +3251,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Xiềng Xích Lưu Đày (Exile's Shackles) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Xiềng Xích Lưu Đày (Exile's Shackles) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/xieng-xich-luu-day.webp"
   },
   {
     "slug": "khoi-lap-rap-co-khi",
@@ -3108,7 +3271,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Khối Lắp Ráp Cơ Khí (Cogwork Blocks) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Khối Lắp Ráp Cơ Khí (Cogwork Blocks) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/khoi-lap-rap-co-khi.webp"
   },
   {
     "slug": "nguoi-roi-ma-luc",
@@ -3127,7 +3291,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Người Rối Ma Lực (Arcane Doll) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Người Rối Ma Lực (Arcane Doll) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nguoi-roi-ma-luc.webp"
   },
   {
     "slug": "xieng-xich-kiem-si-ma",
@@ -3146,7 +3311,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Xiềng Xích Kiếm Sĩ Ma (Spellblade Fetters) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Xiềng Xích Kiếm Sĩ Ma (Spellblade Fetters) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/xieng-xich-kiem-si-ma.webp"
   },
   {
     "slug": "dan-gio",
@@ -3165,7 +3331,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đạn Gió (Windrend Shell) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (18 → 228172 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đạn Gió (Windrend Shell) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (18 → 228172 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dan-gio.webp"
   },
   {
     "slug": "mui-ten-bay",
@@ -3184,7 +3351,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mũi Tên Bẫy (Mechanical Arrow) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mũi Tên Bẫy (Mechanical Arrow) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mui-ten-bay.webp"
   },
   {
     "slug": "ngoi-ong-khong-lo",
@@ -3203,7 +3371,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ngòi Ong Khổng Lồ (Megastinger) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (18 → 285216 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ngòi Ong Khổng Lồ (Megastinger) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tinh Thông Nguyên Tố (18 → 285216 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ngoi-ong-khong-lo.webp"
   },
   {
     "slug": "bua-thuc-tinh",
@@ -3222,7 +3391,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Búa Thức Tỉnh (Awakening Hammer) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Kháng Nguyên Tố (18 → 285216 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Búa Thức Tỉnh (Awakening Hammer) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Kháng Nguyên Tố (18 → 285216 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-thuc-tinh.webp"
   },
   {
     "slug": "vay-ca-rong-cat",
@@ -3241,7 +3411,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vảy Cá Rồng Cát (Dunescale) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vảy Cá Rồng Cát (Dunescale) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vay-ca-rong-cat.webp"
   },
   {
     "slug": "mo-hinh-thuyen-cat",
@@ -3260,7 +3431,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mô Hình Thuyền Cát (Sand Ship Model) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mô Hình Thuyền Cát (Sand Ship Model) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mo-hinh-thuyen-cat.webp"
   },
   {
     "slug": "nha-vo-trai",
@@ -3279,7 +3451,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nhà Vỏ Trai (Shellhaven) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nhà Vỏ Trai (Shellhaven) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nha-vo-trai.webp"
   },
   {
     "slug": "mu-sua-tri-tue",
@@ -3298,7 +3471,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mũ Sứa Trí Tuệ (Sage Jellyfish Helm) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mũ Sứa Trí Tuệ (Sage Jellyfish Helm) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mu-sua-tri-tue.webp"
   },
   {
     "slug": "cuoc-pha-nui",
@@ -3317,7 +3491,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cuốc Phá Núi (Quake Pick) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cuốc Phá Núi (Quake Pick) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cuoc-pha-nui.webp"
   },
   {
     "slug": "vuong-mien-pha-le-lua",
@@ -3336,7 +3511,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vương Miện Pha Lê Lửa (Pyrecrown) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vương Miện Pha Lê Lửa (Pyrecrown) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vuong-mien-pha-le-lua.webp"
   },
   {
     "slug": "vong-tron-hoa-tam",
@@ -3355,7 +3531,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vòng Tròn Hỏa Tâm (Ignic Loop) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vòng Tròn Hỏa Tâm (Ignic Loop) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vong-tron-hoa-tam.webp"
   },
   {
     "slug": "cua-lua",
@@ -3374,7 +3551,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cưa Lửa (Blade Saw) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cưa Lửa (Blade Saw) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cua-lua.webp"
   },
   {
     "slug": "ong-hawkeyes",
@@ -3393,7 +3571,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ống Hawkeyes (Hawkeye Spyglass) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ống Hawkeyes (Hawkeye Spyglass) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ong-hawkeyes.webp"
   },
   {
     "slug": "daruma",
@@ -3412,7 +3591,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Daruma (Daruma's Balance) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Daruma (Daruma's Balance) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/daruma.webp"
   },
   {
     "slug": "dau-tay-sam-set",
@@ -3431,7 +3611,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dấu Tay Sấm Sét (Thunderbolt Sigil) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dấu Tay Sấm Sét (Thunderbolt Sigil) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dau-tay-sam-set.webp"
   },
   {
     "slug": "kim-loai-linh-tuc",
@@ -3450,7 +3631,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Kim Loại Linh Túc (Spiritforge Alloy) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Kim Loại Linh Túc (Spiritforge Alloy) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/kim-loai-linh-tuc.webp"
   },
   {
     "slug": "so-quy-di",
@@ -3469,7 +3651,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Sổ Quỷ Dị (Tome of Oddities) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Sổ Quỷ Dị (Tome of Oddities) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/so-quy-di.webp"
   },
   {
     "slug": "da-ai-oan",
@@ -3488,7 +3671,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Ai Oán (Soulwail Stone) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Ai Oán (Soulwail Stone) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-ai-oan.webp"
   },
   {
     "slug": "mat-na-bat-nha",
@@ -3507,7 +3691,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mặt Nạ Bát Nhã (Oni Mask) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mặt Nạ Bát Nhã (Oni Mask) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mat-na-bat-nha.webp"
   },
   {
     "slug": "non-dem-trang",
@@ -3526,7 +3711,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nón Đêm Trăng (Moonlit Hat) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nón Đêm Trăng (Moonlit Hat) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/non-dem-trang.webp"
   },
   {
     "slug": "cung-te-le",
@@ -3545,7 +3731,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cung Tế Lễ (Ritual Catalpa Bow) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cung Tế Lễ (Ritual Catalpa Bow) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/cung-te-le.webp"
   },
   {
     "slug": "kiem-bao-gio",
@@ -3564,7 +3751,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Kiếm Bão Gió (Gale Shuriken) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Kiếm Bão Gió (Gale Shuriken) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/kiem-bao-gio.webp"
   },
   {
     "slug": "guoc-moc-luot-gio",
@@ -3583,7 +3771,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Guốc Mộc Lướt Gió (Windwalker's Geta) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Guốc Mộc Lướt Gió (Windwalker's Geta) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/guoc-moc-luot-gio.webp"
   },
   {
     "slug": "bua-linh-ngu-tien",
@@ -3602,7 +3791,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Linh Ngự Tiễn (Arrow Talisman) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Linh Ngự Tiễn (Arrow Talisman) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-linh-ngu-tien.webp"
   },
   {
     "slug": "vo-so-ky-uc",
@@ -3621,7 +3811,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vỏ Sò Ký Ức (Memory Shell) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vỏ Sò Ký Ức (Memory Shell) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vo-so-ky-uc.webp"
   },
   {
     "slug": "binh-than-tru-hoa",
@@ -3640,7 +3831,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Thần Trừ Họa (Hexbane Urn) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Thần Trừ Họa (Hexbane Urn) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Phòng Thủ (25 → 299476 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-than-tru-hoa.webp"
   },
   {
     "slug": "o-giay-linh-hon",
@@ -3659,7 +3851,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ô Giấy Linh Hồn (Tsukumogami Umbrella) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ô Giấy Linh Hồn (Tsukumogami Umbrella) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (127 → 1497396 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/o-giay-linh-hon.webp"
   },
   {
     "slug": "nhen-nuoc",
@@ -3678,7 +3871,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Nhện Nước (Water Strider) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Nhện Nước (Water Strider) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tốc Độ (20 → 239580 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nhen-nuoc.webp"
   },
   {
     "slug": "mat-na-nguoi-lua",
@@ -3697,7 +3891,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mặt Nạ Người Lửa (Flameman's Mask) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp BUFF ST % (1 → 4 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mặt Nạ Người Lửa (Flameman's Mask) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp BUFF ST % (1 → 4 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mat-na-nguoi-lua.webp"
   },
   {
     "slug": "den-ma-troi",
@@ -3716,7 +3911,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đèn Ma Trơi (Ghostfire Lantern) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Kháng ST % (1 → 4 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đèn Ma Trơi (Ghostfire Lantern) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Kháng ST % (1 → 4 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/den-ma-troi.webp"
   },
   {
     "slug": "bua-ngu-van-lua",
@@ -3735,7 +3931,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Ngự Vân Lửa (Flame Crest Charm) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Trúng Hiệu Quả (18 → 285216 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Ngự Vân Lửa (Flame Crest Charm) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Trúng Hiệu Quả (18 → 285216 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-ngu-van-lua.webp"
   },
   {
     "slug": "ba-ngon-nen",
@@ -3754,7 +3951,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ba Ngọn Nến (Triad Flame) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Kháng Hiệu Quả (18 → 285216 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ba Ngọn Nến (Triad Flame) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Kháng Hiệu Quả (18 → 285216 ở 6★) cùng +80 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ba-ngon-nen.webp"
   },
   {
     "slug": "sword-x-staff",
@@ -3773,7 +3971,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Sword x Staff (Sword x Staff) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp HP % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Sword x Staff (Sword x Staff) là cổ vật hệ Ánh Sáng tại Sự Kiện & Đặc Biệt, cung cấp HP % (5 → 20 ở 6★) cùng +80 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/sword-x-staff.webp"
   },
   {
     "slug": "con-roi-b-duck",
@@ -3792,7 +3991,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Con Rối B.Duck (DNTBDUCK-260730100001) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Con Rối B.Duck (DNTBDUCK-260730100001) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/con-roi-b-duck.webp"
   },
   {
     "slug": "ca-phe-cung-loai-dai-si",
@@ -3811,7 +4011,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Sự Kiện Giới Hạn / Shop Đổi Quà",
-    "summaryVi": "Cà Phê Cùng Loại Đại Sĩ (Cà Phê Cùng Loại Đại Sĩ) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cà Phê Cùng Loại Đại Sĩ (Cà Phê Cùng Loại Đại Sĩ) là cổ vật hệ Nước tại Sự Kiện & Đặc Biệt, cung cấp HP (115 → 1426092 ở 6★) cùng +80 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ca-phe-cung-loai-dai-si.webp"
   },
   {
     "slug": "vet-anh-sang",
@@ -3830,7 +4031,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vệt Ánh Sáng (Luminous Silhouette) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vệt Ánh Sáng (Luminous Silhouette) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vet-anh-sang.webp"
   },
   {
     "slug": "bo-rua-sao",
@@ -3849,7 +4051,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bọ Rùa Sao (Star Ladybug) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bọ Rùa Sao (Star Ladybug) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bo-rua-sao.webp"
   },
   {
     "slug": "day-chuyen-da-anh-sang",
@@ -3868,7 +4071,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dây Chuyền Đá Ánh Sáng (Lunaglow Pendant) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dây Chuyền Đá Ánh Sáng (Lunaglow Pendant) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/day-chuyen-da-anh-sang.webp"
   },
   {
     "slug": "thau-kinh-nha-tham-hiem",
@@ -3887,7 +4091,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Thấu Kính Nhà Thám Hiểm (Explorer's Lens) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Thấu Kính Nhà Thám Hiểm (Explorer's Lens) là cổ vật hệ Ánh Sáng tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/thau-kinh-nha-tham-hiem.webp"
   },
   {
     "slug": "rang-nanh-yeu-tinh",
@@ -3906,7 +4111,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Răng Nanh Yêu Tinh (Goblin's Fang) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Răng Nanh Yêu Tinh (Goblin's Fang) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/rang-nanh-yeu-tinh.webp"
   },
   {
     "slug": "toc-gia-yeu-tinh",
@@ -3925,7 +4131,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tóc Giả Yêu Tinh (Goblin's Wig) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tóc Giả Yêu Tinh (Goblin's Wig) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/toc-gia-yeu-tinh.webp"
   },
   {
     "slug": "giap-xuong-yeu-tinh",
@@ -3944,7 +4151,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Giáp Xương Yêu Tinh (Goblin Bone Armor) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Giáp Xương Yêu Tinh (Goblin Bone Armor) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/giap-xuong-yeu-tinh.webp"
   },
   {
     "slug": "rau-yeu-tinh",
@@ -3963,7 +4171,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Râu Yêu Tinh (Goblin's Whiskers) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Râu Yêu Tinh (Goblin's Whiskers) là cổ vật hệ Bóng Tối tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/rau-yeu-tinh.webp"
   },
   {
     "slug": "qua-trung-phat",
@@ -3982,7 +4191,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Quả Trừng Phạt (Fruit of Retribution) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Quả Trừng Phạt (Fruit of Retribution) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/qua-trung-phat.webp"
   },
   {
     "slug": "lang-nghe-gio-thoi",
@@ -4001,7 +4211,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Lắng Nghe Gió Thổi (Whispers of the Wind) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Lắng Nghe Gió Thổi (Whispers of the Wind) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/lang-nghe-gio-thoi.webp"
   },
   {
     "slug": "vong-hoa-hoa-binh",
@@ -4020,7 +4231,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vòng Hoa Hòa Bình (Wreath of Peace) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vòng Hoa Hòa Bình (Wreath of Peace) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vong-hoa-hoa-binh.webp"
   },
   {
     "slug": "coi-xay-gio-nhe",
@@ -4039,7 +4251,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cối Xay Gió-Nhẹ (Leaf Windmill) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cối Xay Gió-Nhẹ (Leaf Windmill) là cổ vật hệ Gió tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/coi-xay-gio-nhe.webp"
   },
   {
     "slug": "chuoi-ngoc-trai",
@@ -4058,7 +4271,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chuỗi Ngọc Trai (Pearl Bracelet) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chuỗi Ngọc Trai (Pearl Bracelet) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chuoi-ngoc-trai.webp"
   },
   {
     "slug": "da-van-nuoc",
@@ -4077,7 +4291,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Vân Nước (Ripple Stone) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Vân Nước (Ripple Stone) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-van-nuoc.webp"
   },
   {
     "slug": "binh-choi-dat",
@@ -4096,7 +4311,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Chôi Dạt (Drifting Bottle) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Chôi Dạt (Drifting Bottle) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-choi-dat.webp"
   },
   {
     "slug": "la-pha-le",
@@ -4115,7 +4331,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Lá Pha Lê (Crystal Leaf) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Lá Pha Lê (Crystal Leaf) là cổ vật hệ Nước tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/la-pha-le.webp"
   },
   {
     "slug": "dau-lua-bun",
@@ -4134,7 +4351,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dấu Lửa Bùn (Muddy Wax Seal) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dấu Lửa Bùn (Muddy Wax Seal) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dau-lua-bun.webp"
   },
   {
     "slug": "hat-de-nuong",
@@ -4153,7 +4371,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hạt Dẻ Nướng (Charstnut) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hạt Dẻ Nướng (Charstnut) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hat-de-nuong.webp"
   },
   {
     "slug": "but-long-chim-lua",
@@ -4172,7 +4391,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bút Lông Chim Lửa (Firebird Quill) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bút Lông Chim Lửa (Firebird Quill) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/but-long-chim-lua.webp"
   },
   {
     "slug": "da-lua-la",
@@ -4191,7 +4411,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rừng Đại Ngàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Lửa Lạ (Mystic Firestone) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Lửa Lạ (Mystic Firestone) là cổ vật hệ Lửa tại Rừng Đại Ngàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-lua-la.webp"
   },
   {
     "slug": "den-da-phat-sang",
@@ -4210,7 +4431,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đèn Đá Phát Sáng (Lunaglow Beacon) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đèn Đá Phát Sáng (Lunaglow Beacon) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/den-da-phat-sang.webp"
   },
   {
     "slug": "day-chuyen-kim-nguu-lon",
@@ -4229,7 +4451,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dây Chuyền Kim Ngưu Lớn (Golden Ox Necklace) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dây Chuyền Kim Ngưu Lớn (Golden Ox Necklace) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/day-chuyen-kim-nguu-lon.webp"
   },
   {
     "slug": "but-long-anh-sao",
@@ -4248,7 +4471,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bút Lông Ánh Sao (Starlight Quill) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bút Lông Ánh Sao (Starlight Quill) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/but-long-anh-sao.webp"
   },
   {
     "slug": "bong-ma-anh-sang",
@@ -4267,7 +4491,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bóng Ma Ánh Sáng (Radiant Orb) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bóng Ma Ánh Sáng (Radiant Orb) là cổ vật hệ Ánh Sáng tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bong-ma-anh-sang.webp"
   },
   {
     "slug": "may-mo-khoa-am-kim",
@@ -4286,7 +4511,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Máy Mở Khóa Ám Kim (Dark Gold Lockpick) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Máy Mở Khóa Ám Kim (Dark Gold Lockpick) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/may-mo-khoa-am-kim.webp"
   },
   {
     "slug": "khoan-ma-co-giap",
@@ -4305,7 +4531,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Khoan Ma Cơ Giáp (Mecha Wraith Drill) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Khoan Ma Cơ Giáp (Mecha Wraith Drill) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/khoan-ma-co-giap.webp"
   },
   {
     "slug": "banh-xe-ma-nang",
@@ -4324,7 +4551,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bánh Xe Ma Năng (Runic Wheel) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bánh Xe Ma Năng (Runic Wheel) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/banh-xe-ma-nang.webp"
   },
   {
     "slug": "canh-tay-gay-da",
@@ -4343,7 +4571,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cánh Tay Gãy Đá (Golem's Broken Arm) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cánh Tay Gãy Đá (Golem's Broken Arm) là cổ vật hệ Bóng Tối tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/canh-tay-gay-da.webp"
   },
   {
     "slug": "la-bao-tap",
@@ -4362,7 +4591,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Lá Bão Táp (Storm Leaf) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Lá Bão Táp (Storm Leaf) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/la-bao-tap.webp"
   },
   {
     "slug": "dong-ho-du-hanh",
@@ -4381,7 +4611,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đồng Hồ Du Hành (Traveler's Timepiece) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đồng Hồ Du Hành (Traveler's Timepiece) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dong-ho-du-hanh.webp"
   },
   {
     "slug": "dao-khac-phong-ma",
@@ -4400,7 +4631,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dao Khắc Phong Ma (Windemon Graver) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dao Khắc Phong Ma (Windemon Graver) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dao-khac-phong-ma.webp"
   },
   {
     "slug": "canh-truc-phong",
@@ -4419,7 +4651,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cánh Trục Phong (Windchaser's Wings) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cánh Trục Phong (Windchaser's Wings) là cổ vật hệ Gió tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/canh-truc-phong.webp"
   },
   {
     "slug": "binh-nuoc-bac-quy",
@@ -4438,7 +4671,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bình Nước Bạc Quý (Mithril Flask) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bình Nước Bạc Quý (Mithril Flask) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/binh-nuoc-bac-quy.webp"
   },
   {
     "slug": "vo-cua-nuoc-nong-co",
@@ -4457,7 +4691,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vỏ Cua Nước Nóng Cổ (Hot Spring Crab Shell) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vỏ Cua Nước Nóng Cổ (Hot Spring Crab Shell) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/vo-cua-nuoc-nong-co.webp"
   },
   {
     "slug": "oc-xoan-pha-le",
@@ -4476,7 +4711,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ốc Xoắn Pha Lê (Crystal Spiral Conch) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ốc Xoắn Pha Lê (Crystal Spiral Conch) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/oc-xoan-pha-le.webp"
   },
   {
     "slug": "ve-thong-hanh-oc-dao",
@@ -4495,7 +4731,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Vé Thông Hành Ốc Đảo (Oasis Pass) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Vé Thông Hành Ốc Đảo (Oasis Pass) là cổ vật hệ Nước tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ve-thong-hanh-oc-dao.webp"
   },
   {
     "slug": "nui-lua-hung-huc",
@@ -4514,7 +4751,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Núi Lửa Hừng Hực (Searing Volcano) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Núi Lửa Hừng Hực (Searing Volcano) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nui-lua-hung-huc.webp"
   },
   {
     "slug": "dan-cam-lang",
@@ -4533,7 +4771,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đạn Câm Lặng (Silence Bullet) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đạn Câm Lặng (Silence Bullet) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dan-cam-lang.webp"
   },
   {
     "slug": "hoa-thach-thu-co",
@@ -4552,7 +4791,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hóa Thạch Thú Cổ (Ancient Beast Fossil) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hóa Thạch Thú Cổ (Ancient Beast Fossil) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hoa-thach-thu-co.webp"
   },
   {
     "slug": "banh-rang-tan-vo",
@@ -4571,7 +4811,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Rặng Núi Tro Tàn hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bánh Răng Tan Vỡ (Shattered Gear) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bánh Răng Tan Vỡ (Shattered Gear) là cổ vật hệ Lửa tại Rặng Núi Tro Tàn, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/banh-rang-tan-vo.webp"
   },
   {
     "slug": "hu-tiet-kiem",
@@ -4590,7 +4831,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hũ Tiết Kiệm (Wealth Hoard) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hũ Tiết Kiệm (Wealth Hoard) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/hu-tiet-kiem.webp"
   },
   {
     "slug": "nguoi-giay-duoi-ta",
@@ -4609,7 +4851,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Người Giấy Đuổi Tà (Paper Puppet) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Người Giấy Đuổi Tà (Paper Puppet) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/nguoi-giay-duoi-ta.webp"
   },
   {
     "slug": "trong-tinh-anh",
@@ -4628,7 +4871,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Trống Tinh Anh (Master's Drum) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Trống Tinh Anh (Master's Drum) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/trong-tinh-anh.webp"
   },
   {
     "slug": "da-anh-dem",
@@ -4647,7 +4891,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Ánh Đêm (Lunaglow Stone) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Ánh Đêm (Lunaglow Stone) là cổ vật hệ Ánh Sáng tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Ánh Sáng (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-anh-dem.webp"
   },
   {
     "slug": "mat-na-vui-ve",
@@ -4666,7 +4911,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Mặt Nạ Vui Vẻ (Noh Mask) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Mặt Nạ Vui Vẻ (Noh Mask) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/mat-na-vui-ve.webp"
   },
   {
     "slug": "su-do-qua-den",
@@ -4685,7 +4931,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Sứ Đồ Quạ Đen (Raven Feather) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Sứ Đồ Quạ Đen (Raven Feather) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/su-do-qua-den.webp"
   },
   {
     "slug": "liem-khoa-ri-set",
@@ -4704,7 +4951,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Liềm Khóa Rỉ Sét (Rusted Chainblade) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Liềm Khóa Rỉ Sét (Rusted Chainblade) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/liem-khoa-ri-set.webp"
   },
   {
     "slug": "bua-ret",
@@ -4723,7 +4971,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Rết (Centipede Charm) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Rết (Centipede Charm) là cổ vật hệ Bóng Tối tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Bóng Tối (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-ret.webp"
   },
   {
     "slug": "dao-gam-tia-chop",
@@ -4742,7 +4991,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Dao Găm Tia Chớp (Flashing Kunai) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Dao Găm Tia Chớp (Flashing Kunai) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/dao-gam-tia-chop.webp"
   },
   {
     "slug": "khan-goi-do",
@@ -4761,7 +5011,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Khăn Gói Đồ (Bathhouse Cloth) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Khăn Gói Đồ (Bathhouse Cloth) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/khan-goi-do.webp"
   },
   {
     "slug": "coi-xay-gio-giay",
@@ -4780,7 +5031,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Cối Xay Gió-Giấy (Pinwheel) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Cối Xay Gió-Giấy (Pinwheel) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/coi-xay-gio-giay.webp"
   },
   {
     "slug": "chuon-chuon-tre",
@@ -4799,7 +5051,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Chuồn Chuồn Tre (Bamboo Dragonfly) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Chuồn Chuồn Tre (Bamboo Dragonfly) là cổ vật hệ Gió tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Gió (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/chuon-chuon-tre.webp"
   },
   {
     "slug": "tui-tien-giay-guong",
@@ -4818,7 +5071,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Túi Tiền Giấy Gương (Aqua Purse) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Túi Tiền Giấy Gương (Aqua Purse) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tui-tien-giay-guong.webp"
   },
   {
     "slug": "huou-dan-nuoc",
@@ -4837,7 +5091,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Hươu Dẫn Nước (Shishi Odoshi) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Hươu Dẫn Nước (Shishi Odoshi) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/huou-dan-nuoc.webp"
   },
   {
     "slug": "tu-cau",
@@ -4856,7 +5111,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Tú Cầu (Embroidered Ball) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Tú Cầu (Embroidered Ball) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/tu-cau.webp"
   },
   {
     "slug": "da-mai",
@@ -4875,7 +5131,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Mài (Whetstone) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Mài (Whetstone) là cổ vật hệ Nước tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Nước (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-mai.webp"
   },
   {
     "slug": "bua-no-lua",
@@ -4894,7 +5151,8 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Bùa Nổ Lửa (Explosive Charm) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Bùa Nổ Lửa (Explosive Charm) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tấn Công (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/bua-no-lua.webp"
   },
   {
     "slug": "quat-hoa-lua",
@@ -4913,7 +5171,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Quạt Hoa Lửa (Firework Fan) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Quạt Hoa Lửa (Firework Fan) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Phòng Thủ (12 → 142608 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/quat-hoa-lua.webp"
   },
   {
     "slug": "ong-phao-hoa",
@@ -4932,7 +5191,8 @@
       "Kỵ Sĩ Vệ Binh"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Ống Pháo Hoa (Firework Tube) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Ống Pháo Hoa (Firework Tube) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp HP (58 → 713044 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/ong-phao-hoa.webp"
   },
   {
     "slug": "da-danh-lua",
@@ -4951,6 +5211,7 @@
       "Đấu Trường PvP"
     ],
     "obtainSourceVi": "Quay Cổ Vật Vùng Đầm Lầy hoặc Ghép Mảnh Cổ Vật",
-    "summaryVi": "Đá Đánh Lửa (Flint Stone) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày)."
+    "summaryVi": "Đá Đánh Lửa (Flint Stone) là cổ vật hệ Lửa tại Vùng Đầm Lầy, cung cấp Tốc Độ (9 → 114084 ở 6★) cùng +40 Hòa Hợp Lửa (+20% khi đặt ô Trưng Bày).",
+    "iconUrl": "/images/game/relics/da-danh-lua.webp"
   }
 ]

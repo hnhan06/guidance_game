@@ -1,6 +1,16 @@
 import type { ClassBranchSlug, PowerAuditInput } from "@/database/types";
+import { CATALOG_SKILLS } from "@/database/catalog/index";
+import { FANTOMONS } from "@/database/fantomons";
+import {
+  matchFantomonFromOcrText,
+  matchSkillsFromOcrText,
+  normalizeForMatch,
+} from "@/extensions/local-ocr-parser";
 
 export const MAX_OCR_IMAGE_BYTES = 3_500_000;
+export const MAX_OCR_IMAGES = 7;
+
+const OPENROUTER_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
 const ALLOWED_MIME_TYPES = new Set(["image/png", "image/jpeg", "image/webp"]);
 const VALID_CLASS_BRANCHES = new Set<ClassBranchSlug>([
   "sorcerer",
@@ -10,9 +20,15 @@ const VALID_CLASS_BRANCHES = new Set<ClassBranchSlug>([
 ]);
 const DEFAULT_DEADLINE_MS = 22_000;
 
-export interface OcrStatsRequest {
+export interface OcrImageInput {
   imageBase64: string;
   mimeType: string;
+}
+
+export interface OcrStatsRequest {
+  images?: OcrImageInput[];
+  imageBase64?: string;
+  mimeType?: string;
 }
 
 export type OcrStatsResult =
@@ -60,6 +76,43 @@ export function validateOcrImagePayload(
   return { ok: true, base64: stripped, mimeType: mimeType.toLowerCase() };
 }
 
+export function validateOcrImagesPayload(
+  req: OcrStatsRequest
+):
+  | { ok: true; images: Array<{ base64: string; mimeType: string }> }
+  | { ok: false; errorVi: string } {
+  if (req.images !== undefined) {
+    if (!Array.isArray(req.images) || req.images.length === 0) {
+      return { ok: false, errorVi: "Cần ít nhất 1 ảnh để quét chỉ số." };
+    }
+    if (req.images.length > MAX_OCR_IMAGES) {
+      return {
+        ok: false,
+        errorVi: `Chỉ hỗ trợ tối đa ${MAX_OCR_IMAGES} ảnh mỗi lần quét.`,
+      };
+    }
+
+    const validated: Array<{ base64: string; mimeType: string }> = [];
+    for (const item of req.images) {
+      if (!item || typeof item !== "object") {
+        return { ok: false, errorVi: "Dữ liệu ảnh trong danh sách không hợp lệ." };
+      }
+      const single = validateOcrImagePayload(item.imageBase64, item.mimeType);
+      if (!single.ok) return single;
+      validated.push({ base64: single.base64, mimeType: single.mimeType });
+    }
+    return { ok: true, images: validated };
+  }
+
+  if (req.imageBase64 !== undefined || req.mimeType !== undefined) {
+    const single = validateOcrImagePayload(req.imageBase64, req.mimeType);
+    if (!single.ok) return single;
+    return { ok: true, images: [{ base64: single.base64, mimeType: single.mimeType }] };
+  }
+
+  return { ok: false, errorVi: "Thiếu dữ liệu ảnh để quét." };
+}
+
 function parseSanitizedNumber(raw: unknown, min = 0, max = 500_000_000): number | undefined {
   if (typeof raw === "number") {
     if (!Number.isFinite(raw)) return undefined;
@@ -100,6 +153,60 @@ function normalizeClassBranch(raw: unknown): ClassBranchSlug | undefined {
     return "knight";
   }
   return undefined;
+}
+
+function resolveSkillSlugs(
+  rawItems: unknown,
+  slotType: "technique" | "arcana",
+  classBranch?: ClassBranchSlug
+): string[] {
+  if (!Array.isArray(rawItems)) return [];
+  const resolved: string[] = [];
+  const seen = new Set<string>();
+
+  for (const item of rawItems) {
+    if (typeof item !== "string" || !item.trim()) continue;
+    const trimmed = item.trim();
+    const norm = normalizeForMatch(trimmed);
+
+    const exact = CATALOG_SKILLS.find(
+      (s) =>
+        s.slotType === slotType &&
+        (!classBranch || s.classBranch === classBranch) &&
+        (s.slug.toLowerCase() === trimmed.toLowerCase() || normalizeForMatch(s.slug) === norm)
+    );
+
+    if (exact) {
+      if (!seen.has(exact.slug)) {
+        seen.add(exact.slug);
+        resolved.push(exact.slug);
+      }
+      continue;
+    }
+
+    const fuzzy = matchSkillsFromOcrText(trimmed, slotType, classBranch, 1);
+    for (const slug of fuzzy) {
+      if (!seen.has(slug)) {
+        seen.add(slug);
+        resolved.push(slug);
+      }
+    }
+  }
+
+  return resolved.slice(0, 4);
+}
+
+function resolveFantomonId(rawFantomon: unknown): string | undefined {
+  if (typeof rawFantomon !== "string" || !rawFantomon.trim()) return undefined;
+  const trimmed = rawFantomon.trim();
+  const norm = normalizeForMatch(trimmed);
+
+  const exact = FANTOMONS.find(
+    (f) => f.id.toLowerCase() === trimmed.toLowerCase() || normalizeForMatch(f.id) === norm
+  );
+  if (exact) return exact.id;
+
+  return matchFantomonFromOcrText(trimmed);
 }
 
 export function sanitizeExtractedStatsJson(rawObj: unknown): {
@@ -151,12 +258,15 @@ export function sanitizeExtractedStatsJson(rawObj: unknown): {
   const pctSpecs: Array<[keyof PowerAuditInput, number, number]> = [
     ["critRatePct", 0, 200],
     ["critDmgPct", 0, 600],
+    ["critResPct", 0, 200],
     ["accuracyPct", 0, 200],
     ["blockRatePct", 0, 250],
+    ["blockDmgResPct", 0, 250],
     ["buffDmgPct", 0, 400],
     ["dmgResPct", 0, 150],
     ["healBuffPct", 0, 400],
     ["monsterDmgPct", 0, 400],
+    ["monsterDmgResPct", 0, 150],
   ];
 
   for (const [key, min, max] of pctSpecs) {
@@ -166,7 +276,32 @@ export function sanitizeExtractedStatsJson(rawObj: unknown): {
     }
   }
 
-  const detectedFieldsCount = Object.keys(stats).length;
+  const loadoutRaw =
+    r.equippedLoadout && typeof r.equippedLoadout === "object" && !Array.isArray(r.equippedLoadout)
+      ? (r.equippedLoadout as Record<string, unknown>)
+      : r;
+
+  const techniques = resolveSkillSlugs(loadoutRaw.techniques, "technique", branch);
+  const arcana = resolveSkillSlugs(loadoutRaw.arcana, "arcana", branch);
+  const mainFantomonId = resolveFantomonId(
+    loadoutRaw.mainFantomonId ?? loadoutRaw.mainFantomon
+  );
+
+  if (techniques.length > 0 || arcana.length > 0 || mainFantomonId) {
+    stats.equippedLoadout = {
+      techniques,
+      arcana,
+      ...(mainFantomonId ? { mainFantomonId } : {}),
+    };
+  }
+
+  const scalarKeysCount = Object.keys(stats).filter(
+    (k) => k !== "equippedLoadout" && stats[k as keyof PowerAuditInput] !== undefined
+  ).length;
+  const loadoutCount =
+    techniques.length + arcana.length + (mainFantomonId ? 1 : 0);
+  const detectedFieldsCount = scalarKeysCount + loadoutCount;
+
   if (detectedFieldsCount === 0) {
     warningsVi.push("Không tìm thấy chỉ số nhân vật rõ ràng trong ảnh.");
   } else if (detectedFieldsCount < 4) {
@@ -177,22 +312,36 @@ export function sanitizeExtractedStatsJson(rawObj: unknown): {
 }
 
 const OCR_SYSTEM_PROMPT = `You are a game screenshot stat extractor for the RPG "Sword x Staff" (Vietnamese / English SEA UI).
-Extract character stats from the provided screenshot and return ONLY valid JSON (no markdown fences, no commentary).
+Extract character stats and equipped loadout from the provided 1-7 screenshots and return ONLY valid JSON (no markdown fences, no commentary).
 IMPORTANT UNIT RULES:
 - Flat stats (no %): level, combatPower (Lực Chiến / CP / Power), atkFlat (Tấn Công / ATK), defFlat (Phòng Thủ / DEF), hpFlat (Sinh Lực / HP), playerSpd (Tốc Độ / SPD), elementalMasteryFlat (Tinh Thông Nguyên Tố / Elemental Mastery), physicalMasteryFlat (Tinh Thông Vật Lý / Physical Mastery), elementalResFlat (Kháng Nguyên Tố / Elem RES), physicalResFlat (Kháng Vật Lý / Phys RES), effectHitFlat (Trúng Hiệu Quả / Effect Hit), effectResFlat (Kháng Hiệu Quả / Effect RES), harmonyLight, harmonyDark, harmonyFire, harmonyWater, harmonyWind.
-- Percentage stats (%): critRatePct (Tỷ Lệ Chí Mạng / Crit Rate), critDmgPct (ST Chí Mạng / Crit DMG), accuracyPct (Chính Xác / Accuracy), blockRatePct (Tỷ Lệ Chặn / Block Rate), buffDmgPct (BUFF ST / DMG Bonus), dmgResPct (Kháng ST / DMG RES), healBuffPct (BUFF Trị Liệu / Heal Bonus), monsterDmgPct (ST Quái / Monster DMG).
+- Percentage stats (%): critRatePct (Tỷ Lệ Chí Mạng / Crit Rate), critDmgPct (ST Chí Mạng / Crit DMG), critResPct (Kháng Chí Mạng / Crit RES), accuracyPct (Chính Xác / Accuracy), blockRatePct (Tỷ Lệ Chặn / Block Rate), blockDmgResPct (Kháng Chặn ST / Block DMG RES), buffDmgPct (BUFF ST / DMG Bonus), dmgResPct (Kháng ST / DMG RES), healBuffPct (BUFF Trị Liệu / Heal Bonus), monsterDmgPct (ST Quái / Monster DMG), monsterDmgResPct (Kháng ST Quái / Monster DMG RES).
 - classBranch must be one of: "sorcerer", "sage", "duelist", "knight" (or null if unknown).
 - characterName: string or null.
-Omit or set null for any stat not clearly visible in the screenshot. Return plain numbers (e.g. "2.1M" -> 2100000, "26.5%" -> 26.5).`;
+- equippedLoadout: { techniques: string[], arcana: string[], mainFantomonId: string | null } using the visible skill/fantomon names in Vietnamese or English.
+Omit or set null for any stat not clearly visible in the screenshots. Return plain numbers (e.g. "2.1M" -> 2100000, "26.5%" -> 26.5).`;
 
 function buildCandidateModels(): string[] {
   const candidates = [
-    process.env.GEMINI_MODEL?.trim(),
-    "gemini-flash-latest",
-    "gemini-2.5-flash",
-    "gemini-2.0-flash",
+    process.env.OPENROUTER_VISION_MODEL?.trim(),
+    "openai/gpt-4o-mini",
+    "qwen/qwen2.5-vl-72b-instruct:free",
   ].filter((m): m is string => Boolean(m));
   return Array.from(new Set(candidates));
+}
+
+function extractMessageText(content: unknown): string {
+  if (typeof content === "string") return content;
+  if (Array.isArray(content)) {
+    return content
+      .map((part) =>
+        part && typeof part === "object" && "text" in part && typeof part.text === "string"
+          ? part.text
+          : ""
+      )
+      .join("\n");
+  }
+  return "";
 }
 
 export async function extractStatsFromScreenshot(
@@ -203,26 +352,26 @@ export async function extractStatsFromScreenshot(
     deadlineMs?: number;
   }
 ): Promise<OcrStatsResult> {
-  const validated = validateOcrImagePayload(req.imageBase64, req.mimeType);
+  const validated = validateOcrImagesPayload(req);
   if (!validated.ok) {
     return { ok: false, status: 400, errorVi: validated.errorVi };
   }
 
-  const apiKey = (options?.apiKey ?? process.env.GEMINI_API_KEY ?? "").trim();
+  const apiKey = (options?.apiKey ?? process.env.OPENROUTER_API_KEY ?? "").trim();
   if (!apiKey) {
     return {
       ok: false,
       status: 503,
       needsApiKey: true,
       errorVi:
-        "Chưa cấu hình GEMINI_API_KEY trong .env.local nên chưa thể quét ảnh tự động. Bạn vẫn có thể nhập hoặc chỉnh sửa chỉ số trực tiếp bên dưới.",
+        "Chưa cấu hình OPENROUTER_API_KEY trong .env.local nên chưa thể quét ảnh bằng AI. Bạn vẫn có thể dùng Quét nhanh hoặc nhập chỉ số trực tiếp bên dưới.",
     };
   }
 
   const fetchFn = options?.fetchImpl ?? fetch;
   const deadlineAt = Date.now() + (options?.deadlineMs ?? DEFAULT_DEADLINE_MS);
   const models = buildCandidateModels();
-  let lastErrorMsg = "Không thể kết nối Gemini Vision API.";
+  let lastErrorMsg = "Không thể kết nối dịch vụ quét ảnh AI.";
 
   for (const model of models) {
     const remainingMs = deadlineAt - Date.now();
@@ -230,7 +379,7 @@ export async function extractStatsFromScreenshot(
       return {
         ok: false,
         status: 502,
-        errorVi: "Hết thời gian chờ phản hồi từ Gemini Vision API. Vui lòng thử lại.",
+        errorVi: "Hết thời gian chờ phản hồi từ dịch vụ quét ảnh AI. Vui lòng thử lại.",
       };
     }
 
@@ -238,35 +387,39 @@ export async function extractStatsFromScreenshot(
     const timer = setTimeout(() => controller.abort(), remainingMs);
 
     try {
-      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-        model
-      )}:generateContent`;
-
-      const res = await fetchFn(endpoint, {
+      const res = await fetchFn(OPENROUTER_ENDPOINT, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "x-goog-api-key": apiKey,
+          Authorization: `Bearer ${apiKey}`,
+          "X-Title": "Sword x Staff Wiki OCR",
         },
         signal: controller.signal,
         body: JSON.stringify({
-          contents: [
+          model,
+          temperature: 0.1,
+          response_format: { type: "json_object" },
+          messages: [
             {
-              parts: [
-                { text: OCR_SYSTEM_PROMPT },
+              role: "system",
+              content: OCR_SYSTEM_PROMPT,
+            },
+            {
+              role: "user",
+              content: [
                 {
-                  inlineData: {
-                    mimeType: validated.mimeType,
-                    data: validated.base64,
-                  },
+                  type: "text",
+                  text: "Extract all visible character stats, equipped techniques, arcana, and main fantomon from these screenshots into JSON.",
                 },
+                ...validated.images.map((img) => ({
+                  type: "image_url",
+                  image_url: {
+                    url: `data:${img.mimeType};base64,${img.base64}`,
+                  },
+                })),
               ],
             },
           ],
-          generationConfig: {
-            temperature: 0.1,
-            responseMimeType: "application/json",
-          },
         }),
       });
 
@@ -275,12 +428,12 @@ export async function extractStatsFromScreenshot(
           ok: false,
           status: 401,
           needsApiKey: true,
-          errorVi: "GEMINI_API_KEY không hợp lệ hoặc đã bị từ chối quyền truy cập.",
+          errorVi: "OPENROUTER_API_KEY không hợp lệ hoặc đã bị từ chối quyền truy cập.",
         };
       }
 
       if (res.status === 404 || res.status === 429 || res.status >= 500) {
-        lastErrorMsg = `Model ${model} trả về HTTP ${res.status}.`;
+        lastErrorMsg = `Dịch vụ AI tạm thời quá tải (HTTP ${res.status}).`;
         continue;
       }
 
@@ -288,16 +441,18 @@ export async function extractStatsFromScreenshot(
         return {
           ok: false,
           status: 502,
-          errorVi: `Gemini Vision API lỗi HTTP ${res.status}.`,
+          errorVi: `Dịch vụ quét ảnh AI trả về lỗi HTTP ${res.status}.`,
         };
       }
 
       const data = (await res.json()) as {
-        candidates?: Array<{
-          content?: { parts?: Array<{ text?: string }> };
+        choices?: Array<{
+          message?: {
+            content?: unknown;
+          };
         }>;
       };
-      const text = data.candidates?.[0]?.content?.parts?.[0]?.text ?? "";
+      const text = extractMessageText(data.choices?.[0]?.message?.content);
       const cleanedJson = text
         .replace(/^```json\s*/i, "")
         .replace(/^```\s*/i, "")
@@ -319,7 +474,7 @@ export async function extractStatsFromScreenshot(
         lastErrorMsg = "Quá thời gian chờ phân tích ảnh.";
         break;
       }
-      lastErrorMsg = err instanceof Error ? err.message : "Lỗi xử lý dữ liệu OCR.";
+      lastErrorMsg = "Lỗi xử lý dữ liệu phản hồi từ dịch vụ AI.";
     } finally {
       clearTimeout(timer);
     }
@@ -328,6 +483,6 @@ export async function extractStatsFromScreenshot(
   return {
     ok: false,
     status: 502,
-    errorVi: `Không thể phân tích ảnh lúc này (${lastErrorMsg}). Vui lòng thử lại hoặc nhập tay.`,
+    errorVi: `Không thể phân tích ảnh lúc này (${lastErrorMsg}). Vui lòng thử Quét nhanh hoặc nhập tay.`,
   };
 }

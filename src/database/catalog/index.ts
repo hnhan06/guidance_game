@@ -228,6 +228,7 @@ function toUnifiedEntries(): Map<EncyclopediaCategory, UnifiedEncyclopediaEntry[
       rarity: item.rarity,
       element: item.element,
       tags: item.tags,
+      iconUrl: item.iconUrl,
       data: item,
     }))
   );
@@ -244,6 +245,7 @@ function toUnifiedEntries(): Map<EncyclopediaCategory, UnifiedEncyclopediaEntry[
       rarity: item.rarity,
       element: item.element,
       tags: [item.regionVi, item.mainStatLabel, ...item.recommendedModes],
+      iconUrl: item.iconUrl,
       data: item,
     }))
   );
@@ -259,6 +261,7 @@ function toUnifiedEntries(): Map<EncyclopediaCategory, UnifiedEncyclopediaEntry[
       href: `/database/monsters/${item.slug}`,
       element: item.elementBody,
       tags: [item.kind, item.regionVi, `${item.hitboxTiles[0]}x${item.hitboxTiles[1]}`],
+      iconUrl: item.iconUrl,
       data: item,
     }))
   );

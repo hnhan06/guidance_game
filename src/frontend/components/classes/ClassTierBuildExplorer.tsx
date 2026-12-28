@@ -3,7 +3,8 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { ClassBranch, SkillComboBuild, TierId } from "@/database/types";
-import { TierBadge } from "@/frontend/components/ui/Badges";
+import { getEncyclopediaEntry } from "@/database/catalog";
+import { RpgItemFrame, TierBadge } from "@/frontend/components/ui/Badges";
 import { ArrowUpRight, Flame, Shield, Sparkles, Swords, Ticket } from "lucide-react";
 
 const TIERS: TierId[] = ["T1", "T2", "T3", "T4"];
@@ -123,11 +124,14 @@ export function ClassTierBuildExplorer({ branch }: { branch: ClassBranch }) {
                 {/* 4 Active Skills */}
                 <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
                   <div className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-[var(--accent-primary)]">
-                    <Swords className="h-4 w-4" /> 4 Kỹ Thuật (Thứ Tự 1 → 4)
+                    <Swords className="h-4 w-4" /> 4 Kỹ Thuật
                   </div>
                   <ol className="space-y-2.5">
                     {combo.activeSkills.map((sk) => {
                       const href = sk.skillSlug ? `/database/skills/${sk.skillSlug}` : undefined;
+                      const resolved = sk.skillSlug
+                        ? getEncyclopediaEntry("skills", sk.skillSlug)
+                        : undefined;
                       return (
                         <li
                           key={sk.order}
@@ -138,6 +142,15 @@ export function ClassTierBuildExplorer({ branch }: { branch: ClassBranch }) {
                               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--accent-primary)] font-mono text-xs font-bold text-white">
                                 {sk.order}
                               </span>
+                              <RpgItemFrame
+                                rarity={resolved?.rarity ?? "SSR"}
+                                element={resolved?.element}
+                                category="skills"
+                                slug={resolved?.slug ?? sk.skillSlug}
+                                imageSrc={resolved?.iconUrl}
+                                size="sm"
+                                label={sk.nameVi}
+                              />
                               <div>
                                 {href ? (
                                   <Link
@@ -175,6 +188,9 @@ export function ClassTierBuildExplorer({ branch }: { branch: ClassBranch }) {
                   <ol className="space-y-2.5">
                     {combo.passiveCharms.map((ch) => {
                       const href = ch.skillSlug ? `/database/skills/${ch.skillSlug}` : undefined;
+                      const resolved = ch.skillSlug
+                        ? getEncyclopediaEntry("skills", ch.skillSlug)
+                        : undefined;
                       return (
                         <li
                           key={ch.order}
@@ -184,6 +200,15 @@ export function ClassTierBuildExplorer({ branch }: { branch: ClassBranch }) {
                             <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--accent-gold)] font-mono text-xs font-bold text-[#10213f]">
                               P{ch.order}
                             </span>
+                            <RpgItemFrame
+                              rarity={resolved?.rarity ?? "SSR"}
+                              element={resolved?.element}
+                              category="skills"
+                              slug={resolved?.slug ?? ch.skillSlug}
+                              imageSrc={resolved?.iconUrl}
+                              size="sm"
+                              label={ch.nameVi}
+                            />
                             <div>
                               {href ? (
                                 <Link

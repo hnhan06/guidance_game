@@ -10,6 +10,7 @@ import {
   getEncyclopediaByCategory,
   getEncyclopediaEntry,
 } from "@/database";
+import { resolveGameAssetImage } from "@/database/game-assets";
 import type {
   ClassBranchSlug,
   EncyclopediaCategory,
@@ -45,7 +46,7 @@ describe("Task 2 — Full ~866-Item Funtap VN Encyclopedia Catalog & O(1) Index"
     }
   });
 
-  it("enforces unique slugs within every category and omits external CDN iconUrls", () => {
+  it("enforces unique slugs within every category and allows only local /images/game/ iconUrls", () => {
     for (const category of ALL_CATEGORIES) {
       const bucket = getEncyclopediaByCategory(category);
       const slugs = bucket.map((entry) => entry.slug);
@@ -57,7 +58,9 @@ describe("Task 2 — Full ~866-Item Funtap VN Encyclopedia Catalog & O(1) Index"
         expect(entry.nameEn.trim().length).toBeGreaterThan(0);
         expect(entry.summaryVi.trim().length).toBeGreaterThan(10);
         expect(entry.href).toBe(`/database/${category}/${entry.slug}`);
-        expect(entry.iconUrl).toBeUndefined();
+        if (entry.iconUrl !== undefined) {
+          expect(entry.iconUrl).toMatch(/^\/images\/game\//);
+        }
       }
     }
   });
@@ -77,7 +80,9 @@ describe("Task 2 — Full ~866-Item Funtap VN Encyclopedia Catalog & O(1) Index"
       expect(skill.effectSummaryVi.trim().length).toBeGreaterThan(12);
       expect(skill.metaUsageVi.trim().length).toBeGreaterThan(12);
       expect(["tested", "data_matched"]).toContain(skill.verificationTag);
-      expect(skill.iconUrl).toBeUndefined();
+      if (skill.iconUrl !== undefined) {
+        expect(skill.iconUrl).toMatch(/^\/images\/game\/skills\//);
+      }
     }
 
     for (const relic of CATALOG_RELICS) {
@@ -92,7 +97,9 @@ describe("Task 2 — Full ~866-Item Funtap VN Encyclopedia Catalog & O(1) Index"
       expect(relic.recommendedModes.length).toBeGreaterThanOrEqual(1);
       expect(relic.obtainSourceVi.trim().length).toBeGreaterThan(5);
       expect(relic.summaryVi.trim().length).toBeGreaterThan(12);
-      expect(relic.iconUrl).toBeUndefined();
+      if (relic.iconUrl !== undefined) {
+        expect(relic.iconUrl).toMatch(/^\/images\/game\/relics\//);
+      }
     }
 
     for (const monster of CATALOG_MONSTERS) {
@@ -113,7 +120,9 @@ describe("Task 2 — Full ~866-Item Funtap VN Encyclopedia Catalog & O(1) Index"
       expect(monster.hitboxTiles).toHaveLength(2);
       expect(monster.dropsVi.length).toBeGreaterThanOrEqual(1);
       expect(monster.counterGuideVi.trim().length).toBeGreaterThan(12);
-      expect(monster.iconUrl).toBeUndefined();
+      if (monster.iconUrl !== undefined) {
+        expect(monster.iconUrl).toMatch(/^\/images\/game\//);
+      }
     }
 
     for (const food of CATALOG_FOOD) {
@@ -261,6 +270,31 @@ describe("Task 2 — Full ~866-Item Funtap VN Encyclopedia Catalog & O(1) Index"
           }
         }
       }
+    }
+  });
+
+  it("prefers explicit imageSrc/iconUrl in resolveGameAssetImage and maps synced skill icons to /images/game/skills/", () => {
+    expect(
+      resolveGameAssetImage({
+        slug: "sorcerer",
+        category: "skills",
+        element: "fire",
+        imageSrc: "/images/game/skills/custom-skill.webp",
+      })
+    ).toBe("/images/game/skills/custom-skill.webp");
+
+    const mappedSkills = CATALOG_SKILLS.filter((s) => Boolean(s.iconUrl));
+    expect(mappedSkills.length).toBeGreaterThan(0);
+
+    for (const skill of mappedSkills) {
+      const resolved = resolveGameAssetImage({
+        slug: skill.slug,
+        category: "skills",
+        element: skill.element,
+        imageSrc: skill.iconUrl,
+      });
+      expect(resolved).toMatch(/^\/images\/game\/skills\//);
+      expect(resolved).not.toMatch(/^\/images\/game\/skill-.*\.svg$/);
     }
   });
 });

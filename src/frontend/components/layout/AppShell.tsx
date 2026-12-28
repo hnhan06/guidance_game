@@ -72,7 +72,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 SWORD <span className="text-[var(--accent-primary)]">x</span> STAFF
               </div>
               <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--text-secondary)]">
-                Wiki SEA &amp; Cá nhân
+                Trợ lý &amp; Wiki
               </div>
             </div>
           </Link>

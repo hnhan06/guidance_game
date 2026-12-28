@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import { Sparkles, Swords, Wand2 } from "lucide-react";
-import { CATALOG_SKILLS } from "@/database/catalog";
+import { CATALOG_SKILLS, getEncyclopediaEntry } from "@/database/catalog";
 import { CLASS_BRANCHES } from "@/database/classes";
 import { FANTOMONS } from "@/database/fantomons";
 import type { ClassBranchSlug, PlayerLoadout, TierId } from "@/database/types";
@@ -42,11 +42,11 @@ export function LoadoutPicker({ classBranch, tier, value, onChange }: Props) {
 
     onChange({
       techniques: combo.activeSkills
-        .map((s) => s.skillSlug ?? "")
+        .map((s) => (s.skillSlug ? getEncyclopediaEntry("skills", s.skillSlug)?.slug ?? s.skillSlug : ""))
         .filter(Boolean)
         .slice(0, 4),
       arcana: combo.passiveCharms
-        .map((s) => s.skillSlug ?? "")
+        .map((s) => (s.skillSlug ? getEncyclopediaEntry("skills", s.skillSlug)?.slug ?? s.skillSlug : ""))
         .filter(Boolean)
         .slice(0, 4),
       mainFantomonId: value.mainFantomonId || (classBranch === "knight" ? "aegiswing" : "pandarial"),
@@ -73,10 +73,10 @@ export function LoadoutPicker({ classBranch, tier, value, onChange }: Props) {
         <div>
           <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--accent-primary)]">
             <Swords className="h-3.5 w-3.5" />
-            Bộ Chiêu &amp; Fantomon Đang Đeo (Chấm Độ Khớp ML)
+            Bộ Chiêu &amp; Fantomon Đang Đeo
           </div>
           <p className="text-[11px] text-[var(--text-muted)]">
-            Chọn đúng 4 Kỹ Thuật (1→4), 4 Bí Thuật và Fantomon chính để ML chấm điểm synergy thực chiến.
+            Chọn 4 Kỹ Thuật, 4 Bí Thuật và Fantomon chính để chấm điểm phối chiêu.
           </p>
         </div>
         <button
@@ -92,7 +92,7 @@ export function LoadoutPicker({ classBranch, tier, value, onChange }: Props) {
       <div className="grid gap-3 md:grid-cols-2">
         {/* 4 Techniques */}
         <div className="space-y-2">
-          <div className="text-xs font-bold text-[var(--text-primary)]">4 Kỹ Thuật (Thứ tự 1 → 4)</div>
+          <div className="text-xs font-bold text-[var(--text-primary)]">4 Kỹ Thuật</div>
           {[0, 1, 2, 3].map((idx) => {
             const selectedSkill = techniques.find((s) => s.slug === value.techniques[idx]);
             return (
@@ -102,6 +102,7 @@ export function LoadoutPicker({ classBranch, tier, value, onChange }: Props) {
                   element={selectedSkill?.element}
                   category="skills"
                   slug={selectedSkill?.slug}
+                  imageSrc={selectedSkill?.iconUrl}
                   size="sm"
                 />
                 <select
@@ -134,6 +135,7 @@ export function LoadoutPicker({ classBranch, tier, value, onChange }: Props) {
                   element={selectedArcana?.element}
                   category="skills"
                   slug={selectedArcana?.slug}
+                  imageSrc={selectedArcana?.iconUrl}
                   size="sm"
                 />
                 <select

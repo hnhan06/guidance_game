@@ -2,31 +2,35 @@ import type { ElementType, EncyclopediaCategory } from "./types";
 
 const SLUG_ASSET_MAP: Record<string, string> = {
   // 4 Classes
-  sorcerer: "/images/game/class-sorcerer.svg",
-  "class-sorcerer": "/images/game/class-sorcerer.svg",
-  sage: "/images/game/class-sage.svg",
-  "class-sage": "/images/game/class-sage.svg",
-  duelist: "/images/game/class-duelist.jpg",
-  "class-duelist": "/images/game/class-duelist.jpg",
-  knight: "/images/game/class-knight.svg",
-  "class-knight": "/images/game/class-knight.svg",
+  sorcerer: "/images/game/classes/sorcerer.webp",
+  "class-sorcerer": "/images/game/classes/sorcerer.webp",
+  sage: "/images/game/classes/sage.webp",
+  "class-sage": "/images/game/classes/sage.webp",
+  duelist: "/images/game/classes/duelist.webp",
+  "class-duelist": "/images/game/classes/duelist.webp",
+  knight: "/images/game/classes/knight.webp",
+  "class-knight": "/images/game/classes/knight.webp",
 
   // 3 Holy Beast Bosses
-  griffin: "/images/game/boss-griffin.svg",
-  "boss-griffin": "/images/game/boss-griffin.svg",
-  flamoenix: "/images/game/boss-flamoenix.jpg",
-  "boss-flamoenix": "/images/game/boss-flamoenix.jpg",
-  "flamoenix-heroic-3": "/images/game/boss-flamoenix.jpg",
-  orochi: "/images/game/boss-orochi.svg",
-  "yamata-no-orochi": "/images/game/boss-orochi.svg",
-  "boss-orochi": "/images/game/boss-orochi.svg",
-  "orochi-heroic-3": "/images/game/boss-orochi.svg",
+  griffin: "/images/game/bosses/griffin.webp",
+  "griffin-bao-to": "/images/game/bosses/griffin.webp",
+  "boss-griffin": "/images/game/bosses/griffin.webp",
+  flamoenix: "/images/game/bosses/flamoenix.webp",
+  "boss-flamoenix": "/images/game/bosses/flamoenix.webp",
+  "flamoenix-heroic-3": "/images/game/bosses/flamoenix.webp",
+  orochi: "/images/game/bosses/yamata-no-orochi.webp",
+  "yamata-no-orochi": "/images/game/bosses/yamata-no-orochi.webp",
+  "boss-orochi": "/images/game/bosses/yamata-no-orochi.webp",
+  "orochi-heroic-3": "/images/game/bosses/yamata-no-orochi.webp",
 
-  // 4 UR Fantomons
-  nyxarchon: "/images/game/fantomon-nyxarchon.svg",
-  pandarial: "/images/game/fantomon-pandarial.svg",
-  aegiswing: "/images/game/fantomon-aegiswing.svg",
-  prismora: "/images/game/fantomon-prismora.svg",
+  // Synced Fantomons
+  nyxarchon: "/images/game/fantomons/nyxarchon.webp",
+  pandarial: "/images/game/fantomons/pandarial.webp",
+  aegiswing: "/images/game/fantomons/aegiswing.webp",
+  prismora: "/images/game/fantomons/prismora.webp",
+  armopi: "/images/game/fantomons/armopi.webp",
+  sylvaerie: "/images/game/fantomons/sylvaerie.webp",
+  zeioletus: "/images/game/fantomons/zeioletus.webp",
 
   // Home / generic shortcuts
   "skill-light": "/images/game/skill-light.svg",

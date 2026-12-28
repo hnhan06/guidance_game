@@ -57,7 +57,7 @@ export function DailyChecklistPanel() {
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 text-amber-300">
             <Clock className="h-5 w-5" />
-            <h2 className="text-base font-bold">Đồng Hồ EXP Giường (Trần Tối Đa 36 Giờ)</h2>
+            <h2 className="text-base font-bold">Đồng Hồ EXP Giường</h2>
           </div>
           <SeverityBadge
             severity={bedStatus.severity}
@@ -94,7 +94,7 @@ export function DailyChecklistPanel() {
             <h2 className="text-base font-bold text-slate-100">
               Checklist 6 Đầu Việc Bắt Buộc Hằng Ngày ({doneCount}/{DAILY_CHECKLIST_ITEMS.length})
             </h2>
-            <p className="text-xs text-slate-400">Tự động lưu trên trình duyệt và làm mới khi sang ngày mới.</p>
+            <p className="text-xs text-slate-400">Tự động lưu trên trình duyệt và làm mới mỗi ngày.</p>
           </div>
           <button
             onClick={() => setState((p) => ({ ...p, checkedIds: [] }))}

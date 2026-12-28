@@ -19,7 +19,8 @@
     ],
     "effectSummaryVi": "Thuật Rồng Nước (Water Assault) là kỹ thuật chủ động hệ Nước bậc T1 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Nước trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T1 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/thuat-rong-nuoc-10003.webp"
   },
   {
     "slug": "don-dap-manh-10009",
@@ -41,7 +42,8 @@
     ],
     "effectSummaryVi": "Đòn Đập Mạnh (Heavy Impact) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/don-dap-manh-10009.webp"
   },
   {
     "slug": "lien-tram-su-tu-10011",
@@ -63,7 +65,8 @@
     ],
     "effectSummaryVi": "Liên Trảm Sư Tử (Lion Combo) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 3 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T1 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/lien-tram-su-tu-10011.webp"
   },
   {
     "slug": "luoi-xoay-chem-10014",
@@ -85,7 +88,8 @@
     ],
     "effectSummaryVi": "Lưỡi Xoáy Chém (Whirlwind Slash) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T1 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/luoi-xoay-chem-10014.webp"
   },
   {
     "slug": "trieu-hoi-tinh-linh-cay-10025",
@@ -107,7 +111,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Tinh Linh Cây (Treantling Summon) là kỹ thuật chủ động hệ Gió bậc T2 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 3 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Gió: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-tinh-linh-cay-10025.webp"
   },
   {
     "slug": "vong-lua-ruc-chay-10031",
@@ -129,7 +134,8 @@
     ],
     "effectSummaryVi": "Vòng Lửa Rực Cháy (Blazing Fire Ring) là kỹ thuật chủ động hệ Lửa bậc T1 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vong-lua-ruc-chay-10031.webp"
   },
   {
     "slug": "quy-dao-lua-10034",
@@ -151,7 +157,8 @@
     ],
     "effectSummaryVi": "Quỹ Đạo Lửa (Fiery Star Trail) là kỹ thuật chủ động hệ Lửa bậc T2 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T2 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/quy-dao-lua-10034.webp"
   },
   {
     "slug": "long-vu-than-gio-10036",
@@ -173,7 +180,8 @@
     ],
     "effectSummaryVi": "Lông Vũ Thần Gió (Wind's Delight) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Thuật Sĩ, phạm vi 6 ô xung quanh, hồi 1 lượt với 7 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Gió trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T1 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/long-vu-than-gio-10036.webp"
   },
   {
     "slug": "sam-set-than-10037",
@@ -195,7 +203,8 @@
     ],
     "effectSummaryVi": "Sấm Sét Thần (Divine Wrath) là kỹ thuật chủ động hệ Ánh Sáng bậc T3 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 2 lượt với 16 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Ánh Sáng trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T3 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/sam-set-than-10037.webp"
   },
   {
     "slug": "tram-sao-bang-10039",
@@ -217,7 +226,8 @@
     ],
     "effectSummaryVi": "Trảm Sao Băng (Star Shattering Slash) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 3 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tram-sao-bang-10039.webp"
   },
   {
     "slug": "khien-bay-nay-10048",
@@ -239,7 +249,8 @@
     ],
     "effectSummaryVi": "Khiên Bay Nảy (Ricocheting Shield) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Kỵ Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khien-bay-nay-10048.webp"
   },
   {
     "slug": "nui-sap-10052",
@@ -261,7 +272,8 @@
     ],
     "effectSummaryVi": "Núi Sập (Mountain Collapse) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nui-sap-10052.webp"
   },
   {
     "slug": "mua-kiem-chieu-ta-10053",
@@ -283,7 +295,8 @@
     ],
     "effectSummaryVi": "Múa Kiếm Chiều Tà (Sunset Sword) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 5 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T2 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mua-kiem-chieu-ta-10053.webp"
   },
   {
     "slug": "bong-toi-ap-den-10055",
@@ -305,7 +318,8 @@
     ],
     "effectSummaryVi": "Bóng Tối Ập Đến (Darkness Descends) là kỹ thuật chủ động hệ Bóng Tối bậc T2 của nhánh Đấu Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bong-toi-ap-den-10055.webp"
   },
   {
     "slug": "dong-chay-tan-the-10056",
@@ -327,7 +341,8 @@
     ],
     "effectSummaryVi": "Dòng Chảy Tận Thế (Flowing Doom) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dong-chay-tan-the-10056.webp"
   },
   {
     "slug": "cuong-phong-gao-thet-10057",
@@ -349,7 +364,8 @@
     ],
     "effectSummaryVi": "Cuồng Phong Gào Thét (Howling Hurricane) là kỹ thuật chủ động hệ Gió bậc T3 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 2 lượt với 5 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Gió trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T3 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/cuong-phong-gao-thet-10057.webp"
   },
   {
     "slug": "cau-nguyen-hu-khong-10060",
@@ -371,7 +387,8 @@
     ],
     "effectSummaryVi": "Cầu Nguyện Hư Không (Void Blessing) là kỹ thuật chủ động hệ Chuẩn bậc T1 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/cau-nguyen-hu-khong-10060.webp"
   },
   {
     "slug": "tram-lien-hoan-nguyet-thuc-10065",
@@ -393,7 +410,8 @@
     ],
     "effectSummaryVi": "Trảm Liên Hoàn Nguyệt Thực (Eclipse Slash) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 6 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T3 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tram-lien-hoan-nguyet-thuc-10065.webp"
   },
   {
     "slug": "co-vu-tran-dia-10066",
@@ -415,7 +433,8 @@
     ],
     "effectSummaryVi": "Cổ Vũ Trận Địa (Valor Surge) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/co-vu-tran-dia-10066.webp"
   },
   {
     "slug": "luoi-dao-huy-diet-10069",
@@ -437,7 +456,8 @@
     ],
     "effectSummaryVi": "Lưỡi Dao Hủy Diệt (Doom Blade) là kỹ thuật chủ động hệ Bóng Tối bậc T3 của nhánh Đấu Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-dao-huy-diet-10069.webp"
   },
   {
     "slug": "tia-sang-binh-minh-10075",
@@ -459,7 +479,8 @@
     ],
     "effectSummaryVi": "Tia Sáng Bình Minh (Light of Dawn) là kỹ thuật chủ động hệ Ánh Sáng bậc T2 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T2 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tia-sang-binh-minh-10075.webp"
   },
   {
     "slug": "xung-kich-bong-toi-10076",
@@ -481,7 +502,8 @@
     ],
     "effectSummaryVi": "Xung Kích Bóng Tối (Shadow Impact) là kỹ thuật chủ động hệ Bóng Tối bậc T2 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/xung-kich-bong-toi-10076.webp"
   },
   {
     "slug": "bong-toi-ket-thuc-10078",
@@ -503,7 +525,8 @@
     ],
     "effectSummaryVi": "Bóng Tối Kết Thúc (Shadow of Termination) là kỹ thuật chủ động hệ Bóng Tối bậc T3 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/bong-toi-ket-thuc-10078.webp"
   },
   {
     "slug": "thanh-tay-thanh-quang-10079",
@@ -525,7 +548,8 @@
     ],
     "effectSummaryVi": "Thanh Tẩy Thánh Quang (Holy Purification) là kỹ thuật chủ động hệ Ánh Sáng bậc T3 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/thanh-tay-thanh-quang-10079.webp"
   },
   {
     "slug": "vat-to-cuong-nhiet-10080",
@@ -547,7 +571,8 @@
     ],
     "effectSummaryVi": "Vật Tổ Cuồng Nhiệt (Frenzy Totem) là kỹ thuật chủ động hệ Chuẩn bậc T3 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 4 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/vat-to-cuong-nhiet-10080.webp"
   },
   {
     "slug": "vu-dieu-song-nuoc-10082",
@@ -569,7 +594,8 @@
     ],
     "effectSummaryVi": "Vũ Điệu Sóng Nước (Swirling Blade) là kỹ thuật chủ động hệ Nước bậc T3 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/vu-dieu-song-nuoc-10082.webp"
   },
   {
     "slug": "kiem-ao-thien-quang-10085",
@@ -591,7 +617,8 @@
     ],
     "effectSummaryVi": "Kiếm Ảo Thiên Quang (Phantom Blade) là kỹ thuật chủ động hệ Ánh Sáng bậc T3 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/kiem-ao-thien-quang-10085.webp"
   },
   {
     "slug": "xuyen-hon-10089",
@@ -613,7 +640,8 @@
     ],
     "effectSummaryVi": "Xuyên Hồn (Soul Piercer) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xuyen-hon-10089.webp"
   },
   {
     "slug": "loi-nguyen-dem-toi-10090",
@@ -635,7 +663,8 @@
     ],
     "effectSummaryVi": "Lời Nguyền Đêm Tối (Night Curse) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/loi-nguyen-dem-toi-10090.webp"
   },
   {
     "slug": "sam-set-phan-quyet-10093",
@@ -657,7 +686,8 @@
     ],
     "effectSummaryVi": "Sấm Sét Phán Quyết (Thunder of Judgment) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/sam-set-phan-quyet-10093.webp"
   },
   {
     "slug": "linh-hon-bung-no-10094",
@@ -679,7 +709,8 @@
     ],
     "effectSummaryVi": "Linh Hồn Bùng Nổ (Blast Spirit) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 0 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-hon-bung-no-10094.webp"
   },
   {
     "slug": "trieu-hoi-vua-da-10095",
@@ -701,7 +732,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Vua Đá (Rock Rex Summon) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 0 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-vua-da-10095.webp"
   },
   {
     "slug": "hinh-nhan-ket-noi-10097",
@@ -723,7 +755,8 @@
     ],
     "effectSummaryVi": "Hình Nhân Kết Nối (Decoy Clone) là kỹ thuật chủ động hệ Chuẩn bậc T3 của nhánh Hiền Triết, phạm vi 6 ô xung quanh, hồi 3 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/hinh-nhan-ket-noi-10097.webp"
   },
   {
     "slug": "mua-lua-tren-dao-10100",
@@ -745,7 +778,8 @@
     ],
     "effectSummaryVi": "Múa Lửa Trên Dao (Flickering Blade) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mua-lua-tren-dao-10100.webp"
   },
   {
     "slug": "rang-dong-nut-vo-10106",
@@ -767,7 +801,8 @@
     ],
     "effectSummaryVi": "Rạng Đông Nứt Vỡ (Dawnburst) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/rang-dong-nut-vo-10106.webp"
   },
   {
     "slug": "than-hon-che-cho-10108",
@@ -789,7 +824,8 @@
     ],
     "effectSummaryVi": "Thần Hồn Che Chở (Sanctified Soul) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/than-hon-che-cho-10108.webp"
   },
   {
     "slug": "bao-ruc-lua-10111",
@@ -811,7 +847,8 @@
     ],
     "effectSummaryVi": "Bão Rực Lửa (Solaris Storm) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Lửa giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ruc-lua-10111.webp"
   },
   {
     "slug": "xoay-loc-do-tham-10115",
@@ -833,7 +870,8 @@
     ],
     "effectSummaryVi": "Xoáy Lốc Đỏ Thẫm (Crimson Whirl) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xoay-loc-do-tham-10115.webp"
   },
   {
     "slug": "nhip-dieu-buc-xa-10123",
@@ -855,7 +893,8 @@
     ],
     "effectSummaryVi": "Nhịp Điệu Bức Xạ (Radiant Rhythm) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 6 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nhip-dieu-buc-xa-10123.webp"
   },
   {
     "slug": "ngon-linh-hu-khong-10124",
@@ -877,7 +916,8 @@
     ],
     "effectSummaryVi": "Ngôn Linh Hư Không (Void Chant) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, bản thân / toàn vùng, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ngon-linh-hu-khong-10124.webp"
   },
   {
     "slug": "luoi-xoay-chem-ho-gam-may-gio-10125",
@@ -899,7 +939,8 @@
     ],
     "effectSummaryVi": "Lưỡi Xoáy Chém-Hồ Gầm Mây Gió (Whirlwind Slash: Tempest Roar) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Chuẩn trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-xoay-chem-ho-gam-may-gio-10125.webp"
   },
   {
     "slug": "thuat-rong-nuoc-con-gian-rong-xanh-10126",
@@ -921,7 +962,8 @@
     ],
     "effectSummaryVi": "Thuật Rồng Nước-Cơn Giận Rồng Xanh (Water Assault: Azure Tide) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Nước trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thuat-rong-nuoc-con-gian-rong-xanh-10126.webp"
   },
   {
     "slug": "cau-nguyen-hu-khong-chu-tuoc-ruc-lua-10127",
@@ -943,7 +985,8 @@
     ],
     "effectSummaryVi": "Cầu Nguyện Hư Không-Chu Tước Rực Lửa (Void Blessing: Scarlet Sunflare) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/cau-nguyen-hu-khong-chu-tuoc-ruc-lua-10127.webp"
   },
   {
     "slug": "mua-kiem-chieu-ta-tieu-hac-dot-kich-10130",
@@ -965,7 +1008,8 @@
     ],
     "effectSummaryVi": "Múa Kiếm Chiều Tà-Tiểu Hắc Đột Kích (DNTxiaohei_8001) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 5 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Chuẩn trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mua-kiem-chieu-ta-tieu-hac-dot-kich-10130.webp"
   },
   {
     "slug": "quy-dao-lua-meo-lua-10131",
@@ -987,7 +1031,8 @@
     ],
     "effectSummaryVi": "Quỹ Đạo Lửa-Mèo Lửa (DNTxiaohei_8002) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/quy-dao-lua-meo-lua-10131.webp"
   },
   {
     "slug": "linh-hon-bung-no-dan-dung-nham-10133",
@@ -1009,7 +1054,8 @@
     ],
     "effectSummaryVi": "Linh Hồn Bùng Nổ-Đạn Dung Nham (Blast Spirit: Lava Bomber) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 0 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-hon-bung-no-dan-dung-nham-10133.webp"
   },
   {
     "slug": "dao-linh-dieu-quang-10137",
@@ -1031,7 +1077,8 @@
     ],
     "effectSummaryVi": "Dao Linh Diệu Quang (Radiant Spiritblade) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 6 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dao-linh-dieu-quang-10137.webp"
   },
   {
     "slug": "dieu-mua-xoay-xanh-10139",
@@ -1053,7 +1100,8 @@
     ],
     "effectSummaryVi": "Điệu Múa Xoáy Xanh (Tidal Whirl) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 3 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dieu-mua-xoay-xanh-10139.webp"
   },
   {
     "slug": "trieu-hoi-bong-toi-10141",
@@ -1075,7 +1123,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Bóng Tối (Phantom Summon) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 2 ô xung quanh, hồi 0 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-bong-toi-10141.webp"
   },
   {
     "slug": "phap-tran-te-dem-10144",
@@ -1097,7 +1146,8 @@
     ],
     "effectSummaryVi": "Pháp Trận Tế Đêm (Darkveil Formation) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 2 lượt với 2 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/phap-tran-te-dem-10144.webp"
   },
   {
     "slug": "phong-luan-xe-gio-10151",
@@ -1119,7 +1169,8 @@
     ],
     "effectSummaryVi": "Phong Luân Xé Gió (Riftwind Wheel) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Gió trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/phong-luan-xe-gio-10151.webp"
   },
   {
     "slug": "sam-than-trung-phat-10152",
@@ -1141,7 +1192,8 @@
     ],
     "effectSummaryVi": "Sấm Thần Trừng Phạt (Judgment Thunder) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 2 lượt với 9 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Ánh Sáng trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/sam-than-trung-phat-10152.webp"
   },
   {
     "slug": "anh-kiem-chop-nhoang-10154",
@@ -1163,7 +1215,8 @@
     ],
     "effectSummaryVi": "Ảnh Kiếm Chớp Nhoáng (Shadowflash Dance) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-kiem-chop-nhoang-10154.webp"
   },
   {
     "slug": "ma-an-doan-toi-10158",
@@ -1185,7 +1238,8 @@
     ],
     "effectSummaryVi": "Ma Ấn Đoán Tội (Sinseal) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 3 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ma-an-doan-toi-10158.webp"
   },
   {
     "slug": "luoi-kiem-tram-tran-10161",
@@ -1207,7 +1261,8 @@
     ],
     "effectSummaryVi": "Lưỡi Kiếm Trăm Trận (Warforged Edge) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-kiem-tram-tran-10161.webp"
   },
   {
     "slug": "tieng-hu-tich-nang-10163",
@@ -1229,7 +1284,8 @@
     ],
     "effectSummaryVi": "Tiếng Hú Tích Năng (Radiant Roar) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tieng-hu-tich-nang-10163.webp"
   },
   {
     "slug": "trieu-hoi-tien-hoa-10166",
@@ -1251,7 +1307,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Tiên Hoa (Flora Summon) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 2 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Gió: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-tien-hoa-10166.webp"
   },
   {
     "slug": "bua-nuot-chung-10169",
@@ -1273,7 +1330,8 @@
     ],
     "effectSummaryVi": "Bùa Nuốt Chửng (Ravenous Curse) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bua-nuot-chung-10169.webp"
   },
   {
     "slug": "chem-xe-khong-10174",
@@ -1295,7 +1353,8 @@
     ],
     "effectSummaryVi": "Chém Xé Không (Void Slash) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 6 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chem-xe-khong-10174.webp"
   },
   {
     "slug": "tan-tro-sao-lua-10177",
@@ -1317,7 +1376,8 @@
     ],
     "effectSummaryVi": "Tàn Tro Sao Lửa (Starfire Annihilation) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tan-tro-sao-lua-10177.webp"
   },
   {
     "slug": "canh-lua-cuong-phong-10180",
@@ -1339,7 +1399,8 @@
     ],
     "effectSummaryVi": "Cánh Lửa Cuồng Phong (Gale Plume) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 6 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Gió trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/canh-lua-cuong-phong-10180.webp"
   },
   {
     "slug": "luoi-dien-sam-set-10183",
@@ -1361,7 +1422,8 @@
     ],
     "effectSummaryVi": "Lưới Điện Sấm Sét (Lightning Grid) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 2 lượt với 0 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-dien-sam-set-10183.webp"
   },
   {
     "slug": "vu-dieu-song-nuoc-thanh-su-bang-tuyet-10184",
@@ -1383,7 +1445,8 @@
     ],
     "effectSummaryVi": "Vũ Điệu Sóng Nước-Thánh Sứ Băng Tuyết (Vũ Điệu Sóng Nước-Thánh Sứ Băng Tuyết) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vu-dieu-song-nuoc-thanh-su-bang-tuyet-10184.webp"
   },
   {
     "slug": "mua-lua-tren-dao-ma-vuong-lua-nguc-10185",
@@ -1405,7 +1468,8 @@
     ],
     "effectSummaryVi": "Múa Lửa Trên Dao-Ma Vương Lửa Ngục (Múa Lửa Trên Dao-Ma Vương Lửa Ngục) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mua-lua-tren-dao-ma-vuong-lua-nguc-10185.webp"
   },
   {
     "slug": "dan-hoi-gio-10001",
@@ -1427,7 +1491,8 @@
     ],
     "effectSummaryVi": "Đan Hơi Gió (Tempest Sphere) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 5 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Gió trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T1 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/dan-hoi-gio-10001.webp"
   },
   {
     "slug": "bung-no-tinh-huy-10002",
@@ -1449,7 +1514,8 @@
     ],
     "effectSummaryVi": "Bùng Nổ Tinh Huy (Starlight Burst) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bung-no-tinh-huy-10002.webp"
   },
   {
     "slug": "loc-xoay-10006",
@@ -1471,7 +1537,8 @@
     ],
     "effectSummaryVi": "Lốc Xoáy (Cyclone) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Thuật Sĩ, phạm vi 6 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Gió khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/loc-xoay-10006.webp"
   },
   {
     "slug": "don-choang-10010",
@@ -1493,7 +1560,8 @@
     ],
     "effectSummaryVi": "Đòn Choáng (Stunning Strike) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/don-choang-10010.webp"
   },
   {
     "slug": "tram-gio-10012",
@@ -1515,7 +1583,8 @@
     ],
     "effectSummaryVi": "Trảm Gió (Wind Blade Slash) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tram-gio-10012.webp"
   },
   {
     "slug": "tram-tu-phuong-10013",
@@ -1537,7 +1606,8 @@
     ],
     "effectSummaryVi": "Trảm Tứ Phương (Quadrant Slash) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tram-tu-phuong-10013.webp"
   },
   {
     "slug": "chop-toc-do-10016",
@@ -1559,7 +1629,8 @@
     ],
     "effectSummaryVi": "Chớp Tốc Độ (Flash Dash) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Đấu Sĩ, phạm vi 5 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/chop-toc-do-10016.webp"
   },
   {
     "slug": "trieu-hoi-thach-tu-10019",
@@ -1581,7 +1652,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Thạch Tù (Stonechief Summon) là kỹ thuật chủ động hệ Chuẩn bậc T1 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 5 lượt với 0 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-thach-tu-10019.webp"
   },
   {
     "slug": "thuat-tri-lieu-10020",
@@ -1603,7 +1675,8 @@
     ],
     "effectSummaryVi": "Thuật Trị Liệu (Healing Touch) là kỹ thuật chủ động hệ Chuẩn bậc T1 của nhánh Thuật Sĩ, phạm vi 7 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thuat-tri-lieu-10020.webp"
   },
   {
     "slug": "khien-linh-quang-ho-10024",
@@ -1625,7 +1698,8 @@
     ],
     "effectSummaryVi": "Khiên Linh Quang Hồ (Luminous Shield) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 5 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/khien-linh-quang-ho-10024.webp"
   },
   {
     "slug": "qua-cau-lua-10028",
@@ -1647,7 +1721,8 @@
     ],
     "effectSummaryVi": "Quả Cầu Lửa (Fireball) là kỹ thuật chủ động hệ Lửa bậc T1 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/qua-cau-lua-10028.webp"
   },
   {
     "slug": "chuoi-tia-set-10030",
@@ -1669,7 +1744,8 @@
     ],
     "effectSummaryVi": "Chuỗi Tia Sét (Lightning Chain) là kỹ thuật chủ động hệ Ánh Sáng bậc T2 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T2 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chuoi-tia-set-10030.webp"
   },
   {
     "slug": "bao-ho-nguy-cap-10032",
@@ -1691,7 +1767,8 @@
     ],
     "effectSummaryVi": "Bảo Hộ Nguy Cấp (Desperate Protection) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Kỵ Sĩ, phạm vi 3 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ho-nguy-cap-10032.webp"
   },
   {
     "slug": "tich-nang-boc-phat-10041",
@@ -1713,7 +1790,8 @@
     ],
     "effectSummaryVi": "Tích Năng Bộc Phát (Energy Burst) là kỹ thuật chủ động hệ Chuẩn bậc T2 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T2 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tich-nang-boc-phat-10041.webp"
   },
   {
     "slug": "dau-an-pha-huy-10042",
@@ -1735,7 +1813,8 @@
     ],
     "effectSummaryVi": "Dấu Ấn Phá Hủy (Shattering Sigil) là kỹ thuật chủ động hệ Lửa bậc T2 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dau-an-pha-huy-10042.webp"
   },
   {
     "slug": "song-trieu-chan-dong-10047",
@@ -1757,7 +1836,8 @@
     ],
     "effectSummaryVi": "Sóng Triều Chấn Động (Seismic Tide) là kỹ thuật chủ động hệ Nước bậc T3 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/song-trieu-chan-dong-10047.webp"
   },
   {
     "slug": "tam-thach-thuc-10049",
@@ -1779,7 +1859,8 @@
     ],
     "effectSummaryVi": "Tâm Thách Thức (Heart of Challenge) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tam-thach-thuc-10049.webp"
   },
   {
     "slug": "y-chi-bung-chay-10051",
@@ -1801,7 +1882,8 @@
     ],
     "effectSummaryVi": "Ý Chí Bùng Cháy (Boiling Bloodlust) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 6 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T1 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/y-chi-bung-chay-10051.webp"
   },
   {
     "slug": "tap-kich-ao-anh-10054",
@@ -1823,7 +1905,8 @@
     ],
     "effectSummaryVi": "Tập Kích Ảo Ảnh (Phantom Assault) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tap-kich-ao-anh-10054.webp"
   },
   {
     "slug": "trieu-hoi-soi-lua-10058",
@@ -1845,7 +1928,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Sói Lửa (Flame Wolf Summon) là kỹ thuật chủ động hệ Lửa bậc T2 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 2 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Lửa: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-soi-lua-10058.webp"
   },
   {
     "slug": "ban-tay-tu-la-10063",
@@ -1867,7 +1951,8 @@
     ],
     "effectSummaryVi": "Bàn Tay Tu La (Asura's Grasp) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ban-tay-tu-la-10063.webp"
   },
   {
     "slug": "no-ma-nang-10064",
@@ -1889,7 +1974,8 @@
     ],
     "effectSummaryVi": "Nổ Ma Năng (Mana Blast) là kỹ thuật chủ động hệ Bóng Tối bậc T3 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/no-ma-nang-10064.webp"
   },
   {
     "slug": "mot-mat-mot-con-10067",
@@ -1911,7 +1997,8 @@
     ],
     "effectSummaryVi": "Một Mất Một Còn (Last Stand) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mot-mat-mot-con-10067.webp"
   },
   {
     "slug": "sao-bang-lua-10070",
@@ -1933,7 +2020,8 @@
     ],
     "effectSummaryVi": "Sao Băng Lửa (Meteoric Flames) là kỹ thuật chủ động hệ Lửa bậc T3 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T3 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/sao-bang-lua-10070.webp"
   },
   {
     "slug": "trieu-hoi-thuy-quai-10071",
@@ -1955,7 +2043,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Thủy Quái (Waterling Summon) là kỹ thuật chủ động hệ Chuẩn bậc T3 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 3 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-thuy-quai-10071.webp"
   },
   {
     "slug": "xung-dot-cuong-kich-10073",
@@ -1977,7 +2066,8 @@
     ],
     "effectSummaryVi": "Xung Đột Cường Kích (Forceful Charge) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Kỵ Sĩ, phạm vi 5 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xung-dot-cuong-kich-10073.webp"
   },
   {
     "slug": "phan-quyet-san-duoi-10074",
@@ -1999,7 +2089,8 @@
     ],
     "effectSummaryVi": "Phán Quyết Săn Đuổi (Hunter's Judgment) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Đấu Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T3 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/phan-quyet-san-duoi-10074.webp"
   },
   {
     "slug": "dan-am-linh-10081",
@@ -2021,7 +2112,8 @@
     ],
     "effectSummaryVi": "Đạn Ám Linh (Dark Bullet) là kỹ thuật chủ động hệ Bóng Tối bậc T2 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/dan-am-linh-10081.webp"
   },
   {
     "slug": "kiem-tran-anh-sang-10083",
@@ -2043,7 +2135,8 @@
     ],
     "effectSummaryVi": "Kiếm Trận Ánh Sáng (Light Sword Array) là kỹ thuật chủ động hệ Ánh Sáng bậc T3 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/kiem-tran-anh-sang-10083.webp"
   },
   {
     "slug": "loan-vu-kiem-phong-10088",
@@ -2065,7 +2158,8 @@
     ],
     "effectSummaryVi": "Loạn Vũ Kiếm Phong (Blade Storm) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Gió giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/loan-vu-kiem-phong-10088.webp"
   },
   {
     "slug": "giot-mua-hoi-xuan-10096",
@@ -2087,7 +2181,8 @@
     ],
     "effectSummaryVi": "Giọt Mưa Hồi Xuân (Rejuvenating Rain) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 7 ô xung quanh, hồi 0 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/giot-mua-hoi-xuan-10096.webp"
   },
   {
     "slug": "thuat-bung-no-10098",
@@ -2109,7 +2204,8 @@
     ],
     "effectSummaryVi": "Thuật Bùng Nổ (Fire Blast) là kỹ thuật chủ động hệ Lửa bậc T3 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T3 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thuat-bung-no-10098.webp"
   },
   {
     "slug": "dot-kich-lua-10101",
@@ -2131,7 +2227,8 @@
     ],
     "effectSummaryVi": "Đột Kích Lửa (Flash Fire) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dot-kich-lua-10101.webp"
   },
   {
     "slug": "ma-van-ho-menh-10102",
@@ -2153,7 +2250,8 @@
     ],
     "effectSummaryVi": "Ma Văn Hộ Mệnh (Protective Rune) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 4 lượt với 0 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ma-van-ho-menh-10102.webp"
   },
   {
     "slug": "bung-no-sao-den-10103",
@@ -2175,7 +2273,8 @@
     ],
     "effectSummaryVi": "Bùng Nổ Sao Đen (Dark Starburst) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bung-no-sao-den-10103.webp"
   },
   {
     "slug": "anh-sang-rang-dong-10105",
@@ -2197,7 +2296,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Rạng Đông (First Light) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sang-rang-dong-10105.webp"
   },
   {
     "slug": "dieu-mua-pha-hoai-10110",
@@ -2219,7 +2319,8 @@
     ],
     "effectSummaryVi": "Điệu Múa Phá Hoại (Shattering Dance) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 3 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dieu-mua-pha-hoai-10110.webp"
   },
   {
     "slug": "ket-thuc-bong-toi-10113",
@@ -2241,7 +2342,8 @@
     ],
     "effectSummaryVi": "Kết Thúc Bóng Tối (Shadow End) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Đấu Sĩ, phạm vi 5 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ket-thuc-bong-toi-10113.webp"
   },
   {
     "slug": "cuong-tuong-bao-to-10116",
@@ -2263,7 +2365,8 @@
     ],
     "effectSummaryVi": "Cuồng Tưởng Bão Tố (Storm Rhapsody) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Gió khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/cuong-tuong-bao-to-10116.webp"
   },
   {
     "slug": "anh-sang-xe-toac-10117",
@@ -2285,7 +2388,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Xé Toạc (Light Burst) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sang-xe-toac-10117.webp"
   },
   {
     "slug": "trieu-hoi-hai-hoang-10119",
@@ -2307,7 +2411,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Hải Hoàng (Thalasson Summon) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Hiền Triết, phạm vi 2 ô xung quanh, hồi 0 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Nước: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-hai-hoang-10119.webp"
   },
   {
     "slug": "u-anh-tuyet-canh-10122",
@@ -2329,7 +2434,8 @@
     ],
     "effectSummaryVi": "U Ảnh Tuyệt Cảnh (Desperate Shadow) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/u-anh-tuyet-canh-10122.webp"
   },
   {
     "slug": "tam-thach-thuc-vua-meo-xuat-hien-10129",
@@ -2351,7 +2457,8 @@
     ],
     "effectSummaryVi": "Tâm Thách Thức-Vua Mèo Xuất Hiện (DNTxiaohei_8000) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tam-thach-thuc-vua-meo-xuat-hien-10129.webp"
   },
   {
     "slug": "khien-bau-troi-10135",
@@ -2373,7 +2480,8 @@
     ],
     "effectSummaryVi": "Khiên Bầu Trời (Aether Rush) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 3 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khien-bau-troi-10135.webp"
   },
   {
     "slug": "khien-thanh-song-dieu-10140",
@@ -2395,7 +2503,8 @@
     ],
     "effectSummaryVi": "Khiên Thánh Song Diệu (Twin Radiance Shield) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khien-thanh-song-dieu-10140.webp"
   },
   {
     "slug": "trieu-hoi-rong-lua-10142",
@@ -2417,7 +2526,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Rồng Lửa (Flamewyrm Summon) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Hiền Triết, phạm vi 1 ô phía trước, hồi 2 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Lửa: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-rong-lua-10142.webp"
   },
   {
     "slug": "thanh-quang-tri-lieu-10143",
@@ -2439,7 +2549,8 @@
     ],
     "effectSummaryVi": "Thánh Quang Trị Liệu (Healing Radiance) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thanh-quang-tri-lieu-10143.webp"
   },
   {
     "slug": "gai-bang-cuc-han-10148",
@@ -2461,7 +2572,8 @@
     ],
     "effectSummaryVi": "Gai Băng Cực Hạn (Frigid Spike) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gai-bang-cuc-han-10148.webp"
   },
   {
     "slug": "lua-ngam-bung-chay-10149",
@@ -2483,7 +2595,8 @@
     ],
     "effectSummaryVi": "Lửa Ngầm Bùng Cháy (Blackflame Scorch) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lua-ngam-bung-chay-10149.webp"
   },
   {
     "slug": "mua-kiem-tan-cong-10153",
@@ -2505,7 +2618,8 @@
     ],
     "effectSummaryVi": "Mưa Kiếm Tấn Công (Raining Blades) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mua-kiem-tan-cong-10153.webp"
   },
   {
     "slug": "xieng-xich-nguc-bong-10156",
@@ -2527,7 +2641,8 @@
     ],
     "effectSummaryVi": "Xiềng Xích Ngục Bóng (Doomcord) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Đấu Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xieng-xich-nguc-bong-10156.webp"
   },
   {
     "slug": "the-phan-kich-10160",
@@ -2549,7 +2664,8 @@
     ],
     "effectSummaryVi": "Thế Phản Kích (Counter Stance) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/the-phan-kich-10160.webp"
   },
   {
     "slug": "chem-tich-nang-10164",
@@ -2571,7 +2687,8 @@
     ],
     "effectSummaryVi": "Chém Tích Năng (Charged Slash) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chem-tich-nang-10164.webp"
   },
   {
     "slug": "trieu-hoi-linh-giap-10167",
@@ -2593,7 +2710,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi: Linh Giáp (Wraithguard Summon) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 0 lượt với 0 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-linh-giap-10167.webp"
   },
   {
     "slug": "bong-toi-phat-no-10168",
@@ -2615,7 +2733,8 @@
     ],
     "effectSummaryVi": "Bóng Tối Phát Nổ (Eclipse Burst) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bong-toi-phat-no-10168.webp"
   },
   {
     "slug": "gom-khi-tu-gio-10172",
@@ -2637,7 +2756,8 @@
     ],
     "effectSummaryVi": "Gom Khí Tụ Gió (Tempest Call) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gom-khi-tu-gio-10172.webp"
   },
   {
     "slug": "bong-toi-nuot-hon-10175",
@@ -2659,7 +2779,8 @@
     ],
     "effectSummaryVi": "Bóng Tối Nuốt Hồn (Shadow Devour) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bong-toi-nuot-hon-10175.webp"
   },
   {
     "slug": "ngon-lua-thieu-rui-10179",
@@ -2681,7 +2802,8 @@
     ],
     "effectSummaryVi": "Ngọn Lửa Thiêu Rụi (Ravaging Flame) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ngon-lua-thieu-rui-10179.webp"
   },
   {
     "slug": "song-quang-hu-khong-10182",
@@ -2703,7 +2825,8 @@
     ],
     "effectSummaryVi": "Sóng Quang Hư Không (Void Lightwave) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 7 hit ước tính.",
     "metaUsageVi": "Tối ưu gây sát thương đa ô hệ Ánh Sáng trên Thánh Thú 4×4/5×5; ghép Thuật Sĩ T4 cùng Tinh Thông & Chí Mạng.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/song-quang-hu-khong-10182.webp"
   },
   {
     "slug": "anh-sang-xe-toac-phan-quyet-ruc-ro-10186",
@@ -2725,7 +2848,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Xé Toạc-Phán Quyết Rực Rỡ (Ánh Sáng Xé Toạc-Phán Quyết Rực Rỡ) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sang-xe-toac-phan-quyet-ruc-ro-10186.webp"
   },
   {
     "slug": "dan-nuoc-10000",
@@ -2747,7 +2871,8 @@
     ],
     "effectSummaryVi": "Đạn Nước (Water Shot) là kỹ thuật chủ động hệ Nước bậc T1 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dan-nuoc-10000.webp"
   },
   {
     "slug": "lap-lanh-tinh-tu-10004",
@@ -2769,7 +2894,8 @@
     ],
     "effectSummaryVi": "Lấp Lánh Tinh Tú (Flickering Stars) là kỹ thuật chủ động hệ Ánh Sáng bậc T2 của nhánh Thuật Sĩ, phạm vi 6 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T2 hệ Ánh Sáng khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lap-lanh-tinh-tu-10004.webp"
   },
   {
     "slug": "bua-gai-sat-10005",
@@ -2791,7 +2917,8 @@
     ],
     "effectSummaryVi": "Bùa Gai Sắt (Iron Thorn) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Gió khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bua-gai-sat-10005.webp"
   },
   {
     "slug": "tram-kich-10008",
@@ -2813,7 +2940,8 @@
     ],
     "effectSummaryVi": "Trảm Kích (Edge Strike) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tram-kich-10008.webp"
   },
   {
     "slug": "nhay-chem-10015",
@@ -2835,7 +2963,8 @@
     ],
     "effectSummaryVi": "Nhảy Chém (Leap Attack) là kỹ thuật chủ động hệ Vật Lý bậc T1 của nhánh Kỵ Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/nhay-chem-10015.webp"
   },
   {
     "slug": "to-thuy-nguyet-10017",
@@ -2857,7 +2986,8 @@
     ],
     "effectSummaryVi": "Tơ Thủy Nguyệt (Lunarwater Threads) là kỹ thuật chủ động hệ Nước bậc T3 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/to-thuy-nguyet-10017.webp"
   },
   {
     "slug": "keo-10018",
@@ -2879,7 +3009,8 @@
     ],
     "effectSummaryVi": "Kéo (Gravity Pull) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Kỵ Sĩ, phạm vi 7 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/keo-10018.webp"
   },
   {
     "slug": "anh-sang-tri-lieu-10021",
@@ -2901,7 +3032,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Trị Liệu (Radiant Restoration) là kỹ thuật chủ động hệ Chuẩn bậc T2 của nhánh Hiền Triết, phạm vi 4 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/anh-sang-tri-lieu-10021.webp"
   },
   {
     "slug": "tram-lua-10026",
@@ -2923,7 +3055,8 @@
     ],
     "effectSummaryVi": "Trảm Lửa (Fire Slash) là kỹ thuật chủ động hệ Lửa bậc T2 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tram-lua-10026.webp"
   },
   {
     "slug": "bua-suy-yeu-10029",
@@ -2945,7 +3078,8 @@
     ],
     "effectSummaryVi": "Bùa Suy Yếu (Weakening Hex) là kỹ thuật chủ động hệ Bóng Tối bậc T2 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bua-suy-yeu-10029.webp"
   },
   {
     "slug": "thuat-tru-bang-10035",
@@ -2967,7 +3101,8 @@
     ],
     "effectSummaryVi": "Thuật Trụ Băng (Ice Spike) là kỹ thuật chủ động hệ Nước bậc T1 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thuat-tru-bang-10035.webp"
   },
   {
     "slug": "tinh-cau-phu-suong-10038",
@@ -2989,7 +3124,8 @@
     ],
     "effectSummaryVi": "Tinh Cầu Phủ Sương (Frosty Nova) là kỹ thuật chủ động hệ Nước bậc T2 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T2 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tinh-cau-phu-suong-10038.webp"
   },
   {
     "slug": "tay-vuc-tham-10040",
@@ -3011,7 +3147,8 @@
     ],
     "effectSummaryVi": "Tay Vực Thẳm (Abyssal Hand) là kỹ thuật chủ động hệ Bóng Tối bậc T3 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tay-vuc-tham-10040.webp"
   },
   {
     "slug": "xung-kich-gio-roi-10043",
@@ -3033,7 +3170,8 @@
     ],
     "effectSummaryVi": "Xung Kích Gió Rơi (Diving Gale) là kỹ thuật chủ động hệ Gió bậc T1 của nhánh Kỵ Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xung-kich-gio-roi-10043.webp"
   },
   {
     "slug": "hoa-bang-huy-diet-10044",
@@ -3055,7 +3193,8 @@
     ],
     "effectSummaryVi": "Hoa Băng Hủy Diệt (Frostbite Blossom) là kỹ thuật chủ động hệ Nước bậc T2 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hoa-bang-huy-diet-10044.webp"
   },
   {
     "slug": "vong-bao-ho-10046",
@@ -3077,7 +3216,8 @@
     ],
     "effectSummaryVi": "Vòng Bảo Hộ (Guardian Ring) là kỹ thuật chủ động hệ Vật Lý bậc T2 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/vong-bao-ho-10046.webp"
   },
   {
     "slug": "bua-hon-don-10059",
@@ -3099,7 +3239,8 @@
     ],
     "effectSummaryVi": "Bùa Hỗn Độn (Chaos Rune) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bua-hon-don-10059.webp"
   },
   {
     "slug": "lua-ho-than-10061",
@@ -3121,7 +3262,8 @@
     ],
     "effectSummaryVi": "Lửa Hộ Thân (Flame Aura) là kỹ thuật chủ động hệ Lửa bậc T2 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Lửa giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T2 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lua-ho-than-10061.webp"
   },
   {
     "slug": "xoay-nuoc-may-10062",
@@ -3143,7 +3285,8 @@
     ],
     "effectSummaryVi": "Xoáy Nước Mây (Aqua Vortex) là kỹ thuật chủ động hệ Nước bậc T3 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T3 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xoay-nuoc-may-10062.webp"
   },
   {
     "slug": "nghiep-hoa-tuyet-menh-10068",
@@ -3165,7 +3308,8 @@
     ],
     "effectSummaryVi": "Nghiệp Hỏa Tuyệt Mệnh (Hellfire Requiem) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nghiep-hoa-tuyet-menh-10068.webp"
   },
   {
     "slug": "phun-lua-10072",
@@ -3187,7 +3331,8 @@
     ],
     "effectSummaryVi": "Phun Lửa (Flame Jet) là kỹ thuật chủ động hệ Lửa bậc T1 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T1 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/phun-lua-10072.webp"
   },
   {
     "slug": "bao-ho-linh-nang-10077",
@@ -3209,7 +3354,8 @@
     ],
     "effectSummaryVi": "Bảo Hộ Linh Năng (Spirit Aegis) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ho-linh-nang-10077.webp"
   },
   {
     "slug": "quay-nhieu-cam-chan-10084",
@@ -3231,7 +3377,8 @@
     ],
     "effectSummaryVi": "Quấy Nhiễu Cầm Chân (Hamper Strike) là kỹ thuật chủ động hệ Ánh Sáng bậc T3 của nhánh Kỵ Sĩ, phạm vi 4 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/quay-nhieu-cam-chan-10084.webp"
   },
   {
     "slug": "mua-gio-toc-hanh-10086",
@@ -3253,7 +3400,8 @@
     ],
     "effectSummaryVi": "Múa Gió Tốc Hành (Gale Dance) là kỹ thuật chủ động hệ Vật Lý bậc T3 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/mua-gio-toc-hanh-10086.webp"
   },
   {
     "slug": "tram-tuyet-khi-10087",
@@ -3275,7 +3423,8 @@
     ],
     "effectSummaryVi": "Trảm Tuyệt Khí (Air Break) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tram-tuyet-khi-10087.webp"
   },
   {
     "slug": "dao-gio-xoay-10091",
@@ -3297,7 +3446,8 @@
     ],
     "effectSummaryVi": "Dao Gió Xoáy (Wind Blade Spiral) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Gió khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dao-gio-xoay-10091.webp"
   },
   {
     "slug": "khi-the-pha-tran-10092",
@@ -3319,7 +3469,8 @@
     ],
     "effectSummaryVi": "Khí Thế Phá Trận (Formation Breaker) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khi-the-pha-tran-10092.webp"
   },
   {
     "slug": "song-du-xoay-10099",
@@ -3341,7 +3492,8 @@
     ],
     "effectSummaryVi": "Sóng Dữ Xoáy (Raging Maelstrom) là kỹ thuật chủ động hệ Nước bậc T3 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/song-du-xoay-10099.webp"
   },
   {
     "slug": "bong-den-khiep-so-10104",
@@ -3363,7 +3515,8 @@
     ],
     "effectSummaryVi": "Bóng Đen Khiếp Sợ (Dreadful Shadow) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Đấu Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/bong-den-khiep-so-10104.webp"
   },
   {
     "slug": "thanh-linh-cuc-huy-10107",
@@ -3385,7 +3538,8 @@
     ],
     "effectSummaryVi": "Thánh Linh Cực Huy (Sacred Shine) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, phạm vi 3 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thanh-linh-cuc-huy-10107.webp"
   },
   {
     "slug": "chem-lien-hoan-thep-10109",
@@ -3407,7 +3561,8 @@
     ],
     "effectSummaryVi": "Chém Liên Hoàn Thép (Iron Slashes) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chem-lien-hoan-thep-10109.webp"
   },
   {
     "slug": "bai-hat-gio-lanh-10112",
@@ -3429,7 +3584,8 @@
     ],
     "effectSummaryVi": "Bài Hát Gió Lạnh (Glacial Song) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Đấu Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bai-hat-gio-lanh-10112.webp"
   },
   {
     "slug": "gai-bang-phach-10114",
@@ -3451,7 +3607,8 @@
     ],
     "effectSummaryVi": "Gai Băng Phách (Frost Thorn) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gai-bang-phach-10114.webp"
   },
   {
     "slug": "cuong-phong-kep-10118",
@@ -3473,7 +3630,8 @@
     ],
     "effectSummaryVi": "Cuồng Phong Kép (Twin Gale) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 0 lượt với 2 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Gió khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/cuong-phong-kep-10118.webp"
   },
   {
     "slug": "hai-linh-hon-10120",
@@ -3495,7 +3653,8 @@
     ],
     "effectSummaryVi": "Hái Linh Hồn (Soul Reap) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 2 lượt với 2 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hai-linh-hon-10120.webp"
   },
   {
     "slug": "no-chu-thuat-10121",
@@ -3517,7 +3676,8 @@
     ],
     "effectSummaryVi": "Nổ Chú Thuật (Hexed Blast) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/no-chu-thuat-10121.webp"
   },
   {
     "slug": "anh-sang-tri-lieu-anh-sang-hac-huu-10132",
@@ -3539,7 +3699,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Trị Liệu-Ánh Sáng Hắc Hưu (DNTxiaohei_8003) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sang-tri-lieu-anh-sang-hac-huu-10132.webp"
   },
   {
     "slug": "lang-giap-than-thanh-10136",
@@ -3561,7 +3722,8 @@
     ],
     "effectSummaryVi": "Lăng Giáp Thần Thánh (Prism Aegis) là kỹ thuật chủ động hệ Ánh Sáng bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lang-giap-than-thanh-10136.webp"
   },
   {
     "slug": "dong-ao-anh-ve-10138",
@@ -3583,7 +3745,8 @@
     ],
     "effectSummaryVi": "Dòng Ảo Ảnh Về (Phantom Current) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dong-ao-anh-ve-10138.webp"
   },
   {
     "slug": "hu-vo-xam-lan-10145",
@@ -3605,7 +3768,8 @@
     ],
     "effectSummaryVi": "Hư Vô Xâm Lấn (Void Assault) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 0 lượt với 2 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hu-vo-xam-lan-10145.webp"
   },
   {
     "slug": "xet-xu-chan-ngon-10146",
@@ -3627,7 +3791,8 @@
     ],
     "effectSummaryVi": "Xét Xử Chân Ngôn (Judgment Word) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 2 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xet-xu-chan-ngon-10146.webp"
   },
   {
     "slug": "nuoc-nguon-bung-no-10147",
@@ -3649,7 +3814,8 @@
     ],
     "effectSummaryVi": "Nước Nguồn Bùng Nổ (Tideburst) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nuoc-nguon-bung-no-10147.webp"
   },
   {
     "slug": "tu-lua-no-tung-10150",
@@ -3671,7 +3837,8 @@
     ],
     "effectSummaryVi": "Tụ Lửa Nổ Tung (Flare Eruption) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 2 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Lửa khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tu-lua-no-tung-10150.webp"
   },
   {
     "slug": "nam-dam-hoa-nguc-10157",
@@ -3693,7 +3860,8 @@
     ],
     "effectSummaryVi": "Nắm Đấm Hỏa Ngục (Hellfire Fist) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Lửa giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nam-dam-hoa-nguc-10157.webp"
   },
   {
     "slug": "chem-lua-cuc-han-10159",
@@ -3715,7 +3883,8 @@
     ],
     "effectSummaryVi": "Chém Lửa Cực Hạn (Inferno Sever) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 1 ô phía trước, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chem-lua-cuc-han-10159.webp"
   },
   {
     "slug": "don-loan-vu-10162",
@@ -3737,7 +3906,8 @@
     ],
     "effectSummaryVi": "Đòn Loạn Vũ (Flurry Strike) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, phạm vi 1 ô phía trước, hồi 2 lượt với 3 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/don-loan-vu-10162.webp"
   },
   {
     "slug": "bao-ve-ngung-suong-10165",
@@ -3759,7 +3929,8 @@
     ],
     "effectSummaryVi": "Bảo Vệ Ngưng Sương (Frost Protection) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Kỵ Sĩ, bản thân / toàn vùng, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ve-ngung-suong-10165.webp"
   },
   {
     "slug": "hon-ma-bong-toi-10170",
@@ -3781,7 +3952,8 @@
     ],
     "effectSummaryVi": "Hồn Ma Bóng Tối (Shadow Wraith) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Bóng Tối: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hon-ma-bong-toi-10170.webp"
   },
   {
     "slug": "nguyen-uoc-nhan-tu-10171",
@@ -3803,7 +3975,8 @@
     ],
     "effectSummaryVi": "Nguyện Ước Nhân Từ (Merciful Wish) là kỹ thuật chủ động hệ Chuẩn bậc T4 của nhánh Hiền Triết, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp chủ động kích ấn / trị liệu trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nguyen-uoc-nhan-tu-10171.webp"
   },
   {
     "slug": "luoi-dao-xoay-10173",
@@ -3825,7 +3998,8 @@
     ],
     "effectSummaryVi": "Lưỡi Dao Xoáy (Whirling Blades) là kỹ thuật chủ động hệ Vật Lý bậc T4 của nhánh Đấu Sĩ, phạm vi 2 ô xung quanh, hồi 1 lượt với 4 hit ước tính.",
     "metaUsageVi": "Đa hit hệ Vật Lý giúp chồng nhanh 10 tầng Lưỡi Đao Phán Quyết cho Đấu Sĩ T4 khi săn Boss đơn & Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-dao-xoay-10173.webp"
   },
   {
     "slug": "chop-lua-dot-kich-10176",
@@ -3847,7 +4021,8 @@
     ],
     "effectSummaryVi": "Chớp Lửa Đột Kích (Ignition Strike) là kỹ thuật chủ động hệ Lửa bậc T4 của nhánh Đấu Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chop-lua-dot-kich-10176.webp"
   },
   {
     "slug": "tuyet-bang-pha-10178",
@@ -3869,7 +4044,8 @@
     ],
     "effectSummaryVi": "Tuyết Băng Phá (Frost Shatter) là kỹ thuật chủ động hệ Nước bậc T4 của nhánh Thuật Sĩ, phạm vi 4 ô xung quanh, hồi 0 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Nước khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tuyet-bang-pha-10178.webp"
   },
   {
     "slug": "don-loc-nguoc-10181",
@@ -3891,7 +4067,8 @@
     ],
     "effectSummaryVi": "Đòn Lốc Ngược (Backdraft Strike) là kỹ thuật chủ động hệ Gió bậc T4 của nhánh Thuật Sĩ, phạm vi 5 ô xung quanh, hồi 1 lượt với 3 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Gió khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/don-loc-nguoc-10181.webp"
   },
   {
     "slug": "no-chu-thuat-bong-ma-nuot-dem-10187",
@@ -3913,7 +4090,8 @@
     ],
     "effectSummaryVi": "Nổ Chú Thuật-Bóng Ma Nuốt Đêm (Nổ Chú Thuật-Bóng Ma Nuốt Đêm) là kỹ thuật chủ động hệ Bóng Tối bậc T4 của nhánh Thuật Sĩ, phạm vi 3 ô xung quanh, hồi 1 lượt với 1 hit ước tính.",
     "metaUsageVi": "Kẹp tốt trong bộ Kỹ Thuật Thuật Sĩ T4 hệ Bóng Tối khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/no-chu-thuat-bong-ma-nuot-dem-10187.webp"
   },
   {
     "slug": "thanh-dong-vach-sat-huyen-vu-tran-nui-10128",
@@ -3935,7 +4113,8 @@
     ],
     "effectSummaryVi": "Thành Đồng Vách Sắt-Huyền Vũ Trấn Núi (Iron Fortress - Terra Aegis) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thanh-dong-vach-sat-huyen-vu-tran-nui-10128.webp"
   },
   {
     "slug": "tam-nhan-thau-suot-10500",
@@ -3957,7 +4136,8 @@
     ],
     "effectSummaryVi": "Tâm Nhãn Thấu Suốt (Insightful Eye) là bí thuật bị động bậc T1 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T1 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tam-nhan-thau-suot-10500.webp"
   },
   {
     "slug": "loi-lua-boc-pha-10503",
@@ -3979,7 +4159,8 @@
     ],
     "effectSummaryVi": "Lõi Lửa Bộc Phá (Fiery Burst) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/loi-lua-boc-pha-10503.webp"
   },
   {
     "slug": "khien-ap-suat-gio-10513",
@@ -4001,7 +4182,8 @@
     ],
     "effectSummaryVi": "Khiên Áp Suất Gió (Gale Shield) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khien-ap-suat-gio-10513.webp"
   },
   {
     "slug": "thua-thang-truy-kich-10516",
@@ -4023,7 +4205,8 @@
     ],
     "effectSummaryVi": "Thừa Thắng Truy Kích (Pursuit of Victory) là bí thuật bị động bậc T2 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thua-thang-truy-kich-10516.webp"
   },
   {
     "slug": "y-chi-bat-khuat-10518",
@@ -4045,7 +4228,8 @@
     ],
     "effectSummaryVi": "Ý Chí Bất Khuất (Indomitable Will) là bí thuật bị động bậc T2 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/y-chi-bat-khuat-10518.webp"
   },
   {
     "slug": "xung-kich-linh-hon-10530",
@@ -4067,7 +4251,8 @@
     ],
     "effectSummaryVi": "Xung Kích Linh Hồn (Soul Impact) là bí thuật bị động bậc T2 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xung-kich-linh-hon-10530.webp"
   },
   {
     "slug": "hoi-sinh-ke-chet-10531",
@@ -4089,7 +4274,8 @@
     ],
     "effectSummaryVi": "Hồi Sinh Kẻ Chết (Resurrection) là bí thuật bị động bậc T2 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/hoi-sinh-ke-chet-10531.webp"
   },
   {
     "slug": "kiem-phan-kich-10537",
@@ -4111,7 +4297,8 @@
     ],
     "effectSummaryVi": "Kiếm Phản Kích (Counter Blade) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/kiem-phan-kich-10537.webp"
   },
   {
     "slug": "phan-xa-vector-10541",
@@ -4133,7 +4320,8 @@
     ],
     "effectSummaryVi": "Phản Xạ Vector (Rebound) là bí thuật bị động bậc T2 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/phan-xa-vector-10541.webp"
   },
   {
     "slug": "luoi-dao-than-khoc-10544",
@@ -4155,7 +4343,8 @@
     ],
     "effectSummaryVi": "Lưỡi Đao Than Khóc (Blade of Lament) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-dao-than-khoc-10544.webp"
   },
   {
     "slug": "linh-hon-ban-tung-10545",
@@ -4177,7 +4366,8 @@
     ],
     "effectSummaryVi": "Linh Hồn Bắn Tung (Soul Splash) là bí thuật bị động bậc T3 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-hon-ban-tung-10545.webp"
   },
   {
     "slug": "ma-luc-tuon-trao-10554",
@@ -4199,7 +4389,8 @@
     ],
     "effectSummaryVi": "Ma Lực Tuôn Trào (Mana Surge) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/ma-luc-tuon-trao-10554.webp"
   },
   {
     "slug": "ao-anh-hu-khong-10556",
@@ -4221,7 +4412,8 @@
     ],
     "effectSummaryVi": "Ảo Ảnh Hư Không (Void Bubble) là bí thuật bị động bậc T2 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T2 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/ao-anh-hu-khong-10556.webp"
   },
   {
     "slug": "ngung-nuoc-thanh-bang-10560",
@@ -4243,7 +4435,8 @@
     ],
     "effectSummaryVi": "Ngưng Nước Thành Băng (Water to Ice) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ngung-nuoc-thanh-bang-10560.webp"
   },
   {
     "slug": "loi-lua-10561",
@@ -4265,7 +4458,8 @@
     ],
     "effectSummaryVi": "Lối Lửa (Flaming Path) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/loi-lua-10561.webp"
   },
   {
     "slug": "dot-kich-pha-giap-10568",
@@ -4287,7 +4481,8 @@
     ],
     "effectSummaryVi": "Đột Kích Phá Giáp (Piercing Assault) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/dot-kich-pha-giap-10568.webp"
   },
   {
     "slug": "thanh-dong-vach-sat-10571",
@@ -4309,7 +4504,8 @@
     ],
     "effectSummaryVi": "Thành Đồng Vách Sắt (Iron Fortress) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/thanh-dong-vach-sat-10571.webp"
   },
   {
     "slug": "nguon-song-doi-dao-10572",
@@ -4331,7 +4527,8 @@
     ],
     "effectSummaryVi": "Nguồn Sống Dồi Dào (Source of Vitality) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nguon-song-doi-dao-10572.webp"
   },
   {
     "slug": "luoi-dao-phan-quyet-10574",
@@ -4353,7 +4550,8 @@
     ],
     "effectSummaryVi": "Lưỡi Đao Phán Quyết (Blade of Judgment) là bí thuật bị động bậc T3 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/luoi-dao-phan-quyet-10574.webp"
   },
   {
     "slug": "lua-chay-dong-co-10576",
@@ -4375,7 +4573,8 @@
     ],
     "effectSummaryVi": "Lửa Cháy Đồng Cỏ (Raging Wildfire) là bí thuật bị động bậc T2 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T2 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lua-chay-dong-co-10576.webp"
   },
   {
     "slug": "loi-the-bao-ho-10580",
@@ -4397,7 +4596,8 @@
     ],
     "effectSummaryVi": "Lời Thề Bảo Hộ (Oath of Vigil) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/loi-the-bao-ho-10580.webp"
   },
   {
     "slug": "hoi-sinh-tiem-nang-10581",
@@ -4419,7 +4619,8 @@
     ],
     "effectSummaryVi": "Hồi Sinh Tiềm Năng (Potential Rebirth) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hoi-sinh-tiem-nang-10581.webp"
   },
   {
     "slug": "co-the-tram-tran-10582",
@@ -4441,7 +4642,8 @@
     ],
     "effectSummaryVi": "Cơ Thể Trăm Trận (Frame of Battles) là bí thuật bị động bậc T2 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/co-the-tram-tran-10582.webp"
   },
   {
     "slug": "lien-ket-xui-xeo-10585",
@@ -4463,7 +4665,8 @@
     ],
     "effectSummaryVi": "Liên Kết Xui Xẻo (Linked Misfortune) là bí thuật bị động bậc T3 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/lien-ket-xui-xeo-10585.webp"
   },
   {
     "slug": "bong-toi-phuc-thu-10586",
@@ -4485,7 +4688,8 @@
     ],
     "effectSummaryVi": "Bóng Tối Phục Thù (Shadow Vengeance) là bí thuật bị động bậc T3 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/bong-toi-phuc-thu-10586.webp"
   },
   {
     "slug": "long-vu-chien-dao-10595",
@@ -4507,7 +4711,8 @@
     ],
     "effectSummaryVi": "Lông Vũ Chiến Đao (Sharp Feathers) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/long-vu-chien-dao-10595.webp"
   },
   {
     "slug": "noi-dau-bao-to-10598",
@@ -4529,7 +4734,8 @@
     ],
     "effectSummaryVi": "Nỗi Đau Bão Tố (Cyclone Lament) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/noi-dau-bao-to-10598.webp"
   },
   {
     "slug": "bi-sach-ao-quang-10601",
@@ -4551,7 +4757,8 @@
     ],
     "effectSummaryVi": "Bí Sách Ảo Quang (Phantom Light) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bi-sach-ao-quang-10601.webp"
   },
   {
     "slug": "tung-niem-nhanh-10604",
@@ -4573,7 +4780,8 @@
     ],
     "effectSummaryVi": "Tụng Niệm Nhanh (Rapid Cast) là bí thuật bị động bậc T3 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T3 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tung-niem-nhanh-10604.webp"
   },
   {
     "slug": "bao-ve-bang-gia-10605",
@@ -4595,7 +4803,8 @@
     ],
     "effectSummaryVi": "Bảo Vệ Băng Giá (Frost Guard) là bí thuật bị động bậc T3 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T3 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ve-bang-gia-10605.webp"
   },
   {
     "slug": "truong-khi-cuc-han-10607",
@@ -4617,7 +4826,8 @@
     ],
     "effectSummaryVi": "Trường Khí Cực Hàn (Frigid Aura) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/truong-khi-cuc-han-10607.webp"
   },
   {
     "slug": "chuc-phuc-that-long-10610",
@@ -4639,7 +4849,8 @@
     ],
     "effectSummaryVi": "Chúc Phúc Thật Lòng (Mantra of Blessings) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chuc-phuc-that-long-10610.webp"
   },
   {
     "slug": "linh-luc-chua-lanh-10613",
@@ -4661,7 +4872,8 @@
     ],
     "effectSummaryVi": "Linh Lực Chữa Lành (Healing Shift) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-luc-chua-lanh-10613.webp"
   },
   {
     "slug": "chua-tri-thanh-linh-10615",
@@ -4683,7 +4895,8 @@
     ],
     "effectSummaryVi": "Chữa Trị Thánh Linh (Holy Restoration) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chua-tri-thanh-linh-10615.webp"
   },
   {
     "slug": "than-phap-anh-diet-10621",
@@ -4705,7 +4918,8 @@
     ],
     "effectSummaryVi": "Thân Pháp ảnh Diệt (Shadowstep) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/than-phap-anh-diet-10621.webp"
   },
   {
     "slug": "y-chi-sen-lua-10623",
@@ -4727,7 +4941,8 @@
     ],
     "effectSummaryVi": "Ý Chí Sen Lửa (Scarlet Zeal) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/y-chi-sen-lua-10623.webp"
   },
   {
     "slug": "buoc-nhay-anh-sang-10626",
@@ -4749,7 +4964,8 @@
     ],
     "effectSummaryVi": "Bước Nhảy Ánh Sáng (Radiant Warp) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/buoc-nhay-anh-sang-10626.webp"
   },
   {
     "slug": "quy-luat-sinh-menh-10628",
@@ -4771,7 +4987,8 @@
     ],
     "effectSummaryVi": "Quy Luật Sinh Mệnh (Vital Rhythm) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/quy-luat-sinh-menh-10628.webp"
   },
   {
     "slug": "ky-thuat-tu-linh-10629",
@@ -4793,7 +5010,8 @@
     ],
     "effectSummaryVi": "Kỳ Thuật Tụ Linh (Soulweave) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Lửa, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Lửa: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ky-thuat-tu-linh-10629.webp"
   },
   {
     "slug": "linh-duoc-hoi-sinh-10632",
@@ -4815,7 +5033,8 @@
     ],
     "effectSummaryVi": "Linh Dược Hồi Sinh (Rejuvenating Elixir) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-duoc-hoi-sinh-10632.webp"
   },
   {
     "slug": "suc-manh-trung-phat-10634",
@@ -4837,7 +5056,8 @@
     ],
     "effectSummaryVi": "Sức Mạnh Trừng Phạt (Power of Retribution) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/suc-manh-trung-phat-10634.webp"
   },
   {
     "slug": "hoi-lanh-troi-buoc-10637",
@@ -4859,7 +5079,8 @@
     ],
     "effectSummaryVi": "Hơi Lạnh Trói Buộc (Ice Shackles) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hoi-lanh-troi-buoc-10637.webp"
   },
   {
     "slug": "giap-hon-u-anh-10644",
@@ -4881,7 +5102,8 @@
     ],
     "effectSummaryVi": "Giáp Hồn U Ảnh (Nightshade Soulplate) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/giap-hon-u-anh-10644.webp"
   },
   {
     "slug": "khe-uoc-chan-ly-10645",
@@ -4903,7 +5125,8 @@
     ],
     "effectSummaryVi": "Khế Ước Chân Lý (Veritas Pact) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khe-uoc-chan-ly-10645.webp"
   },
   {
     "slug": "the-nuoc-dang-trao-10647",
@@ -4925,7 +5148,8 @@
     ],
     "effectSummaryVi": "Thế Nước Dâng Trào (Riptide) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/the-nuoc-dang-trao-10647.webp"
   },
   {
     "slug": "noi-lua-linh-hon-10648",
@@ -4947,7 +5171,8 @@
     ],
     "effectSummaryVi": "Nổi Lửa Linh Hồn (Pyre of Souls) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/noi-lua-linh-hon-10648.webp"
   },
   {
     "slug": "suc-manh-pha-mon-10655",
@@ -4969,7 +5194,8 @@
     ],
     "effectSummaryVi": "Sức Mạnh Phá Mòn (Ruinblight) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/suc-manh-pha-mon-10655.webp"
   },
   {
     "slug": "nguc-mau-thieu-rui-10656",
@@ -4991,7 +5217,8 @@
     ],
     "effectSummaryVi": "Ngục Máu Thiêu Rụi (Hellblood Frenzy) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nguc-mau-thieu-rui-10656.webp"
   },
   {
     "slug": "bao-ve-thanh-uoc-10661",
@@ -5013,7 +5240,8 @@
     ],
     "effectSummaryVi": "Bảo Vệ Thánh Ước (Covenant Aegis) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ve-thanh-uoc-10661.webp"
   },
   {
     "slug": "vung-bang-suong-10663",
@@ -5035,7 +5263,8 @@
     ],
     "effectSummaryVi": "Vùng Băng Sương (Frost Domain) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vung-bang-suong-10663.webp"
   },
   {
     "slug": "thau-hon-mon-xuong-10666",
@@ -5057,7 +5286,8 @@
     ],
     "effectSummaryVi": "Thấu Hồn Mòn Xương (Soul Corrosion) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thau-hon-mon-xuong-10666.webp"
   },
   {
     "slug": "vat-to-bao-ve-10669",
@@ -5079,7 +5309,8 @@
     ],
     "effectSummaryVi": "Vật Tổ Bảo Vệ (Guardian Totem) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vat-to-bao-ve-10669.webp"
   },
   {
     "slug": "suc-manh-tuc-toc-10670",
@@ -5101,7 +5332,8 @@
     ],
     "effectSummaryVi": "Sức Mạnh Tức Tốc (Temporal Swiftness) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/suc-manh-tuc-toc-10670.webp"
   },
   {
     "slug": "tang-hinh-dem-toi-10673",
@@ -5123,7 +5355,8 @@
     ],
     "effectSummaryVi": "Tàng Hình Đêm Tối (Shadow Stealth) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tang-hinh-dem-toi-10673.webp"
   },
   {
     "slug": "song-ngam-bang-gia-10676",
@@ -5145,7 +5378,8 @@
     ],
     "effectSummaryVi": "Sóng Ngầm Băng Giá (Frost Undertow) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/song-ngam-bang-gia-10676.webp"
   },
   {
     "slug": "bien-lua-tai-sinh-10677",
@@ -5167,7 +5401,8 @@
     ],
     "effectSummaryVi": "Biển Lửa Tái Sinh (Phoenix Rise) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bien-lua-tai-sinh-10677.webp"
   },
   {
     "slug": "y-thuc-do-don-10507",
@@ -5189,7 +5424,8 @@
     ],
     "effectSummaryVi": "Ý Thức Đỡ Đòn (Block Awareness) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/y-thuc-do-don-10507.webp"
   },
   {
     "slug": "phan-don-10509",
@@ -5211,7 +5447,8 @@
     ],
     "effectSummaryVi": "Phản Đòn (Eye for an Eye) là bí thuật bị động bậc T2 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/phan-don-10509.webp"
   },
   {
     "slug": "niem-tin-suc-manh-10535",
@@ -5233,7 +5470,8 @@
     ],
     "effectSummaryVi": "Niềm Tin Sức Mạnh (Strength Rules) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/niem-tin-suc-manh-10535.webp"
   },
   {
     "slug": "giap-tinh-tam-10539",
@@ -5255,7 +5493,8 @@
     ],
     "effectSummaryVi": "Giáp Tịnh Tâm (Pure Protection) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/giap-tinh-tam-10539.webp"
   },
   {
     "slug": "cuong-phong-tuyet-y-10546",
@@ -5277,7 +5516,8 @@
     ],
     "effectSummaryVi": "Cuồng Phong Tuyệt Ý (Relentless Frenzy) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/cuong-phong-tuyet-y-10546.webp"
   },
   {
     "slug": "linh-hon-ben-bi-10550",
@@ -5299,7 +5539,8 @@
     ],
     "effectSummaryVi": "Linh Hồn Bền Bỉ (Tough Soul) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-hon-ben-bi-10550.webp"
   },
   {
     "slug": "nhin-thau-10559",
@@ -5321,7 +5562,8 @@
     ],
     "effectSummaryVi": "Nhìn Thấu (Insight) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nhin-thau-10559.webp"
   },
   {
     "slug": "song-gon-xung-kich-10563",
@@ -5343,7 +5585,8 @@
     ],
     "effectSummaryVi": "Sóng Gợn Xung Kích (Ripple Impact) là bí thuật bị động bậc T2 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/song-gon-xung-kich-10563.webp"
   },
   {
     "slug": "quyet-dau-sieu-toc-10564",
@@ -5365,7 +5608,8 @@
     ],
     "effectSummaryVi": "Quyết Đấu Siêu Tốc (Blazing Clash) là bí thuật bị động bậc T2 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/quyet-dau-sieu-toc-10564.webp"
   },
   {
     "slug": "an-mon-bong-toi-10565",
@@ -5387,7 +5631,8 @@
     ],
     "effectSummaryVi": "Ăn Mòn Bóng Tối (Shadow Erosion) là bí thuật bị động bậc T2 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/an-mon-bong-toi-10565.webp"
   },
   {
     "slug": "giap-phan-don-10567",
@@ -5409,7 +5654,8 @@
     ],
     "effectSummaryVi": "Giáp Phản Đòn (Reflective Armor) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/giap-phan-don-10567.webp"
   },
   {
     "slug": "bong-phong-ma-10569",
@@ -5431,7 +5677,8 @@
     ],
     "effectSummaryVi": "Bóng Phong Ma (Wind's Shadow) là bí thuật bị động bậc T2 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T2 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bong-phong-ma-10569.webp"
   },
   {
     "slug": "tri-lieu-du-10570",
@@ -5453,7 +5700,8 @@
     ],
     "effectSummaryVi": "Trị Liệu Dư (Overhealing) là bí thuật bị động bậc T3 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tri-lieu-du-10570.webp"
   },
   {
     "slug": "bao-ve-sinh-menh-10575",
@@ -5475,7 +5723,8 @@
     ],
     "effectSummaryVi": "Bảo Vệ Sinh Mệnh (Soul Protection) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ve-sinh-menh-10575.webp"
   },
   {
     "slug": "chieu-xa-quang-nang-10577",
@@ -5497,7 +5746,8 @@
     ],
     "effectSummaryVi": "Chiếu Xạ Quang Năng (Radiant Sear) là bí thuật bị động bậc T3 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T3 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/chieu-xa-quang-nang-10577.webp"
   },
   {
     "slug": "chu-thuat-cong-huong-10578",
@@ -5519,7 +5769,8 @@
     ],
     "effectSummaryVi": "Chú Thuật Cộng Hưởng (Curse Resonance) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chu-thuat-cong-huong-10578.webp"
   },
   {
     "slug": "than-the-nguyen-to-10583",
@@ -5541,7 +5792,8 @@
     ],
     "effectSummaryVi": "Thân Thể Nguyên Tố (Elemental Body) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/than-the-nguyen-to-10583.webp"
   },
   {
     "slug": "khe-uoc-trieu-hoi-10584",
@@ -5563,7 +5815,8 @@
     ],
     "effectSummaryVi": "Khế Ước Triệu Hồi (Summoning Pact) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khe-uoc-trieu-hoi-10584.webp"
   },
   {
     "slug": "tinh-thong-chi-mang-10588",
@@ -5585,7 +5838,8 @@
     ],
     "effectSummaryVi": "Tinh Thông Chí Mạng (Crit Mastery) là bí thuật bị động bậc T2 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tinh-thong-chi-mang-10588.webp"
   },
   {
     "slug": "ho-ve-dot-hon-10590",
@@ -5607,7 +5861,8 @@
     ],
     "effectSummaryVi": "Hộ Vệ Đốt Hồn (Soulfire Protection) là bí thuật bị động bậc T3 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ho-ve-dot-hon-10590.webp"
   },
   {
     "slug": "linh-khe-cong-huong-10591",
@@ -5629,7 +5884,8 @@
     ],
     "effectSummaryVi": "Linh Khế Cộng Hưởng (Soul Pact Resonance) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-khe-cong-huong-10591.webp"
   },
   {
     "slug": "luoi-tuyet-hon-10594",
@@ -5651,7 +5907,8 @@
     ],
     "effectSummaryVi": "Lưỡi Tuyệt Hồn (Soul Breaker) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-tuyet-hon-10594.webp"
   },
   {
     "slug": "han-bang-linh-ho-10596",
@@ -5673,7 +5930,8 @@
     ],
     "effectSummaryVi": "Hàn Băng Linh Hộ (Frostsoul Ward) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/han-bang-linh-ho-10596.webp"
   },
   {
     "slug": "hoi-tho-cua-lua-10597",
@@ -5695,7 +5953,8 @@
     ],
     "effectSummaryVi": "Hơi Thở Của Lửa (Fiery Rejuvenation) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hoi-tho-cua-lua-10597.webp"
   },
   {
     "slug": "liet-hon-boc-lua-10599",
@@ -5717,7 +5976,8 @@
     ],
     "effectSummaryVi": "Liệt Hồn Bốc Lửa (Explosive Spirit) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/liet-hon-boc-lua-10599.webp"
   },
   {
     "slug": "nguyen-to-hoa-hop-10602",
@@ -5739,7 +5999,8 @@
     ],
     "effectSummaryVi": "Nguyên Tố Hòa Hợp (Elemental Harmony) là bí thuật bị động bậc T2 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T2 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/nguyen-to-hoa-hop-10602.webp"
   },
   {
     "slug": "trieu-hoi-dot-hon-10603",
@@ -5761,7 +6022,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi Đốt Hồn (Soul Spark) là bí thuật bị động bậc T2 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-dot-hon-10603.webp"
   },
   {
     "slug": "anh-sac-buot-gia-10606",
@@ -5783,7 +6045,8 @@
     ],
     "effectSummaryVi": "Ánh Sắc Buốt Giá (Frigid Glint) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sac-buot-gia-10606.webp"
   },
   {
     "slug": "ung-bien-chien-thuat-10609",
@@ -5805,7 +6068,8 @@
     ],
     "effectSummaryVi": "Ứng Biến Chiến Thuật (Tactical Adaptation) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ung-bien-chien-thuat-10609.webp"
   },
   {
     "slug": "tinh-tu-xuat-hien-10611",
@@ -5827,7 +6091,8 @@
     ],
     "effectSummaryVi": "Tinh Tú Xuất Hiện (Falling Dark Star) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tinh-tu-xuat-hien-10611.webp"
   },
   {
     "slug": "tich-luy-than-an-10616",
@@ -5849,7 +6114,8 @@
     ],
     "effectSummaryVi": "Tích Lũy Thần Ân (Holy Recuperation) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tich-luy-than-an-10616.webp"
   },
   {
     "slug": "nhip-dieu-than-thanh-10617",
@@ -5871,7 +6137,8 @@
     ],
     "effectSummaryVi": "Nhịp Điệu Thần Thánh (Sacred Rhythm) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nhip-dieu-than-thanh-10617.webp"
   },
   {
     "slug": "lanh-chua-gio-10618",
@@ -5893,7 +6160,8 @@
     ],
     "effectSummaryVi": "Lãnh Chúa Gió (Windless Lord) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lanh-chua-gio-10618.webp"
   },
   {
     "slug": "y-kiem-xe-gio-10619",
@@ -5915,7 +6183,8 @@
     ],
     "effectSummaryVi": "Ý Kiếm Xé Gió (Tempest Edge) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/y-kiem-xe-gio-10619.webp"
   },
   {
     "slug": "khac-tia-set-10625",
@@ -5937,7 +6206,8 @@
     ],
     "effectSummaryVi": "Khắc Tia Sét (Thunderbolt Mark) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/khac-tia-set-10625.webp"
   },
   {
     "slug": "dong-ngam-nuot-bong-10630",
@@ -5959,7 +6229,8 @@
     ],
     "effectSummaryVi": "Dòng Ngầm Nuốt Bóng (Shadowy Current) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dong-ngam-nuot-bong-10630.webp"
   },
   {
     "slug": "anh-sang-tu-troi-10635",
@@ -5981,7 +6252,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Tụ Trời (Skyglow) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sang-tu-troi-10635.webp"
   },
   {
     "slug": "an-thanh-thuy-trieu-10638",
@@ -6003,7 +6275,8 @@
     ],
     "effectSummaryVi": "Ấn Thánh Thủy Triều (Tide Sigil) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/an-thanh-thuy-trieu-10638.webp"
   },
   {
     "slug": "loi-chu-goi-hon-10640",
@@ -6025,7 +6298,8 @@
     ],
     "effectSummaryVi": "Lời Chú Gọi Hồn (Eidolon Whisper) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/loi-chu-goi-hon-10640.webp"
   },
   {
     "slug": "lenh-nguyen-bong-dem-10643",
@@ -6047,7 +6321,8 @@
     ],
     "effectSummaryVi": "Lệnh Nguyền Bóng Đêm (Hex Edict) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lenh-nguyen-bong-dem-10643.webp"
   },
   {
     "slug": "song-trieu-tich-dong-10646",
@@ -6069,7 +6344,8 @@
     ],
     "effectSummaryVi": "Sóng Triều Tích Dòng (Surging Tide) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/song-trieu-tich-dong-10646.webp"
   },
   {
     "slug": "the-gio-cuong-vu-10650",
@@ -6091,7 +6367,8 @@
     ],
     "effectSummaryVi": "Thế Gió Cuồng Vũ (Rupture Storm) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/the-gio-cuong-vu-10650.webp"
   },
   {
     "slug": "luoi-chem-duoi-giet-10652",
@@ -6113,7 +6390,8 @@
     ],
     "effectSummaryVi": "Lưỡi Chém Đuổi Giết (Grim Pursuit) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luoi-chem-duoi-giet-10652.webp"
   },
   {
     "slug": "the-sac-ben-10653",
@@ -6135,7 +6413,8 @@
     ],
     "effectSummaryVi": "Thế Sắc Bén (Razor Momentum) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/the-sac-ben-10653.webp"
   },
   {
     "slug": "the-thu-phong-ngu-10660",
@@ -6157,7 +6436,8 @@
     ],
     "effectSummaryVi": "Thế Thủ Phòng Ngự (Bulwark Will) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/the-thu-phong-ngu-10660.webp"
   },
   {
     "slug": "nang-luong-luan-chuyen-10662",
@@ -6179,7 +6459,8 @@
     ],
     "effectSummaryVi": "Năng Lượng Luân Chuyển (Energy Flux) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/nang-luong-luan-chuyen-10662.webp"
   },
   {
     "slug": "goi-hon-tu-linh-10665",
@@ -6201,7 +6482,8 @@
     ],
     "effectSummaryVi": "Gọi Hồn Tụ Linh (Soulbinder) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/goi-hon-tu-linh-10665.webp"
   },
   {
     "slug": "chuyen-linh-duoc-10668",
@@ -6223,7 +6505,8 @@
     ],
     "effectSummaryVi": "Chuyên Linh Dược (Elixir Mastery) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chuyen-linh-duoc-10668.webp"
   },
   {
     "slug": "tinh-hoa-kiem-y-10671",
@@ -6245,7 +6528,8 @@
     ],
     "effectSummaryVi": "Tinh Hỏa Kiếm Ý (Starfire Edge) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tinh-hoa-kiem-y-10671.webp"
   },
   {
     "slug": "y-chi-mau-chien-10675",
@@ -6267,7 +6551,8 @@
     ],
     "effectSummaryVi": "Ý Chí Máu Chiến (Bloodlust Zeal) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/y-chi-mau-chien-10675.webp"
   },
   {
     "slug": "gio-cuon-hu-khong-10679",
@@ -6289,7 +6574,8 @@
     ],
     "effectSummaryVi": "Gió Cuộn Hư Không (Void Gale) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gio-cuon-hu-khong-10679.webp"
   },
   {
     "slug": "hop-nhat-ma-an-10681",
@@ -6311,7 +6597,8 @@
     ],
     "effectSummaryVi": "Hợp Nhất Ma Ấn (Sigil Resonance) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hop-nhat-ma-an-10681.webp"
   },
   {
     "slug": "lua-thieng-nguyen-thuy-da-lua-ruc-chay-10134",
@@ -6333,7 +6620,8 @@
     ],
     "effectSummaryVi": "Lửa Thiêng Nguyên Thủy-Đá Lửa Rực Cháy (Ember Flare: Scorching Flint) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lua-thieng-nguyen-thuy-da-lua-ruc-chay-10134.webp"
   },
   {
     "slug": "ao-giap-bao-ve-10501",
@@ -6355,7 +6643,8 @@
     ],
     "effectSummaryVi": "Áo Giáp Bảo Vệ (Crystal Armor) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ao-giap-bao-ve-10501.webp"
   },
   {
     "slug": "bi-thuat-sam-set-10502",
@@ -6377,7 +6666,8 @@
     ],
     "effectSummaryVi": "Bí Thuật Sấm Sét (Lightning Mystery) là bí thuật bị động bậc T2 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T2 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/bi-thuat-sam-set-10502.webp"
   },
   {
     "slug": "chuc-phuc-sinh-menh-10505",
@@ -6399,7 +6689,8 @@
     ],
     "effectSummaryVi": "Chúc Phúc Sinh Mệnh (Life Blessing) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chuc-phuc-sinh-menh-10505.webp"
   },
   {
     "slug": "dieu-nhay-meo-10510",
@@ -6421,7 +6712,8 @@
     ],
     "effectSummaryVi": "Điệu Nhảy Mèo (Feline Dance) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dieu-nhay-meo-10510.webp"
   },
   {
     "slug": "khi-the-bat-on-10512",
@@ -6443,7 +6735,8 @@
     ],
     "effectSummaryVi": "Khí Thế Bất Ổn (Unstable Aura) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/khi-the-bat-on-10512.webp"
   },
   {
     "slug": "tinh-thong-tri-lieu-10514",
@@ -6465,7 +6758,8 @@
     ],
     "effectSummaryVi": "Tinh Thông Trị Liệu (Healing Mastery) là bí thuật bị động bậc T2 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T2 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tinh-thong-tri-lieu-10514.webp"
   },
   {
     "slug": "luoi-dao-hap-thu-10519",
@@ -6487,7 +6781,8 @@
     ],
     "effectSummaryVi": "Lưỡi Đao Hấp Thụ (Blade Siphon) là bí thuật bị động bậc T3 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/luoi-dao-hap-thu-10519.webp"
   },
   {
     "slug": "trai-tim-nong-bong-10520",
@@ -6509,7 +6804,8 @@
     ],
     "effectSummaryVi": "Trái Tim Nóng Bỏng (Heart of Flame) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trai-tim-nong-bong-10520.webp"
   },
   {
     "slug": "chuc-phuc-giot-suong-10521",
@@ -6531,7 +6827,8 @@
     ],
     "effectSummaryVi": "Chúc Phúc Giọt Sương (Dew's Blessing) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chuc-phuc-giot-suong-10521.webp"
   },
   {
     "slug": "gio-ma-thi-tham-10522",
@@ -6553,7 +6850,8 @@
     ],
     "effectSummaryVi": "Gió Ma Thì Thầm (Wind's Whisper) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gio-ma-thi-tham-10522.webp"
   },
   {
     "slug": "linh-hon-chien-dau-10524",
@@ -6575,7 +6873,8 @@
     ],
     "effectSummaryVi": "Linh Hồn Chiến Đấu (Warrior's Essence) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/linh-hon-chien-dau-10524.webp"
   },
   {
     "slug": "hoa-than-anh-sang-10525",
@@ -6597,7 +6896,8 @@
     ],
     "effectSummaryVi": "Hóa Thân Ánh Sáng (Incarnation of Light) là bí thuật bị động bậc T3 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T3 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hoa-than-anh-sang-10525.webp"
   },
   {
     "slug": "trieu-hoi-cuong-bao-10527",
@@ -6619,7 +6919,8 @@
     ],
     "effectSummaryVi": "Triệu Hồi Cuồng Bạo (Summoner's Frenzy) là bí thuật bị động bậc T3 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/trieu-hoi-cuong-bao-10527.webp"
   },
   {
     "slug": "ban-phuoc-dem-toi-10528",
@@ -6641,7 +6942,8 @@
     ],
     "effectSummaryVi": "Ban Phước Đêm Tối (Night's Blessing) là bí thuật bị động bậc T3 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T3 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/ban-phuoc-dem-toi-10528.webp"
   },
   {
     "slug": "lay-thu-lam-cong-10540",
@@ -6663,7 +6965,8 @@
     ],
     "effectSummaryVi": "Lấy Thủ Làm Công (Defensive Assault) là bí thuật bị động bậc T2 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T2 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lay-thu-lam-cong-10540.webp"
   },
   {
     "slug": "bi-thuat-da-da-10542",
@@ -6685,7 +6988,8 @@
     ],
     "effectSummaryVi": "Bí Thuật Da Đá (Stone Skin) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bi-thuat-da-da-10542.webp"
   },
   {
     "slug": "khi-the-ruc-chay-10543",
@@ -6707,7 +7011,8 @@
     ],
     "effectSummaryVi": "Khí Thế Rực Cháy (Blazing Momentum) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/khi-the-ruc-chay-10543.webp"
   },
   {
     "slug": "dung-manh-tuyet-canh-10547",
@@ -6729,7 +7034,8 @@
     ],
     "effectSummaryVi": "Dũng Mãnh Tuyệt Cảnh (Desperate Valor) là bí thuật bị động bậc T3 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T3 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dung-manh-tuyet-canh-10547.webp"
   },
   {
     "slug": "bi-an-nguyen-to-10555",
@@ -6751,7 +7057,8 @@
     ],
     "effectSummaryVi": "Bí Ẩn Nguyên Tố (Elemental Mystery) là bí thuật bị động bậc T1 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T1 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bi-an-nguyen-to-10555.webp"
   },
   {
     "slug": "vo-bang-10557",
@@ -6773,7 +7080,8 @@
     ],
     "effectSummaryVi": "Vỡ Băng (Shattering Ice) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vo-bang-10557.webp"
   },
   {
     "slug": "gio-kiem-quanh-quan-10562",
@@ -6795,7 +7103,8 @@
     ],
     "effectSummaryVi": "Gió Kiếm Quanh Quẩn (Blade Tempest) là bí thuật bị động bậc T1 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T1 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gio-kiem-quanh-quan-10562.webp"
   },
   {
     "slug": "gio-khang-cu-10566",
@@ -6817,7 +7126,8 @@
     ],
     "effectSummaryVi": "Gió Kháng Cự (Repelling Wind) là bí thuật bị động bậc T3 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T3 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/gio-khang-cu-10566.webp"
   },
   {
     "slug": "bao-ve-qua-tai-10573",
@@ -6839,7 +7149,8 @@
     ],
     "effectSummaryVi": "Bảo Vệ Quá Tải (Overload Protection) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/bao-ve-qua-tai-10573.webp"
   },
   {
     "slug": "hieu-ung-di-hoa-10579",
@@ -6861,7 +7172,8 @@
     ],
     "effectSummaryVi": "Hiệu Ứng Dị Hóa (Aberrancy) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/hieu-ung-di-hoa-10579.webp"
   },
   {
     "slug": "tinh-thong-do-don-10587",
@@ -6883,7 +7195,8 @@
     ],
     "effectSummaryVi": "Tinh Thông Đỡ Đòn (Block Mastery) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/tinh-thong-do-don-10587.webp"
   },
   {
     "slug": "tiem-nang-sinh-menh-10589",
@@ -6905,7 +7218,8 @@
     ],
     "effectSummaryVi": "Tiềm Năng Sinh Mệnh (Potential Vitality) là bí thuật bị động bậc T2 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T2 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tiem-nang-sinh-menh-10589.webp"
   },
   {
     "slug": "y-chi-thep-10592",
@@ -6927,7 +7241,8 @@
     ],
     "effectSummaryVi": "Ý Chí Thép (Iron Will) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "tested"
+    "verificationTag": "tested",
+    "iconUrl": "/images/game/skills/y-chi-thep-10592.webp"
   },
   {
     "slug": "thanh-linh-phu-ho-10593",
@@ -6949,7 +7264,8 @@
     ],
     "effectSummaryVi": "Thánh Linh Phù Hộ (Holy Aegis) là bí thuật bị động bậc T3 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T3 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thanh-linh-phu-ho-10593.webp"
   },
   {
     "slug": "tri-lieu-khe-uoc-10600",
@@ -6971,7 +7287,8 @@
     ],
     "effectSummaryVi": "Trị Liệu Khế Ước (Soulbond Restoration) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tri-lieu-khe-uoc-10600.webp"
   },
   {
     "slug": "dau-hon-ham-tran-10608",
@@ -6993,7 +7310,8 @@
     ],
     "effectSummaryVi": "Đấu Hồn Hãm Trận (Spirit in Fire) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dau-hon-ham-tran-10608.webp"
   },
   {
     "slug": "vu-trang-khien-thanh-10612",
@@ -7015,7 +7333,8 @@
     ],
     "effectSummaryVi": "Vũ Trang Khiên Thánh (Holy Bulwark) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vu-trang-khien-thanh-10612.webp"
   },
   {
     "slug": "dau-an-than-phat-10614",
@@ -7037,7 +7356,8 @@
     ],
     "effectSummaryVi": "Dấu Ấn Thần Phạt (Punishment Sigil) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/dau-an-than-phat-10614.webp"
   },
   {
     "slug": "xem-thuong-ke-manh-10620",
@@ -7059,7 +7379,8 @@
     ],
     "effectSummaryVi": "Xem Thường Kẻ Mạnh (Dominant Gaze) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/xem-thuong-ke-manh-10620.webp"
   },
   {
     "slug": "got-chan-lua-do-10622",
@@ -7081,7 +7402,8 @@
     ],
     "effectSummaryVi": "Gót Chân Lửa Đỏ (Flaming Heel) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/got-chan-lua-do-10622.webp"
   },
   {
     "slug": "thien-loi-phan-quyet-10624",
@@ -7103,7 +7425,8 @@
     ],
     "effectSummaryVi": "Thiên Lôi Phán Quyết (Thunder Judgment) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thien-loi-phan-quyet-10624.webp"
   },
   {
     "slug": "lua-thieng-nguyen-thuy-10627",
@@ -7125,7 +7448,8 @@
     ],
     "effectSummaryVi": "Lửa Thiêng Nguyên Thủy (Ember Flare) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lua-thieng-nguyen-thuy-10627.webp"
   },
   {
     "slug": "vong-diem-go-10631",
@@ -7147,7 +7471,8 @@
     ],
     "effectSummaryVi": "Vòng Điềm Gở (Ring of Omen) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vong-diem-go-10631.webp"
   },
   {
     "slug": "giap-toi-nguyen-rua-10633",
@@ -7169,7 +7494,8 @@
     ],
     "effectSummaryVi": "Giáp Tối Nguyền Rủa (Cursed Armor) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/giap-toi-nguyen-rua-10633.webp"
   },
   {
     "slug": "thanh-quang-bao-ho-10636",
@@ -7191,7 +7517,8 @@
     ],
     "effectSummaryVi": "Thánh Quang Bảo Hộ (Sacred Blessing) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/thanh-quang-bao-ho-10636.webp"
   },
   {
     "slug": "than-the-sat-thep-10639",
@@ -7213,7 +7540,8 @@
     ],
     "effectSummaryVi": "Thân Thể Sắt Thép (Fortified Shell) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/than-the-sat-thep-10639.webp"
   },
   {
     "slug": "chu-thuat-linh-khe-10641",
@@ -7235,7 +7563,8 @@
     ],
     "effectSummaryVi": "Chú Thuật Linh Khế (Pact Hex) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chu-thuat-linh-khe-10641.webp"
   },
   {
     "slug": "chan-hien-che-cho-10642",
@@ -7257,7 +7586,8 @@
     ],
     "effectSummaryVi": "Chân Hiền Che Chở (Sage's Shelter) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/chan-hien-che-cho-10642.webp"
   },
   {
     "slug": "ma-van-van-tuong-10649",
@@ -7279,7 +7609,8 @@
     ],
     "effectSummaryVi": "Ma Văn Vạn Tượng (Omnirune Sigil) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ma-van-van-tuong-10649.webp"
   },
   {
     "slug": "anh-sang-tu-hop-10651",
@@ -7301,7 +7632,8 @@
     ],
     "effectSummaryVi": "Ánh Sáng Tụ Hợp (Glare Fusion) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/anh-sang-tu-hop-10651.webp"
   },
   {
     "slug": "tu-hop-y-chi-10654",
@@ -7323,7 +7655,8 @@
     ],
     "effectSummaryVi": "Tụ Hợp Ý Chí (Zephyr Battle Zeal) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tu-hop-y-chi-10654.webp"
   },
   {
     "slug": "giap-an-mon-10657",
@@ -7345,7 +7678,8 @@
     ],
     "effectSummaryVi": "Giáp Ăn Mòn (Blight Armor) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/giap-an-mon-10657.webp"
   },
   {
     "slug": "sat-thep-dong-long-10658",
@@ -7367,7 +7701,8 @@
     ],
     "effectSummaryVi": "Sắt Thép Đồng Lòng (Iron Solidarity) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/sat-thep-dong-long-10658.webp"
   },
   {
     "slug": "minh-dong-vung-chai-10659",
@@ -7389,7 +7724,8 @@
     ],
     "effectSummaryVi": "Mình Đồng Vững Chãi (Divine Bulwark) là bí thuật bị động bậc T4 của nhánh Kỵ Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Tăng độ vững cho Kỵ Sĩ T4 khi giữ mốc 64% Chặn PvE (+36% từ Khiên Linh Quang Hồ) và kích sát thương phản chấn.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/minh-dong-vung-chai-10659.webp"
   },
   {
     "slug": "tieng-vong-goi-hon-10664",
@@ -7411,7 +7747,8 @@
     ],
     "effectSummaryVi": "Tiếng Vọng Gọi Hồn (Deathrattle) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/tieng-vong-goi-hon-10664.webp"
   },
   {
     "slug": "lien-kich-bong-nguyen-10667",
@@ -7433,7 +7770,8 @@
     ],
     "effectSummaryVi": "Liên Kích Bóng Nguyền (Cursed Link) là bí thuật bị động bậc T4 của nhánh Hiền Triết hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Phù hợp đội hình Hiền Triết T4 hệ Chuẩn: tận dụng nhịp bị động cộng hưởng Ăn Mòn & sinh tồn trong Phó Bản và Thánh Thú.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/lien-kich-bong-nguyen-10667.webp"
   },
   {
     "slug": "co-the-kien-cuong-10672",
@@ -7455,7 +7793,8 @@
     ],
     "effectSummaryVi": "Cơ Thể Kiên Cường (Ironclad) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/co-the-kien-cuong-10672.webp"
   },
   {
     "slug": "luot-bong-pha-kich-10674",
@@ -7477,7 +7816,8 @@
     ],
     "effectSummaryVi": "Lướt Bóng Phá Kích (Shadow Shatter) là bí thuật bị động bậc T4 của nhánh Đấu Sĩ hệ Vật Lý, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Bổ trợ trực tiếp cho Đấu Sĩ T4 giữ mạch Chí Mạng, hút máu hoặc áp sát kết liễu nhanh ở Đấu Trường và leo ải.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/luot-bong-pha-kich-10674.webp"
   },
   {
     "slug": "ruc-lua-cong-huong-10678",
@@ -7499,7 +7839,8 @@
     ],
     "effectSummaryVi": "Rực Lửa Cộng Hưởng (Scorching Resonance) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/ruc-lua-cong-huong-10678.webp"
   },
   {
     "slug": "vet-gio-du-10680",
@@ -7521,6 +7862,7 @@
     ],
     "effectSummaryVi": "Vệt Gió Dữ (Gale Scar) là bí thuật bị động bậc T4 của nhánh Thuật Sĩ hệ Chuẩn, kích hoạt cộng hưởng xuyên suốt giao tranh.",
     "metaUsageVi": "Kẹp tốt trong bộ Bí Thuật Thuật Sĩ T4 hệ Chuẩn khi dọn map hoặc giữ nhịp hồi chiêu.",
-    "verificationTag": "data_matched"
+    "verificationTag": "data_matched",
+    "iconUrl": "/images/game/skills/vet-gio-du-10680.webp"
   }
 ]

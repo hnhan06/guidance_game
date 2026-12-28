@@ -169,7 +169,7 @@ export default async function ClassDetailPage({
               className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-full bg-gradient-to-r from-[#1e4fa8] to-[#4a90e2] px-4 py-2.5 text-xs font-bold text-white shadow-sm hover:opacity-95"
             >
               <Sparkles className="h-3.5 w-3.5 text-[#f0cf73]" />
-              Tối Ưu Build {branch.slug} bằng ML
+              Tối Ưu Build {branch.rootNameVi}
             </Link>
           </div>
         </aside>

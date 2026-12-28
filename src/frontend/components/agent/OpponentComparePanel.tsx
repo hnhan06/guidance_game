@@ -72,8 +72,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
             So Sánh 1-vs-1 Với Người Chơi Khác
           </div>
           <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
-            Chụp hoặc tải ảnh bảng thông số của bất kỳ người chơi nào để đối chiếu trực tiếp và
-            nhận lộ trình cải thiện đuổi kịp sức mạnh của họ.
+            Tải ảnh bảng thông số của đối thủ để đối chiếu trực tiếp và nhận lộ trình đuổi kịp.
           </p>
         </div>
 
@@ -89,8 +88,10 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
 
       {/* Opponent Screenshot Uploader */}
       <ScreenshotStatUploader
-        title="Quét ảnh thông số của người chơi khác (Đối thủ 1-vs-1)"
-        subtitle="Tải ảnh chụp bảng chỉ số của người chơi bạn muốn so sánh"
+        mode="single"
+        classBranch={opponent.classBranch}
+        title="Quét ảnh thông số đối thủ"
+        subtitle="Tải ảnh bảng chỉ số của người chơi bạn muốn so sánh"
         onStatsExtracted={(extracted) =>
           setOpponent((prev) => ({
             ...prev,
@@ -128,7 +129,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
         </label>
 
         <label className="space-y-1">
-          <span className="font-bold text-[var(--text-secondary)]">Lực Chiến (LC)</span>
+          <span className="font-bold text-[var(--text-secondary)]">Lực Chiến</span>
           <input
             type="number"
             min={0}
@@ -139,7 +140,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
         </label>
 
         <label className="space-y-1">
-          <span className="font-bold text-[var(--text-secondary)]">Tấn Công (ATK)</span>
+          <span className="font-bold text-[var(--text-secondary)]">Tấn Công</span>
           <input
             type="number"
             min={0}
@@ -150,7 +151,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
         </label>
 
         <label className="space-y-1">
-          <span className="font-bold text-[var(--text-secondary)]">Tinh Thông (Số phẳng)</span>
+          <span className="font-bold text-[var(--text-secondary)]">Tinh Thông</span>
           <input
             type="number"
             min={0}
@@ -205,7 +206,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
         </label>
 
         <label className="space-y-1">
-          <span className="font-bold text-[var(--text-secondary)]">Tốc Độ (SPD)</span>
+          <span className="font-bold text-[var(--text-secondary)]">Tốc Độ</span>
           <input
             type="number"
             min={0}
@@ -216,7 +217,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
         </label>
 
         <label className="space-y-1">
-          <span className="font-bold text-[var(--text-secondary)]">Phòng Thủ (DEF)</span>
+          <span className="font-bold text-[var(--text-secondary)]">Phòng Thủ</span>
           <input
             type="number"
             min={0}
@@ -227,7 +228,7 @@ export function OpponentComparePanel({ myInput, bossId }: Props) {
         </label>
 
         <label className="space-y-1">
-          <span className="font-bold text-[var(--text-secondary)]">Sinh Lực (HP)</span>
+          <span className="font-bold text-[var(--text-secondary)]">Sinh Lực</span>
           <input
             type="number"
             min={0}

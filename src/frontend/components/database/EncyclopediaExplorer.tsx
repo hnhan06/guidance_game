@@ -191,14 +191,13 @@ export function EncyclopediaExplorer() {
           <div>
             <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
               <BookOpen className="h-4 w-4" />
-              Bách Khoa Toàn Thư SEA
+              Bách Khoa Toàn Thư
             </div>
             <h1 className="mt-1 text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
               Thư Viện Dữ Liệu Game
             </h1>
             <p className="mt-1 text-xs text-[var(--text-secondary)] sm:text-sm">
-              Chuyển nhanh giữa các chuyên mục chuẩn bản SEA hoặc bấm vào từng mục để xem thông số
-              chi tiết, bảng nâng sao &amp; mẹo khắc chế.
+              Chuyển nhanh giữa các chuyên mục hoặc bấm vào từng mục để xem thông số chi tiết.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -387,6 +386,7 @@ export function EncyclopediaExplorer() {
                       element={entry.element}
                       category={entry.category}
                       slug={entry.slug}
+                      imageSrc={entry.iconUrl}
                       size="md"
                     />
                     <div className="min-w-0 flex-1 space-y-1.5">

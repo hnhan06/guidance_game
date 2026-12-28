@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import {
   Flame,
   Droplets,
@@ -135,6 +138,12 @@ export function RpgItemFrame({
   const normalized = normalizeToGameRarity(rarity);
   const Icon = getEmblemIcon(category, element);
   const resolvedImage = resolveGameAssetImage({ slug, category, element, imageSrc });
+  const [imgError, setImgError] = useState(false);
+
+  useEffect(() => {
+    setImgError(false);
+  }, [resolvedImage]);
+
   const boxSize =
     size === "sm" ? "h-9 w-9" : size === "lg" ? "h-14 w-14" : "h-11 w-11";
   const iconSize =
@@ -147,12 +156,13 @@ export function RpgItemFrame({
       title={label ?? GAME_RARITY_LABELS[normalized]}
       aria-label={label ?? GAME_RARITY_LABELS[normalized]}
     >
-      {resolvedImage ? (
+      {resolvedImage && !imgError ? (
         <img
           src={resolvedImage}
           alt={label ?? GAME_RARITY_LABELS[normalized]}
           className="h-full w-full object-cover"
           loading="lazy"
+          onError={() => setImgError(true)}
         />
       ) : (
         <Icon className={iconSize} strokeWidth={2.2} />

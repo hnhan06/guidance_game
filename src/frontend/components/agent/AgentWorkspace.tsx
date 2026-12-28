@@ -109,79 +109,6 @@ const DEFAULT_AGENT_INPUT: PowerAuditInput = {
   relicRollPct: 68,
 };
 
-const QUICK_PRESETS: Array<{ label: string; patch: Partial<PowerAuditInput> }> = [
-  {
-    label: "T1 • Lv 35 (82K LC)",
-    patch: {
-      level: 35,
-      combatPower: 82_000,
-      serverDay: 3,
-      atkFlat: 4_800,
-      defFlat: 2_100,
-      hpFlat: 45_000,
-      playerSpd: 3_600,
-      bossSpd: 3_000,
-      critRatePct: 12,
-      accuracyPct: 15,
-      elementalMasteryFlat: 350,
-      targetBossId: "griffin",
-    },
-  },
-  {
-    label: "T2 • Lv 75 (640K LC)",
-    patch: {
-      level: 75,
-      combatPower: 640_000,
-      serverDay: 14,
-      atkFlat: 26_000,
-      defFlat: 12_000,
-      hpFlat: 230_000,
-      playerSpd: 9_600,
-      bossSpd: 8_200,
-      critRatePct: 26,
-      accuracyPct: 20,
-      elementalMasteryFlat: 1_850,
-      targetBossId: "flamoenix-heroic-3",
-    },
-  },
-  {
-    label: "T3 • Lv 100 (2.1M LC)",
-    patch: {
-      level: 100,
-      combatPower: 2_100_000,
-      serverDay: 45,
-      atkFlat: 62_000,
-      defFlat: 28_000,
-      hpFlat: 640_000,
-      playerSpd: 19_800,
-      bossSpd: 24_432,
-      critRatePct: 48,
-      critDmgPct: 138,
-      accuracyPct: 26,
-      elementalMasteryFlat: 4_200,
-      targetBossId: "orochi-heroic-3",
-    },
-  },
-  {
-    label: "T4 • Lv 116 (4.2M LC)",
-    patch: {
-      level: 116,
-      combatPower: 4_200_000,
-      serverDay: 56,
-      atkFlat: 115_000,
-      defFlat: 54_000,
-      hpFlat: 1_450_000,
-      playerSpd: 28_500,
-      bossSpd: 26_000,
-      critRatePct: 62,
-      critDmgPct: 175,
-      accuracyPct: 34,
-      elementalMasteryFlat: 8_200,
-      targetBossId: "holy-beast-transcendent",
-    },
-  },
-];
-
 function resolveAgentTab(raw: string | null): AgentTab {
   if (raw === "primostar") return "primostar";
   if (raw === "snapshots") return "snapshots";
@@ -271,14 +198,13 @@ export function AgentWorkspace() {
           <div>
             <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--accent-primary)]">
               <Sparkles className="h-4 w-4 text-[var(--accent-gold)]" />
-              Hồ Sơ Cá Nhân • Sword x Staff SEA
+              Hồ Sơ Cá Nhân • Sword x Staff
             </div>
             <h1 className="mt-1 text-2xl font-extrabold text-[var(--text-primary)] sm:text-3xl">
               Cá Nhân — Phân Tích &amp; So Sánh 1-vs-1
             </h1>
             <p className="mt-1 text-xs text-[var(--text-secondary)] sm:text-sm">
-              Chụp ảnh thông số để điền nhanh, đo độ nhạy <code className="font-mono">ATK vs Tinh Thông</code>{" "}
-              trước từng Thánh Thú và đọ <strong>1-vs-1</strong> trực tiếp với ảnh chỉ số của người chơi khác.
+              Quét ảnh chỉ số để phân tích tối ưu sát thương và đối chiếu 1-vs-1.
             </p>
           </div>
           <Link
@@ -315,44 +241,47 @@ export function AgentWorkspace() {
       {/* TAB 1: ML POWER OPTIMIZER */}
       {activeTab === "optimizer" && (
         <div className="space-y-6">
-          {/* Input Form + Presets + Loadout Picker */}
+          {/* Input Form + Loadout Picker */}
           <section className="sxs-card p-5 space-y-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold text-[var(--text-muted)]">Mẫu nhanh:</span>
-                {QUICK_PRESETS.map((preset) => (
-                  <button
-                    key={preset.label}
-                    type="button"
-                    onClick={() => setInput((prev) => ({ ...prev, ...preset.patch }))}
-                    className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-muted)] px-3 py-1 text-xs font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)]"
-                  >
-                    {preset.label}
-                  </button>
-                ))}
-              </div>
-
-              <div className="flex flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => setInput(DEFAULT_AGENT_INPUT)}
-                  className="inline-flex items-center gap-1 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-primary)]"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" />
-                  Đặt lại
-                </button>
-              </div>
+            <div className="flex flex-wrap items-center justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => setInput(DEFAULT_AGENT_INPUT)}
+                className="inline-flex items-center gap-1 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Đặt lại
+              </button>
             </div>
 
             {/* Screenshot OCR Auto-Fill */}
             <ScreenshotStatUploader
-              title="Chụp / Tải ảnh thông số cá nhân để điền tự động"
-              subtitle="Hệ thống đọc bảng chỉ số trong game (hỗ trợ cả tiếng Việt & tiếng Anh bản SEA)"
+              mode="7-slot"
+              classBranch={input.classBranch}
+              title="Quét 7 ảnh thông số & kỹ năng"
+              subtitle="Điền tự động chỉ số, kỹ năng và Fantomon từ ảnh chụp trong game"
               onStatsExtracted={(extracted) =>
-                setInput((prev) => ({
-                  ...prev,
-                  ...extracted,
-                }))
+                setInput((prev) => {
+                  const nextLoadout = extracted.equippedLoadout
+                    ? {
+                        techniques: extracted.equippedLoadout.techniques?.length
+                          ? extracted.equippedLoadout.techniques
+                          : prev.equippedLoadout?.techniques ?? [],
+                        arcana: extracted.equippedLoadout.arcana?.length
+                          ? extracted.equippedLoadout.arcana
+                          : prev.equippedLoadout?.arcana ?? [],
+                        mainFantomonId:
+                          extracted.equippedLoadout.mainFantomonId ??
+                          prev.equippedLoadout?.mainFantomonId,
+                      }
+                    : prev.equippedLoadout;
+
+                  return {
+                    ...prev,
+                    ...extracted,
+                    equippedLoadout: nextLoadout,
+                  };
+                })
               }
             />
 
@@ -392,7 +321,10 @@ export function AgentWorkspace() {
               </label>
 
               <label className="space-y-1">
-                <span className="font-bold text-[var(--text-secondary)]">Cấp độ (Tier {detectedTier})</span>
+                <span className="flex items-center gap-1.5 font-bold text-[var(--text-secondary)]">
+                  Cấp độ
+                  <TierBadge tier={detectedTier} />
+                </span>
                 <input
                   type="number"
                   min={1}
@@ -404,7 +336,7 @@ export function AgentWorkspace() {
               </label>
 
               <label className="space-y-1">
-                <span className="font-bold text-[var(--text-secondary)]">Lực Chiến (LC)</span>
+                <span className="font-bold text-[var(--text-secondary)]">Lực Chiến</span>
                 <input
                   type="number"
                   min={0}
@@ -415,7 +347,7 @@ export function AgentWorkspace() {
               </label>
 
               <label className="space-y-1">
-                <span className="font-bold text-[var(--text-secondary)]">Boss / Thánh Thú mục tiêu</span>
+                <span className="font-bold text-[var(--text-secondary)]">Boss mục tiêu</span>
                 <select
                   value={input.targetBossId ?? "griffin"}
                   onChange={(e) => setInput((p) => ({ ...p, targetBossId: e.target.value }))}
@@ -423,14 +355,14 @@ export function AgentWorkspace() {
                 >
                   {BOSS_BENCHMARKS.map((b) => (
                     <option key={b.id} value={b.id}>
-                      {b.nameVi} (Base {b.baseMastery.toLocaleString("vi-VN")})
+                      {b.nameVi}
                     </option>
                   ))}
                 </select>
               </label>
 
               <label className="space-y-1">
-                <span className="font-bold text-[var(--text-secondary)]">Tấn Công (ATK)</span>
+                <span className="font-bold text-[var(--text-secondary)]">Tấn Công</span>
                 <input
                   type="number"
                   min={0}
@@ -515,7 +447,7 @@ export function AgentWorkspace() {
               </label>
 
               <label className="space-y-1">
-                <span className="font-bold text-[var(--text-secondary)]">Tốc Độ (SPD)</span>
+                <span className="font-bold text-[var(--text-secondary)]">Tốc Độ</span>
                 <input
                   type="number"
                   min={0}
@@ -534,9 +466,7 @@ export function AgentWorkspace() {
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--accent-primary)] hover:underline"
               >
                 {fullSheetOpen ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
-                {fullSheetOpen
-                  ? "Thu gọn bảng chỉ số đầy đủ"
-                  : "Mở rộng Bảng Đầy Đủ (DEF, HP, Hòa Hợp 5 hệ, Kháng, Tài nguyên Gacha)"}
+                Bảng chỉ số đầy đủ
               </button>
 
               {fullSheetOpen && (
@@ -551,7 +481,7 @@ export function AgentWorkspace() {
                     />
                   </label>
                   <label className="space-y-1">
-                    <span className="text-[var(--text-muted)]">Phòng Thủ (DEF)</span>
+                    <span className="text-[var(--text-muted)]">Phòng Thủ</span>
                     <input
                       type="number"
                       value={input.defFlat ?? 0}
@@ -560,7 +490,7 @@ export function AgentWorkspace() {
                     />
                   </label>
                   <label className="space-y-1">
-                    <span className="text-[var(--text-muted)]">Sinh Lực (HP)</span>
+                    <span className="text-[var(--text-muted)]">Sinh Lực</span>
                     <input
                       type="number"
                       value={input.hpFlat ?? 0}
@@ -641,7 +571,7 @@ export function AgentWorkspace() {
                     />
                   </label>
                   <label className="space-y-1">
-                    <span className="text-[var(--text-muted)]">Sao Mai (Dawnium)</span>
+                    <span className="text-[var(--text-muted)]">Sao Mai</span>
                     <input
                       type="number"
                       value={input.dawnium}

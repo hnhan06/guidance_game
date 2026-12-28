@@ -26,7 +26,8 @@
       "Rương Đá Quý & Quà Xếp Hạng Thánh Thú",
       "Xu Đổi Shop Thánh Thú"
     ],
-    "counterGuideVi": "Cơ Thể Gió (hitbox 4×4) nhận +20% sát thương từ kỹ năng hệ Lửa và kháng -20% hệ Nước. BaseMastery 11.000 giúp Tinh Thông vẫn hiệu quả; ưu tiên kỹ năng đa ô & tốc độ vượt 1,1x Boss."
+    "counterGuideVi": "Cơ Thể Gió (hitbox 4×4) nhận +20% sát thương từ kỹ năng hệ Lửa và kháng -20% hệ Nước. BaseMastery 11.000 giúp Tinh Thông vẫn hiệu quả; ưu tiên kỹ năng đa ô & tốc độ vượt 1,1x Boss.",
+    "iconUrl": "/images/game/bosses/griffin.webp"
   },
   {
     "slug": "flamoenix",
@@ -55,7 +56,8 @@
       "Rương Đá Quý & Quà Xếp Hạng Thánh Thú",
       "Xu Đổi Shop Thánh Thú"
     ],
-    "counterGuideVi": "Cơ Thể Lửa (hitbox 4×4) yếu trước hệ Nước (+20%) và kháng -20% hệ Gió. BaseMastery 34.000 làm giảm lợi ích Tinh Thông — ưu tiên Tấn Công %, Chí Mạng và Nyxarchon (-30% DEF)."
+    "counterGuideVi": "Cơ Thể Lửa (hitbox 4×4) yếu trước hệ Nước (+20%) và kháng -20% hệ Gió. BaseMastery 34.000 làm giảm lợi ích Tinh Thông — ưu tiên Tấn Công %, Chí Mạng và Nyxarchon (-30% DEF).",
+    "iconUrl": "/images/game/bosses/flamoenix.webp"
   },
   {
     "slug": "yamata-no-orochi",
@@ -84,7 +86,8 @@
       "Rương Đá Quý & Quà Xếp Hạng Thánh Thú",
       "Trang Bị & Ngọc Bậc Cao"
     ],
-    "counterGuideVi": "Hitbox 5×5 cực lớn giúp kỹ năng đa ô (Sấm Sét Thần, Thuật Rồng Nước) nổ tối đa hit. Cơ Thể Nước yếu trước Gió (+20%); BaseMastery 51.000 bắt buộc đẩy Tấn Công % + Nyxarchon."
+    "counterGuideVi": "Hitbox 5×5 cực lớn giúp kỹ năng đa ô (Sấm Sét Thần, Thuật Rồng Nước) nổ tối đa hit. Cơ Thể Nước yếu trước Gió (+20%); BaseMastery 51.000 bắt buộc đẩy Tấn Công % + Nyxarchon.",
+    "iconUrl": "/images/game/bosses/yamata-no-orochi.webp"
   },
   {
     "slug": "tuong-ve-binh-3601",
@@ -113,7 +116,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Kiếm Vệ Binh",
-    "counterGuideVi": "Tượng Vệ Binh (Golem's Greatsword) cấp 2–1736 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tượng Vệ Binh (Golem's Greatsword) cấp 2–1736 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tuong-ve-binh-3601.webp"
   },
   {
     "slug": "tu-truong-soi-rung-3602",
@@ -140,7 +144,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Tù Trưởng Sói Rừng (Sylvanwolf Chieftain) cấp 3–1756 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tù Trưởng Sói Rừng (Sylvanwolf Chieftain) cấp 3–1756 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tu-truong-soi-rung-3602.webp"
   },
   {
     "slug": "ve-binh-bi-o-nhiem-3603",
@@ -167,7 +172,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Vệ Binh Bị Ô Nhiễm (Corrupted Guardian) cấp 3–295 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Vệ Binh Bị Ô Nhiễm (Corrupted Guardian) cấp 3–295 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ve-binh-bi-o-nhiem-3603.webp"
   },
   {
     "slug": "nhen-chua-3607",
@@ -194,7 +200,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Nhện Chúa (Spider Queen) cấp 3–1766 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Nhện Chúa (Spider Queen) cấp 3–1766 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/nhen-chua-3607.webp"
   },
   {
     "slug": "ve-binh-di-gioi-3608",
@@ -223,7 +230,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Trượng Vệ Binh",
-    "counterGuideVi": "Vệ Binh Dị Giới (Golem's Scepter) cấp 3–1746 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Vệ Binh Dị Giới (Golem's Scepter) cấp 3–1746 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ve-binh-di-gioi-3608.webp"
   },
   {
     "slug": "mat-troi-da-dien-3611",
@@ -252,7 +260,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Lõi Mặt Trời",
-    "counterGuideVi": "Mặt Trời Đa Diện (Solar Nexus) cấp 3–1396 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mặt Trời Đa Diện (Solar Nexus) cấp 3–1396 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/mat-troi-da-dien-3611.webp"
   },
   {
     "slug": "titan-dau-bo-3612",
@@ -281,7 +290,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Khiên Cự Thú",
-    "counterGuideVi": "Titan Đầu Bò (Titan Shield) cấp 3–1786 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Titan Đầu Bò (Titan Shield) cấp 3–1786 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/titan-dau-bo-3612.webp"
   },
   {
     "slug": "tuong-mot-mat-pha-nui-3613",
@@ -310,7 +320,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Sách Phép Cổ",
-    "counterGuideVi": "Tượng Một Mắt Phá Núi (Primeval Grimoire) cấp 3–1776 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tượng Một Mắt Phá Núi (Primeval Grimoire) cấp 3–1776 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tuong-mot-mat-pha-nui-3613.webp"
   },
   {
     "slug": "xuong-rong-chi-ton-3615",
@@ -339,7 +350,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Găng Xương Rồng",
-    "counterGuideVi": "Xương Rồng Chí Tôn (Cactus Knuckles) cấp 3–1796 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Xương Rồng Chí Tôn (Cactus Knuckles) cấp 3–1796 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/xuong-rong-chi-ton-3615.webp"
   },
   {
     "slug": "kraken-3616",
@@ -366,7 +378,8 @@
       "Trang bị vùng Vùng Đầm Lầy & Aqualis",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Kraken (Kraken) cấp 87–102 tại Vùng Đầm Lầy & Aqualis, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kraken (Kraken) cấp 87–102 tại Vùng Đầm Lầy & Aqualis, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/kraken-3616.webp"
   },
   {
     "slug": "manh-amaterasu-3617",
@@ -395,7 +408,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Kiếm Thập Quyền",
-    "counterGuideVi": "Mảnh Amaterasu (Broken Sword) cấp 3–1436 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mảnh Amaterasu (Broken Sword) cấp 3–1436 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/manh-amaterasu-3617.webp"
   },
   {
     "slug": "cao-chin-duoi-3618",
@@ -422,7 +436,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Cáo Chín Đuôi (Nine-Tailed Fox) cấp 3–1426 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Cáo Chín Đuôi (Nine-Tailed Fox) cấp 3–1426 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cao-chin-duoi-3618.webp"
   },
   {
     "slug": "te-tu-dai-duong-3619",
@@ -451,7 +466,8 @@
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
     "skinDropVi": "Gậy Chuông Cổ",
-    "counterGuideVi": "Tế Tư Đại Dương (Chime Twig) cấp 3–1406 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tế Tư Đại Dương (Chime Twig) cấp 3–1406 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/te-tu-dai-duong-3619.webp"
   },
   {
     "slug": "tuong-thiet-giap-3620",
@@ -478,7 +494,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Tướng Thiết Giáp (Armored General) cấp 3–1416 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tướng Thiết Giáp (Armored General) cấp 3–1416 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tuong-thiet-giap-3620.webp"
   },
   {
     "slug": "mat-ngan-3621",
@@ -505,7 +522,8 @@
       "Trang bị vùng Vùng Đầm Lầy & Aqualis",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Mặt Ngàn (Myraface) cấp 100–640 tại Vùng Đầm Lầy & Aqualis, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mặt Ngàn (Myraface) cấp 100–640 tại Vùng Đầm Lầy & Aqualis, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/mat-ngan-3621.webp"
   },
   {
     "slug": "cho-san-hon-don-3641",
@@ -532,7 +550,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Chó Săn Hỗn Độn (Chaos Hound) cấp 3–1536 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Chó Săn Hỗn Độn (Chaos Hound) cấp 3–1536 tại Verdantglade / Rừng Đại Ngàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cho-san-hon-don-3641.webp"
   },
   {
     "slug": "quai-ruong-vang-3651",
@@ -559,7 +578,8 @@
       "Trang bị vùng Vùng Đầm Lầy & Aqualis",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Quái Rương Vàng (Gold Mimic) cấp 86–284 tại Vùng Đầm Lầy & Aqualis, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Rương Vàng (Gold Mimic) cấp 86–284 tại Vùng Đầm Lầy & Aqualis, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-ruong-vang-3651.webp"
   },
   {
     "slug": "quai-ruong-da-vang-3652",
@@ -586,7 +606,8 @@
       "Trang bị vùng Rặng Núi Tro Tàn",
       "Nguyên liệu Rèn & Ngọc Khảm"
     ],
-    "counterGuideVi": "Quái Rương Đá Vàng (Gem Mimic) cấp 74–74 tại Rặng Núi Tro Tàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Rương Đá Vàng (Gem Mimic) cấp 74–74 tại Rặng Núi Tro Tàn, thân lớn 3×3 ô ăn trọn kỹ năng đa hit/diện rộng. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-ruong-da-vang-3652.webp"
   },
   {
     "slug": "ky-binh-soi-rung-3401",
@@ -614,7 +635,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "PK Đầu Phấn Trắng",
-    "counterGuideVi": "Kỵ Binh Sói Rừng (Chalky Headdress) cấp 2–284 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kỵ Binh Sói Rừng (Chalky Headdress) cấp 2–284 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ky-binh-soi-rung-3401.webp"
   },
   {
     "slug": "vua-slime-nuoc-3402",
@@ -642,7 +664,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Kẹp Tóc Cá",
-    "counterGuideVi": "Vua Slime Nước (Fish Clip) cấp 2–222 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Vua Slime Nước (Fish Clip) cấp 2–222 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/vua-slime-nuoc-3402.webp"
   },
   {
     "slug": "chien-binh-khien-soi-rung-3403",
@@ -670,7 +693,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Búa Phấn Trắng",
-    "counterGuideVi": "Chiến Binh Khiên Sói Rừng (Chalk Hammer) cấp 2–220 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Chiến Binh Khiên Sói Rừng (Chalk Hammer) cấp 2–220 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/chien-binh-khien-soi-rung-3403.webp"
   },
   {
     "slug": "te-tu-soi-rung-3404",
@@ -698,7 +722,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Hoa Chú Linh",
-    "counterGuideVi": "Tế Tư Sói Rừng (Hexbloom) cấp 2–284 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tế Tư Sói Rừng (Hexbloom) cấp 2–284 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/te-tu-soi-rung-3404.webp"
   },
   {
     "slug": "vua-slime-lua-3406",
@@ -724,7 +749,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Vua Slime Lửa (Fire Slime King) cấp 8–227 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Vua Slime Lửa (Fire Slime King) cấp 8–227 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/vua-slime-lua-3406.webp"
   },
   {
     "slug": "vua-slime-gio-3407",
@@ -752,7 +778,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Xúc Tu Gió",
-    "counterGuideVi": "Vua Slime Gió (Zephyr's Feeler) cấp 37–238 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Vua Slime Gió (Zephyr's Feeler) cấp 37–238 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/vua-slime-gio-3407.webp"
   },
   {
     "slug": "nhen-nuoc-khong-lo-3410",
@@ -778,7 +805,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Nhện Nước Khổng Lồ (Colossal Waterflow Spider) cấp 2–459 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Nhện Nước Khổng Lồ (Colossal Waterflow Spider) cấp 2–459 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/nhen-nuoc-khong-lo-3410.webp"
   },
   {
     "slug": "chien-binh-gau-3411",
@@ -804,7 +832,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Chiến Binh Gấu (Bear Warrior) cấp 2–404 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Chiến Binh Gấu (Bear Warrior) cấp 2–404 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/chien-binh-gau-3411.webp"
   },
   {
     "slug": "hoa-thoi-khong-lo-3414",
@@ -830,7 +859,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Hoa Thối Khổng Lồ (Colossal Stink Bomb) cấp 2–439 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Hoa Thối Khổng Lồ (Colossal Stink Bomb) cấp 2–439 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/hoa-thoi-khong-lo-3414.webp"
   },
   {
     "slug": "quai-dau-huou-3415",
@@ -858,7 +888,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Mặt Nạ Đầu Hươu",
-    "counterGuideVi": "Quái Đầu Hươu (Antlered Mask) cấp 2–481 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Đầu Hươu (Antlered Mask) cấp 2–481 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-dau-huou-3415.webp"
   },
   {
     "slug": "roi-ma-co-quan-3421",
@@ -884,7 +915,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Rối Ma Cơ Quan (Mech Puppet) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Rối Ma Cơ Quan (Mech Puppet) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/roi-ma-co-quan-3421.webp"
   },
   {
     "slug": "khung-long-co-quan-3422",
@@ -912,7 +944,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Hàm Thép",
-    "counterGuideVi": "Khủng Long Cơ Quan (Steel Jaw) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Khủng Long Cơ Quan (Steel Jaw) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/khung-long-co-quan-3422.webp"
   },
   {
     "slug": "tuong-khong-lo-3423",
@@ -938,7 +971,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tượng Khổng Lồ (Colossal Golem) cấp 26–165 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tượng Khổng Lồ (Colossal Golem) cấp 26–165 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tuong-khong-lo-3423.webp"
   },
   {
     "slug": "ky-da-khong-lo-3424",
@@ -966,7 +1000,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Vết Cào",
-    "counterGuideVi": "Kỳ Đà Khổng Lồ (Claw Mark) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kỳ Đà Khổng Lồ (Claw Mark) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ky-da-khong-lo-3424.webp"
   },
   {
     "slug": "bo-lua-da-quang-3425",
@@ -994,7 +1029,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Mặt Nạ Sừng Gãy",
-    "counterGuideVi": "Bò Lửa Đá Quặng (Broken Horn) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Bò Lửa Đá Quặng (Broken Horn) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/bo-lua-da-quang-3425.webp"
   },
   {
     "slug": "xuong-rong-khong-lo-3426",
@@ -1022,7 +1058,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Hoa Nở Rực Rỡ",
-    "counterGuideVi": "Xương Rồng Khổng Lồ (Mega Blossom) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Xương Rồng Khổng Lồ (Mega Blossom) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/xuong-rong-khong-lo-3426.webp"
   },
   {
     "slug": "ky-binh-soi-nui-3427",
@@ -1048,7 +1085,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Kỵ Binh Sói Núi (Rockwolf Rider) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kỵ Binh Sói Núi (Rockwolf Rider) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ky-binh-soi-nui-3427.webp"
   },
   {
     "slug": "chien-binh-khien-soi-nui-3428",
@@ -1074,7 +1112,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Chiến Binh Khiên Sói Núi (Shielded Rockwolf Warrior) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Chiến Binh Khiên Sói Núi (Shielded Rockwolf Warrior) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/chien-binh-khien-soi-nui-3428.webp"
   },
   {
     "slug": "ky-binh-soi-nuoc-3430",
@@ -1100,7 +1139,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Kỵ Binh Sói Nước (Tidewolf Rider) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kỵ Binh Sói Nước (Tidewolf Rider) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ky-binh-soi-nuoc-3430.webp"
   },
   {
     "slug": "meo-rung-lon-3431",
@@ -1128,7 +1168,8 @@
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
     "skinDropVi": "Lá Mèo Rừng",
-    "counterGuideVi": "Mèo Rừng Lớn (Raccoon's Mirage Leaf) cấp 76–640 tại Vùng Đầm Lầy & Aqualis, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mèo Rừng Lớn (Raccoon's Mirage Leaf) cấp 76–640 tại Vùng Đầm Lầy & Aqualis, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/meo-rung-lon-3431.webp"
   },
   {
     "slug": "karasu-tengu-3432",
@@ -1156,7 +1197,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Mặt Nạ Tengu",
-    "counterGuideVi": "Karasu Tengu (Tengu Mask) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Karasu Tengu (Tengu Mask) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/karasu-tengu-3432.webp"
   },
   {
     "slug": "cao-sau-duoi-3433",
@@ -1182,7 +1224,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Cáo Sáu Đuôi (Six-Tailed Fox) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Cáo Sáu Đuôi (Six-Tailed Fox) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cao-sau-duoi-3433.webp"
   },
   {
     "slug": "thanh-chu-3434",
@@ -1208,7 +1251,8 @@
     "dropsVi": [
       "Trang bị vùng Rặng Núi Tro Tàn"
     ],
-    "counterGuideVi": "Thanh Chủ (Aobozu) cấp 72–640 tại Rặng Núi Tro Tàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Thanh Chủ (Aobozu) cấp 72–640 tại Rặng Núi Tro Tàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/thanh-chu-3434.webp"
   },
   {
     "slug": "umibozu-3435",
@@ -1234,7 +1278,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Umibozu (Umibozu) cấp 3–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Umibozu (Umibozu) cấp 3–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/umibozu-3435.webp"
   },
   {
     "slug": "hiep-si-bo-canh-cung-3436",
@@ -1260,7 +1305,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Hiệp Sĩ Bọ Cánh Cứng (Beetle Samurai) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Hiệp Sĩ Bọ Cánh Cứng (Beetle Samurai) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/hiep-si-bo-canh-cung-3436.webp"
   },
   {
     "slug": "quai-tu-dang-3437",
@@ -1288,7 +1334,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Tua Tử Đằng",
-    "counterGuideVi": "Quái Tử Đằng (Vine Tassel) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Tử Đằng (Vine Tassel) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-tu-dang-3437.webp"
   },
   {
     "slug": "nue-3438",
@@ -1314,7 +1361,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Nue (Nue) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Nue (Nue) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/nue-3438.webp"
   },
   {
     "slug": "te-tu-soi-nuoc-3439",
@@ -1340,7 +1388,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tế Tư Sói Nước (Tidewolf Shaman) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tế Tư Sói Nước (Tidewolf Shaman) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/te-tu-soi-nuoc-3439.webp"
   },
   {
     "slug": "kamaitachi-3441",
@@ -1366,7 +1415,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Kamaitachi (Kamaitachi) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kamaitachi (Kamaitachi) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/kamaitachi-3441.webp"
   },
   {
     "slug": "wanyudo-3443",
@@ -1392,7 +1442,8 @@
     "dropsVi": [
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
-    "counterGuideVi": "Wanyudo (Wanyudo) cấp 100–640 tại Vùng Đầm Lầy & Aqualis, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Wanyudo (Wanyudo) cấp 100–640 tại Vùng Đầm Lầy & Aqualis, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/wanyudo-3443.webp"
   },
   {
     "slug": "tuong-nho-pha-nui-3451",
@@ -1420,7 +1471,8 @@
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
     "skinDropVi": "Vải Cổ",
-    "counterGuideVi": "Tượng Nhỏ Phá Núi (Ancient Textile) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tượng Nhỏ Phá Núi (Ancient Textile) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tuong-nho-pha-nui-3451.webp"
   },
   {
     "slug": "tu-te-hon-don-3481",
@@ -1446,7 +1498,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tư Tế Hỗn Độn (Chaos Priest) cấp 2–329 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tư Tế Hỗn Độn (Chaos Priest) cấp 2–329 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tu-te-hon-don-3481.webp"
   },
   {
     "slug": "quai-ruong-bac-3491",
@@ -1472,7 +1525,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Rương Bạc (Silver Mimic) cấp 26–284 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Rương Bạc (Silver Mimic) cấp 26–284 tại Verdantglade / Rừng Đại Ngàn, kích thước 2×2 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-ruong-bac-3491.webp"
   },
   {
     "slug": "slime-gio-3201",
@@ -1498,7 +1552,8 @@
     "dropsVi": [
       "Trang bị vùng Rặng Núi Tro Tàn"
     ],
-    "counterGuideVi": "Slime Gió (Wind Slime) cấp 50–110 tại Rặng Núi Tro Tàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Slime Gió (Wind Slime) cấp 50–110 tại Rặng Núi Tro Tàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/slime-gio-3201.webp"
   },
   {
     "slug": "slime-lua-3202",
@@ -1524,7 +1579,8 @@
     "dropsVi": [
       "Trang bị vùng Xứ Rồng (Loong Haven — Mùa 2)"
     ],
-    "counterGuideVi": "Slime Lửa (Fire Slime) cấp 110–110 tại Xứ Rồng (Loong Haven — Mùa 2), kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Slime Lửa (Fire Slime) cấp 110–110 tại Xứ Rồng (Loong Haven — Mùa 2), kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/slime-lua-3202.webp"
   },
   {
     "slug": "slime-nuoc-3203",
@@ -1550,7 +1606,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Slime Nước (Water Slime) cấp 2–110 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Slime Nước (Water Slime) cấp 2–110 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/slime-nuoc-3203.webp"
   },
   {
     "slug": "tay-sai-soi-rung-3204",
@@ -1576,7 +1633,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tay Sai Sói Rừng (Sylvanwolf Bruiser) cấp 2–270 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tay Sai Sói Rừng (Sylvanwolf Bruiser) cấp 2–270 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tay-sai-soi-rung-3204.webp"
   },
   {
     "slug": "tay-nem-soi-rung-3205",
@@ -1602,7 +1660,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tay Ném Sói Rừng (Sylvanwolf Flinger) cấp 2–278 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tay Ném Sói Rừng (Sylvanwolf Flinger) cấp 2–278 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tay-nem-soi-rung-3205.webp"
   },
   {
     "slug": "heo-rung-3206",
@@ -1628,7 +1687,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Heo Rừng (Boar) cấp 1–481 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Heo Rừng (Boar) cấp 1–481 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/heo-rung-3206.webp"
   },
   {
     "slug": "hoa-thoi-3207",
@@ -1654,7 +1714,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Hoa Thối (Stink Bomb) cấp 1–481 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Hoa Thối (Stink Bomb) cấp 1–481 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/hoa-thoi-3207.webp"
   },
   {
     "slug": "slime-lua-lon-3210",
@@ -1680,7 +1741,8 @@
     "dropsVi": [
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
-    "counterGuideVi": "Slime Lửa Lớn (Great Fire Slime) cấp 84–84 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Slime Lửa Lớn (Great Fire Slime) cấp 84–84 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/slime-lua-lon-3210.webp"
   },
   {
     "slug": "slime-nuoc-lon-3211",
@@ -1706,7 +1768,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Slime Nước Lớn (Great Water Slime) cấp 2–145 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Slime Nước Lớn (Great Water Slime) cấp 2–145 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/slime-nuoc-lon-3211.webp"
   },
   {
     "slug": "slime-gio-lon-3212",
@@ -1732,7 +1795,8 @@
     "dropsVi": [
       "Trang bị vùng Xứ Rồng (Loong Haven — Mùa 2)"
     ],
-    "counterGuideVi": "Slime Gió Lớn (Great Wind Slime) cấp 110–110 tại Xứ Rồng (Loong Haven — Mùa 2), kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Slime Gió Lớn (Great Wind Slime) cấp 110–110 tại Xứ Rồng (Loong Haven — Mùa 2), kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/slime-gio-lon-3212.webp"
   },
   {
     "slug": "nhen-nuoc-3215",
@@ -1758,7 +1822,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Nhện Nước (Waterflow Spider) cấp 2–439 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Nhện Nước (Waterflow Spider) cấp 2–439 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/nhen-nuoc-3215.webp"
   },
   {
     "slug": "tho-rang-kiem-3216",
@@ -1784,7 +1849,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Thỏ Răng Kiếm (Saber Rabbit) cấp 2–401 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Thỏ Răng Kiếm (Saber Rabbit) cấp 2–401 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tho-rang-kiem-3216.webp"
   },
   {
     "slug": "bo-ngua-luoi-hai-3217",
@@ -1810,7 +1876,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Bọ Ngựa Lưỡi Hái (Sickle Mantis) cấp 2–454 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Bọ Ngựa Lưỡi Hái (Sickle Mantis) cấp 2–454 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/bo-ngua-luoi-hai-3217.webp"
   },
   {
     "slug": "cu-3218",
@@ -1836,7 +1903,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Cú (Owl) cấp 2–454 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Cú (Owl) cấp 2–454 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cu-3218.webp"
   },
   {
     "slug": "bo-ngua-cat-3219",
@@ -1862,7 +1930,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Bọ Ngựa Cát (Sand Mantis) cấp 8–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Bọ Ngựa Cát (Sand Mantis) cấp 8–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/bo-ngua-cat-3219.webp"
   },
   {
     "slug": "tay-sai-soi-nui-3220",
@@ -1888,7 +1957,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tay Sai Sói Núi (Rockwolf Bruiser) cấp 39–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tay Sai Sói Núi (Rockwolf Bruiser) cấp 39–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tay-sai-soi-nui-3220.webp"
   },
   {
     "slug": "tay-nem-soi-nui-3221",
@@ -1914,7 +1984,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tay Ném Sói Núi (Rockwolf Flinger) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tay Ném Sói Núi (Rockwolf Flinger) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tay-nem-soi-nui-3221.webp"
   },
   {
     "slug": "ran-co-quan-3222",
@@ -1940,7 +2011,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Rắn Cơ Quan (Mech Serpent) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Rắn Cơ Quan (Mech Serpent) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ran-co-quan-3222.webp"
   },
   {
     "slug": "tom-rong-hoi-nuoc-3223",
@@ -1966,7 +2038,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tôm Rồng Hơi Nước (Steam Lobster) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tôm Rồng Hơi Nước (Steam Lobster) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tom-rong-hoi-nuoc-3223.webp"
   },
   {
     "slug": "ung-co-quan-3224",
@@ -1992,7 +2065,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Ưng Cơ Quan (Mech Eagle) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Ưng Cơ Quan (Mech Eagle) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/ung-co-quan-3224.webp"
   },
   {
     "slug": "bo-cap-dao-mo-3225",
@@ -2018,7 +2092,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Bọ Cạp Đào Mỏ (Mineborn Scorpion) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Bọ Cạp Đào Mỏ (Mineborn Scorpion) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/bo-cap-dao-mo-3225.webp"
   },
   {
     "slug": "quai-vat-than-3226",
@@ -2044,7 +2119,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Vật Than (Coal Ball) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Vật Than (Coal Ball) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-vat-than-3226.webp"
   },
   {
     "slug": "cua-nuoc-nong-3227",
@@ -2070,7 +2146,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Cua Nước Nóng (Hot Spring Crab) cấp 8–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Cua Nước Nóng (Hot Spring Crab) cấp 8–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cua-nuoc-nong-3227.webp"
   },
   {
     "slug": "quai-xuong-rong-3229",
@@ -2096,7 +2173,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Xương Rồng (Cactus Spiker) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Xương Rồng (Cactus Spiker) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-xuong-rong-3229.webp"
   },
   {
     "slug": "quai-ech-xanh-3230",
@@ -2122,7 +2200,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Ếch Xanh (Frogmon) cấp 3–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Ếch Xanh (Frogmon) cấp 3–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-ech-xanh-3230.webp"
   },
   {
     "slug": "den-long-nuoc-3231",
@@ -2148,7 +2227,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Đèn Lồng Nước (Chochin Obake) cấp 2–191 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Đèn Lồng Nước (Chochin Obake) cấp 2–191 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/den-long-nuoc-3231.webp"
   },
   {
     "slug": "cao-yeu-nho-3232",
@@ -2174,7 +2254,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Cáo Yêu Nhỏ (Fox Spirit) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Cáo Yêu Nhỏ (Fox Spirit) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cao-yeu-nho-3232.webp"
   },
   {
     "slug": "quai-ca-3233",
@@ -2200,7 +2281,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Cá (Fishling) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Cá (Fishling) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-ca-3233.webp"
   },
   {
     "slug": "quai-day-leo-3234",
@@ -2226,7 +2308,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Dây Leo (Vinegeist) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Dây Leo (Vinegeist) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-day-leo-3234.webp"
   },
   {
     "slug": "bo-kep-kim-3235",
@@ -2252,7 +2335,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Bọ Kẹp Kìm (Stag Beetle) cấp 29–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Bọ Kẹp Kìm (Stag Beetle) cấp 29–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/bo-kep-kim-3235.webp"
   },
   {
     "slug": "dorotabo-3236",
@@ -2278,7 +2362,8 @@
     "dropsVi": [
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
-    "counterGuideVi": "Dorotabo (Dorotabo) cấp 78–640 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Dorotabo (Dorotabo) cấp 78–640 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/dorotabo-3236.webp"
   },
   {
     "slug": "quai-vo-so-3237",
@@ -2304,7 +2389,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Vỏ Sò (Shellsprite) cấp 8–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Vỏ Sò (Shellsprite) cấp 8–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-vo-so-3237.webp"
   },
   {
     "slug": "bo-te-giac-3238",
@@ -2330,7 +2416,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Bọ Tê Giác (Rhinoceros Beetle) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Bọ Tê Giác (Rhinoceros Beetle) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/bo-te-giac-3238.webp"
   },
   {
     "slug": "tay-sai-soi-nuoc-3239",
@@ -2356,7 +2443,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tay Sai Sói Nước (Tidewolf Bruiser) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tay Sai Sói Nước (Tidewolf Bruiser) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tay-sai-soi-nuoc-3239.webp"
   },
   {
     "slug": "tay-nem-soi-nuoc-3240",
@@ -2382,7 +2470,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Tay Ném Sói Nước (Tidewolf Flinger) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Tay Ném Sói Nước (Tidewolf Flinger) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/tay-nem-soi-nuoc-3240.webp"
   },
   {
     "slug": "kappa-3241",
@@ -2408,7 +2497,8 @@
     "dropsVi": [
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
-    "counterGuideVi": "Kappa (Kappa) cấp 82–640 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Kappa (Kappa) cấp 82–640 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/kappa-3241.webp"
   },
   {
     "slug": "mai-hien-3243",
@@ -2434,7 +2524,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Mái Hiên (Gangi) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mái Hiên (Gangi) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/mai-hien-3243.webp"
   },
   {
     "slug": "heo-rung-lam-3251",
@@ -2460,7 +2551,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Heo Rừng Lam (Blue Boar) cấp 2–202 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Heo Rừng Lam (Blue Boar) cấp 2–202 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/heo-rung-lam-3251.webp"
   },
   {
     "slug": "quai-nam-3253",
@@ -2486,7 +2578,8 @@
     "dropsVi": [
       "Trang bị vùng Rặng Núi Tro Tàn"
     ],
-    "counterGuideVi": "Quái Nấm (Shroomon) cấp 50–50 tại Rặng Núi Tro Tàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Nấm (Shroomon) cấp 50–50 tại Rặng Núi Tro Tàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-nam-3253.webp"
   },
   {
     "slug": "linh-khien-soi-rung-3254",
@@ -2512,7 +2605,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Khiên Sói Rừng (Sylvanwolf Shielder) cấp 2–278 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Khiên Sói Rừng (Sylvanwolf Shielder) cấp 2–278 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-khien-soi-rung-3254.webp"
   },
   {
     "slug": "linh-gac-soi-rung-3255",
@@ -2538,7 +2632,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Gác Sói Rừng (Sylvanwolf Sentinel) cấp 2–265 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Gác Sói Rừng (Sylvanwolf Sentinel) cấp 2–265 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-gac-soi-rung-3255.webp"
   },
   {
     "slug": "cay-mo-khoang-3256",
@@ -2564,7 +2659,8 @@
     "dropsVi": [
       "Trang bị vùng Rặng Núi Tro Tàn"
     ],
-    "counterGuideVi": "Cầy Mỏ Khoáng (Mine Meerkat) cấp 51–640 tại Rặng Núi Tro Tàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Cầy Mỏ Khoáng (Mine Meerkat) cấp 51–640 tại Rặng Núi Tro Tàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/cay-mo-khoang-3256.webp"
   },
   {
     "slug": "than-lan-sa-mac-3257",
@@ -2590,7 +2686,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Thằn Lằn Sa Mạc (Sand Lizard) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Thằn Lằn Sa Mạc (Sand Lizard) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/than-lan-sa-mac-3257.webp"
   },
   {
     "slug": "than-lan-oc-dao-3258",
@@ -2616,7 +2713,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Thằn Lằn Ốc Đảo (Oasis Lizard) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Thằn Lằn Ốc Đảo (Oasis Lizard) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/than-lan-oc-dao-3258.webp"
   },
   {
     "slug": "linh-khien-soi-nui-3259",
@@ -2642,7 +2740,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Khiên Sói Núi (Rockwolf Shielder) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Khiên Sói Núi (Rockwolf Shielder) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-khien-soi-nui-3259.webp"
   },
   {
     "slug": "linh-gac-soi-nui-3260",
@@ -2668,7 +2767,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Gác Sói Núi (Rockwolf Sentinel) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Gác Sói Núi (Rockwolf Sentinel) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-gac-soi-nui-3260.webp"
   },
   {
     "slug": "linh-khien-soi-nuoc-3261",
@@ -2694,7 +2794,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Khiên Sói Nước (Tidewolf Shielder) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Khiên Sói Nước (Tidewolf Shielder) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-khien-soi-nuoc-3261.webp"
   },
   {
     "slug": "linh-gac-soi-nuoc-3262",
@@ -2720,7 +2821,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Gác Sói Nước (Tidewolf Sentinel) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Gác Sói Nước (Tidewolf Sentinel) cấp 2–640 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-gac-soi-nuoc-3262.webp"
   },
   {
     "slug": "su-ma-hon-don-3281",
@@ -2746,7 +2848,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Sứ Ma Hỗn Độn (Chaos Familiar) cấp 2–377 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Sứ Ma Hỗn Độn (Chaos Familiar) cấp 2–377 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/su-ma-hon-don-3281.webp"
   },
   {
     "slug": "xa-thu-hon-don-3282",
@@ -2772,7 +2875,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Xạ Thủ Hỗn Độn (Chaos Archer) cấp 2–377 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Xạ Thủ Hỗn Độn (Chaos Archer) cấp 2–377 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/xa-thu-hon-don-3282.webp"
   },
   {
     "slug": "linh-don-hon-don-3283",
@@ -2798,7 +2902,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Lính Đồn Hỗn Độn (Chaos Sentinel) cấp 2–330 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Lính Đồn Hỗn Độn (Chaos Sentinel) cấp 2–330 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/linh-don-hon-don-3283.webp"
   },
   {
     "slug": "quai-ruong-sat-3291",
@@ -2824,7 +2929,8 @@
     "dropsVi": [
       "Trang bị vùng Verdantglade / Rừng Đại Ngàn"
     ],
-    "counterGuideVi": "Quái Rương Sắt (Iron Mimic) cấp 1–158 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Quái Rương Sắt (Iron Mimic) cấp 1–158 tại Verdantglade / Rừng Đại Ngàn, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/quai-ruong-sat-3291.webp"
   },
   {
     "slug": "mio-toi-4641",
@@ -2850,7 +2956,8 @@
     "dropsVi": [
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
-    "counterGuideVi": "Mio-Tối (Mio - Shadow) cấp 78–78 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mio-Tối (Mio - Shadow) cấp 78–78 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/mio-toi-4641.webp"
   },
   {
     "slug": "mayoi-toi-4642",
@@ -2876,6 +2983,7 @@
     "dropsVi": [
       "Trang bị vùng Vùng Đầm Lầy & Aqualis"
     ],
-    "counterGuideVi": "Mayoi-Tối (Mayoi - Shadow) cấp 92–92 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn."
+    "counterGuideVi": "Mayoi-Tối (Mayoi - Shadow) cấp 92–92 tại Vùng Đầm Lầy & Aqualis, kích thước 1×1 ô cần gom quái hoặc đánh đơn mục tiêu. Đảm bảo SPD đạt 1,1x–1,9x để đi trước và kiểm tra Chính Xác trước Boss có Chặn.",
+    "iconUrl": "/images/game/bosses/mayoi-toi-4642.webp"
   }
 ]
